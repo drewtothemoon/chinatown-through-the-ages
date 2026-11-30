@@ -69,7 +69,8 @@
       "researchNotes": [
         "Ask CHSA about community activism and rallies held at the square (dates and events).",
         "Research current redesign plans for the square and how residents have been involved."
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "tin-how-temple",
@@ -146,7 +147,8 @@
       "researchNotes": [
         "Founding date and \"oldest\" claims differ between sources — confirm with CHSA.",
         "Ask about photography etiquette (photos are often not allowed inside) before sourcing images."
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "ross-alley",
@@ -249,7 +251,8 @@
         "Confirm whether the 1889 iron-door ordinance applied to Ross Alley specifically.",
         "Research pending: a scholarly or journalistic source on the fortune cookie's Japanese American origins.",
         "Ask David Lei what he would highlight about the alley from his tour."
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "sing-chong-sing-fat",
@@ -319,7 +322,8 @@
         "The group's draft says these were THE first buildings after 1906; sources say \"among the first.\" Confirm with CHSA.",
         "Exact addresses differ between sources (615 Grant Ave vs. 685 California St for Sing Chong).",
         "Look for historic photos of the 1908 construction (Calisphere / OpenSFHistory have some)."
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "hang-ah-tea-room",
@@ -383,7 +387,8 @@
         "\"First dim sum restaurant in the U.S.\" is a common claim but contested — ask CHSA how to phrase it.",
         "Check current hours and whether the dining room is open before listing visiting information.",
         "If possible, interview the current owners about the restaurant's history."
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "chsa",
@@ -453,7 +458,8 @@
       "researchNotes": [
         "One source says CHSA moved into the YWCA building in 1989; others say 1996 (purchase) / 2001 (museum opening). Confirm with CHSA.",
         "Ask CHSA how they would like their mission described, and request permission for images."
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "golden-star-radio",
@@ -524,7 +530,8 @@
         "\"First Chinese-language radio program in North America\" is described as believed, not proven. Sources also differ on the exact start date and frequency.",
         "Confirm whether 850 Clay St was the studio, the business office, or only the sign location.",
         "Archival audio of \"The Chinese Hour\" would be a great addition if any exists (ask CHSA)."
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "ping-yuen",
@@ -594,7 +601,8 @@
         "The group's draft calls this the first public housing in Chinatown — confirm with CHSA.",
         "Rent strike dates and length differ between sources (ended Jan. 1979 vs. a second strike lasting until Sept. 1981). Check FoundSF and Amy Lynne Howard's book More Than Shelter.",
         "Ask Chinatown CDC about Ping Yuen today and whether residents would share their perspectives (with consent)."
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "dragon-gate",
@@ -656,7 +664,8 @@
       "verificationStatus": "verified-secondary",
       "researchNotes": [
         "Look for 1970 newspaper coverage of the dedication and protest (CHSA or SF Public Library archives)."
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "unbound-books",
@@ -712,7 +721,8 @@
       "researchNotes": [
         "The group's draft calls Unbound Chinatown's only Chinese-language bookstore; sources say \"only independent\" one, and at least one other shop sells some Chinese books. Confirm wording.",
         "If possible, ask the owner for a short quote about why she opened the store (with permission)."
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "ccba-six-companies",
@@ -802,6 +812,36 @@
         "Research pending: when was the 843 Stockton St headquarters built or acquired?",
         "Some sources date the organization's origins to 1849 (a 175th anniversary was celebrated in 2024). Confirm founding chronology with CHSA.",
         "Add perspectives on the CCBA's role during the 1950s–1990s, including political debates in the community."
+      ],
+      "gallery": [
+        {
+          "src": "/images/ccba-group-with-david-lei.jpg",
+          "caption": "Our group with historian David Lei outside the CCBA building",
+          "alt": "David Lei speaking with three members of our project group on the steps outside the CCBA, beside a stone lion and a gate lined with American flags",
+          "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
+          "license": "© 2026 EDUC 155AC project team, shared with permission"
+        },
+        {
+          "src": "/images/chinatown-two-flags.jpg",
+          "caption": "The flag of Taiwan (left) and the flag of the People's Republic of China (right) flying near each other in Chinatown",
+          "alt": "A Chinatown street sloping down toward the Transamerica Pyramid, with Taiwan's flag on a rooftop at left, the People's Republic of China flag at right, and a NICOS Chinese Health Coalition sign",
+          "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
+          "license": "© 2026 EDUC 155AC project team"
+        },
+        {
+          "src": "/images/stockton-street-view.jpg",
+          "caption": "View across Stockton Street from the CCBA steps: shops and apartments at 850–898 Stockton St",
+          "alt": "A three-story yellow brick building on Stockton Street with laundry hanging in the windows above a grocery, a lottery shop, and Cafe New Honolulu",
+          "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
+          "license": "© 2026 EDUC 155AC project team"
+        },
+        {
+          "src": "/images/stockton-street-roc-emblem.jpg",
+          "caption": "Stockton Street during our visit, next to a building displaying the Republic of China (Taiwan) emblem",
+          "alt": "A fire engine passing the same yellow brick building on Stockton Street, beside a cream-colored building with a blue and white sun emblem",
+          "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
+          "license": "© 2026 EDUC 155AC project team"
+        }
       ]
     },
     {
@@ -885,7 +925,8 @@
         "Was the pre-1906 home also at 920 Sacramento? Sources differ — confirm.",
         "Add critical perspectives on the mission's approach (e.g., historian Peggy Pascoe's work on Protestant rescue homes) — research pending.",
         "Add the voices of the women who lived at the home, if CHSA has oral histories or records."
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "waverly-place",
@@ -950,7 +991,8 @@
         "Research pending: which specific associations and temples are on Waverly Place today?",
         "Confirm origin and date of the \"street of painted balconies\" nickname.",
         "Ask CHSA for historic photos of the street before and after 1906."
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "upper-deck-court-chinese-central-high",
@@ -1045,7 +1087,8 @@
       "researchNotes": [
         "Ask David Lei for more detail on the ads filmed on the court.",
         "Ask Chinese Central High School whether we may name them as a partner or add a quote."
-      ]
+      ],
+      "gallery": []
     },
     {
       "id": "gordon-j-lau-elementary",
@@ -1140,7 +1183,8 @@
       "researchNotes": [
         "Our tour notes describe it as SF's first segregated school; sources confirm it opened in 1859 as a segregated school but don't say \"first\". Ask CHSA.",
         "SFUSD's own page gives both 1859 and 1885 as starting dates; Wikipedia explains the 1859 school closed in 1871 and the 1885 school followed Tape v. Hurley."
-      ]
+      ],
+      "gallery": []
     }
   ]
 }

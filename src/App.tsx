@@ -39,7 +39,11 @@ export default function App() {
 
   // Escape closes the panel
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setSelectedId(null);
+    const onKey = (e: KeyboardEvent) => {
+      // Leave Esc to the photo viewer while it is open
+      if (e.key !== "Escape" || e.defaultPrevented || document.querySelector('[role="dialog"]')) return;
+      setSelectedId(null);
+    };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, []);

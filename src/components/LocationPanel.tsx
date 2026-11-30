@@ -1,6 +1,7 @@
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import type { Location, PeriodFilter } from "../types";
 import { periodById } from "../data/periods";
+import Lightbox from "./Lightbox";
 
 /*
  * Note: verificationStatus, needsVerification and researchNotes are internal fields for the
@@ -38,6 +39,14 @@ function TextSection({ title, text }: { title: string; text: string }) {
 
 export default function LocationPanel({ location, index, total, period, onClose, onPrev, onNext }: LocationPanelProps) {
   const loc = location;
+  // Index into allPhotos of the photo open in the full-screen viewer, or null when closed.
+  const [viewing, setViewing] = useState<number | null>(null);
+  const allPhotos = loc.image ? [loc.image, ...loc.gallery] : loc.gallery;
+  const offset = loc.image ? 1 : 0;
+
+  // Close the viewer when switching to another site
+  useEffect(() => setViewing(null), [loc.id]);
+
   return (
     <article key={loc.id} className="fade-up flex flex-col gap-4" aria-labelledby="location-title">
       <div className="flex items-center justify-between gap-2">
@@ -99,18 +108,56 @@ export default function LocationPanel({ location, index, total, period, onClose,
 
       {loc.image && (
         <figure>
-          <img
-            src={loc.image.src}
-            alt={loc.image.alt}
-            loading="lazy"
-            className="max-h-[440px] w-full rounded-md bg-paper-dark object-cover"
-          />
-          {(loc.image.credit || loc.image.license) && (
+          <button
+            type="button"
+            onClick={() => setViewing(0)}
+            aria-label={`Enlarge photo: ${loc.image.alt}`}
+            className="block w-full cursor-zoom-in overflow-hidden rounded-md"
+          >
+            <img
+              src={loc.image.src}
+              alt={loc.image.alt}
+              loading="lazy"
+              className="max-h-[440px] w-full bg-paper-dark object-cover transition-transform duration-300 hover:scale-[1.02]"
+            />
+          </button>
+          {(loc.image.caption || loc.image.credit || loc.image.license) && (
             <figcaption className="mt-1 text-[11px] text-ink-soft">
+              {loc.image.caption && <span className="block text-xs text-ink">{loc.image.caption}</span>}
               {[loc.image.credit, loc.image.license].filter(Boolean).join(" · ")}
             </figcaption>
           )}
         </figure>
+      )}
+
+      {loc.gallery.length > 0 && (
+        <section aria-label="More photos">
+          <h3 className="mb-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-cinnabar">More photos</h3>
+          <ul className="grid grid-cols-3 gap-2">
+            {loc.gallery.map((g, i) => (
+              <li key={g.src}>
+                <button
+                  type="button"
+                  onClick={() => setViewing(i + offset)}
+                  aria-label={`Enlarge photo: ${g.caption || g.alt}`}
+                  className="group block w-full cursor-zoom-in overflow-hidden rounded-md border border-line"
+                >
+                  <img
+                    src={g.src}
+                    alt={g.alt}
+                    loading="lazy"
+                    className="aspect-square w-full bg-paper-dark object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                </button>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-1 text-[11px] text-ink-soft">Click a photo to enlarge it and read its caption.</p>
+        </section>
+      )}
+
+      {viewing !== null && (
+        <Lightbox photos={allPhotos} index={viewing} onIndexChange={setViewing} onClose={() => setViewing(null)} />
       )}
 
       <TextSection title="Historical background" text={loc.description} />

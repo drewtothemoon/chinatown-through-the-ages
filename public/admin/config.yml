@@ -98,6 +98,21 @@ collections:
                   - { name: alt, label: "Description for screen readers (alt text)", widget: string, required: false, hint: "Describe what is in the photo, e.g. 'Three-story brick building with red balconies'." }
                   - { name: credit, label: "Credit", widget: string, required: false, hint: "Photographer or archive, e.g. 'Chinese Historical Society of America'." }
                   - { name: license, label: "License / permission", widget: string, required: false, hint: "e.g. 'Courtesy of CHSA, used with permission' or 'CC BY-SA 4.0'." }
+                  - { name: caption, label: "Caption (optional)", widget: string, required: false, hint: "A short description shown under the photo, e.g. 'View across Stockton Street from the CCBA steps'." }
+              - name: gallery
+                label: "More photos (gallery)"
+                label_singular: "photo"
+                widget: list
+                required: false
+                collapsed: true
+                summary: "{{fields.caption}}"
+                hint: "Extra photos shown as small thumbnails under the main photo. Visitors can click to enlarge them. Drag to change the order."
+                fields:
+                  - { name: src, label: "Photo file", widget: image, choose_url: false }
+                  - { name: caption, label: "Caption", widget: string, required: false, hint: "What the photo shows, e.g. 'Our group with David Lei at the CCBA'." }
+                  - { name: alt, label: "Description for screen readers (alt text)", widget: string, required: false }
+                  - { name: credit, label: "Credit", widget: string, required: false }
+                  - { name: license, label: "License / permission", widget: string, required: false }
               - name: sources
                 label: "Sources"
                 label_singular: "source"

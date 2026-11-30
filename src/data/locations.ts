@@ -1,4 +1,4 @@
-import type { HistoricalEvent, Location, Source } from "../types";
+import type { HistoricalEvent, Location, LocationImage, Source } from "../types";
 import raw from "../content/locations.json";
 import { arr, isPeriodId, num, obj, optStr, status, str, strList } from "./normalize";
 
@@ -36,10 +36,22 @@ function toLocation(value: unknown, index: number): Location | null {
     .filter((s) => str(s.title))
     .map((s) => ({ title: str(s.title), publisher: optStr(s.publisher), url: optStr(s.url), note: optStr(s.note) }));
 
-  const img = obj(r.image);
-  const image = str(img.src)
-    ? { src: str(img.src), alt: str(img.alt) || name, credit: str(img.credit), license: str(img.license) }
-    : null;
+  const toImage = (value: unknown): LocationImage | null => {
+    const img = obj(value);
+    return str(img.src)
+      ? {
+          src: str(img.src),
+          alt: str(img.alt) || name,
+          credit: str(img.credit),
+          license: str(img.license),
+          caption: optStr(img.caption),
+        }
+      : null;
+  };
+  const image = toImage(r.image);
+  const gallery = arr(r.gallery)
+    .map(toImage)
+    .filter((g): g is LocationImage => g !== null);
 
   return {
     id: str(r.id) || `location-${index + 1}`,
@@ -57,6 +69,7 @@ function toLocation(value: unknown, index: number): Location | null {
     broaderConnection: str(r.broaderConnection),
     preservationConnection: str(r.preservationConnection),
     image,
+    gallery,
     sources,
     verificationStatus: status(r.verificationStatus),
     researchNotes: strList(r.researchNotes),

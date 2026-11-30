@@ -50,6 +50,8 @@ export interface LocationImage {
   alt: string;
   credit: string; // photographer / archive
   license: string; // e.g. "CC BY-SA 4.0" or "Courtesy of CHSA, used with permission"
+  /** Optional short description shown under the photo, e.g. "View across Stockton Street". */
+  caption?: string;
 }
 
 export interface Location {
@@ -73,9 +75,11 @@ export interface Location {
   /** How the site has contributed to cultural preservation. */
   preservationConnection: string;
   image: LocationImage | null;
+  /** Extra photos shown as a small gallery under the main photo. */
+  gallery: LocationImage[];
   sources: Source[];
   verificationStatus: VerificationStatus;
-  /** Open questions to bring to CHSA. Shown in the panel as "Research notes". */
+  /** Open questions for the team. Internal only — not shown to visitors. */
   researchNotes?: string[];
 }
 
