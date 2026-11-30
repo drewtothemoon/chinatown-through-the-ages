@@ -4,7 +4,7 @@
   "pageTitle": "Chinatown Through the Ages",
   "pageSubtitle": "Explore the places, communities, and stories that have shaped San Francisco's Chinatown.",
   "allPeriodsHeading": "All periods.",
-  "allPeriodsText": "Choose a period above to highlight the sites connected to it and read about the broader history of that era. Sites are linked to a period by documented events or cultural significance — not only by when the current building was built.",
+  "allPeriodsText": "Choose a period above to view the sites connected to it and read about the broader history of that era.",
   "about": {
     "eyebrow": "About the project",
     "heading": "A community-informed map of Chinatown",
@@ -40,7 +40,13 @@
     "courseLine": "UC Berkeley · EDUC 155AC",
     "collaborationLine": "In collaboration with the Chinese Historical Society of America",
     "groupMembersHeading": "Group members",
-    "groupMembers": ["Renee Alatorre", "Giselle Bustos", "Connor Chang", "Andy Okazaki", "Madeline Olivares"],
+    "groupMembers": [
+      "Renee Alatorre",
+      "Giselle Bustos",
+      "Connor Chang",
+      "Andy Okazaki",
+      "Madeline Olivares"
+    ],
     "sourcesHeading": "Sources & acknowledgments",
     "sourcesText": "Site-specific sources are listed in each location panel. Thank you to David Lei, Curt Sanford, and Lei Huang of CHSA for their guidance.",
     "creditsText": "Photos by the project team unless noted. © {year}."
