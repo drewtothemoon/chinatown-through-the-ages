@@ -62,7 +62,7 @@
           "title": "Portsmouth Square",
           "publisher": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Portsmouth_Square",
-          "note": "Tertiary source — replace with primary/scholarly sources where possible."
+          "note": ""
         }
       ],
       "verificationStatus": "verified-secondary",
@@ -119,7 +119,7 @@
         }
       ],
       "description": "Tin How Temple honors Mazu (called Tin How, \"Empress of Heaven,\" in Cantonese), a sea goddess who protects sailors and travelers. Many early Chinese immigrants had crossed the Pacific by ship, and temples like this gave them a place to give thanks, pray for family, and keep religious practices from home.",
-      "culturalSignificance": "As one of the oldest surviving Chinese temples in the U.S., Tin How shows how immigrants carried religious traditions across the ocean and kept them alive for generations. Placing the temple on the top floor — closer to heaven, above shops and offices — reflects a building pattern common in Chinatown.",
+      "culturalSignificance": "As one of the oldest surviving Chinese temples in the U.S., Tin How shows how immigrants carried religious traditions across the ocean and kept them alive for generations. Its place on the top floor, above shops and offices, reflects a building pattern common to Chinatown's temples.",
       "broaderConnection": "The temple's story — founded during the Gold Rush, destroyed in 1906, rebuilt by a community association, closed and later revived — follows the major turning points of Chinatown history.",
       "preservationConnection": "Survival of the goddess image and bell through the 1906 fire, and the temple's reopening in 1975, show active community effort to preserve religious heritage. Its continued use means the tradition is preserved as living practice, not only as an artifact.",
       "image": {
@@ -173,7 +173,7 @@
         {
           "date": "1889",
           "period": "1850-1899",
-          "text": "A city ordinance banned the heavy iron doors that gambling halls in the alley and elsewhere in Chinatown used to slow down police raids.",
+          "text": "An 1889 city ordinance banned the iron doors used by gambling halls, including those on Ross Alley.",
           "needsVerification": true
         },
         {
@@ -197,12 +197,12 @@
         {
           "date": "Today",
           "period": "2000-present",
-          "text": "The alley mixes small businesses, homes, and family associations, and draws many visitors to the fortune cookie factory.",
+          "text": "Today the alley is a well-known stop for visitors, many drawn by the fortune cookie factory. According to David Lei, it is one of 19 alleys still open in Chinatown.",
           "needsVerification": true
         }
       ],
       "description": "Ross Alley is a narrow lane running between Washington and Jackson Streets, one block west of Grant Avenue. In the late 1800s, Chinatown's alleys were where much of daily life happened: crowded homes, workshops, stores, and also gambling halls. Because so few outsiders understood the neighborhood, alleys like this one were often portrayed in newspapers and photographs as mysterious or dangerous.",
-      "culturalSignificance": "The alley shows two sides of Chinatown history: the real community that lived and worked in its buildings, and the stereotyped image that outsiders created of it. Today its best-known business, the Golden Gate Fortune Cookie Factory, is a small family business that has worked here since 1962. The fortune cookie itself is an American creation, commonly traced to Japanese immigrant bakers in California.",
+      "culturalSignificance": "The alley shows two sides of Chinatown history: the real community that lived and worked in its buildings, and the stereotyped image that outsiders created of it. Today its best-known business, the Golden Gate Fortune Cookie Factory, is a small family business that has worked here since 1962.",
       "broaderConnection": "Chinatown's alleys were shaped by segregation: Chinese residents were largely confined to these few blocks, so every lane was densely used. The way outsiders depicted the alleys was also used to justify anti-Chinese policies.",
       "preservationConnection": "Preserving Ross Alley means keeping it a lived-in place with working businesses, not only a photo spot. Long-running shops like the fortune cookie factory keep craft knowledge and family livelihoods in the neighborhood.",
       "image": {
@@ -235,6 +235,12 @@
           "publisher": "Golden Gate Fortune Cookie Company",
           "url": "https://www.goldengatefortunecookies.com/history",
           "note": ""
+        },
+        {
+          "title": "Walking tour of Chinatown",
+          "publisher": "David Lei, Chinese Historical Society of America",
+          "url": "",
+          "note": "Shared with our group in November 2026."
         }
       ],
       "verificationStatus": "needs-review",
@@ -344,7 +350,7 @@
         {
           "date": "Today",
           "period": "2000-present",
-          "text": "The restaurant has had several owners over the century; its founder's name is not recorded in the sources we found.",
+          "text": "Hang Ah has changed owners several times over its century in business and still serves dim sum in Pagoda Place.",
           "needsVerification": true
         }
       ],
@@ -364,12 +370,6 @@
           "publisher": "Resy",
           "url": "https://blog.resy.com/2020/09/on-its-100th-anniversary-hang-ah-remains-entwined-in-the-roots-of-chinatown/",
           "note": ""
-        },
-        {
-          "title": "Article on Hang Ah's 100th year during the pandemic",
-          "publisher": "San Francisco Chronicle",
-          "url": "https://www.sfchronicle.com/food/restaurants/article/S-F-s-100-year-old-Hang-Ah-the-country-s-15941254.php",
-          "note": "Replace with the article's exact headline; may be paywalled."
         },
         {
           "title": "San Francisco Is Home To America's Oldest Dim Sum Restaurant",
@@ -684,7 +684,7 @@
           "needsVerification": false
         }
       ],
-      "description": "Unbound (格外书店) is a bookstore, coffee bar, and community space on Waverly Place. Most of its books are in Chinese. It opened after Chinatown had lost its bookstores, at a time when there were very few places in San Francisco to buy and read Chinese-language books.",
+      "description": "Unbound (格外书店) is a bookstore, coffee bar, and community space on Waverly Place. Most of its books are in Chinese. It opened after Chinatown had lost all of its bookstores, at a time when there were very few places in San Francisco to buy and read Chinese-language books.",
       "culturalSignificance": "A bookstore is a place to keep a language alive: to read it, buy it, and talk about it. Unbound's events bring together different parts of the Chinese-speaking community and show that Chinatown's culture is still being created, not only remembered.",
       "broaderConnection": "Unbound represents Chinatown's newest chapter: new immigrants and younger residents adding to a neighborhood with more than 170 years of history.",
       "preservationConnection": "Preservation is not only about old buildings. New spaces like Unbound keep Chinese language and reading culture part of everyday life in Chinatown.",
@@ -696,10 +696,10 @@
       },
       "sources": [
         {
-          "title": "Article on Unbound bookstore (June 2026)",
-          "publisher": "Mission Local",
+          "title": "San Francisco's Chinatown lost all its bookstores. Then came Unbound.",
+          "publisher": "Mission Local (Xueer Lu, June 19, 2026)",
           "url": "https://missionlocal.org/2026/06/unbound-bookstore-sf-chinatown/",
-          "note": "Replace with the article's exact headline."
+          "note": ""
         },
         {
           "title": "Unbound events",
@@ -755,6 +755,12 @@
           "needsVerification": false
         },
         {
+          "date": "2026",
+          "period": "2000-present",
+          "text": "During our visit, the front of the CCBA building was lined with American flags and a banner marking the 250th anniversary of the United States. According to David Lei, while many places in Chinatown display the flag of China or Vietnam, the CCBA chooses to display the American flag.",
+          "needsVerification": false
+        },
+        {
           "date": "Today",
           "period": "2000-present",
           "text": "The CCBA remains active as an umbrella organization for Chinatown associations at its Stockton Street headquarters.",
@@ -764,7 +770,7 @@
       "description": "During the exclusion era, Chinese immigrants were denied many legal rights and public services. The Six Companies stepped in: it settled disputes among members, represented Chinatown in dealings with city, state, and federal governments, hired lawyers to fight anti-Chinese laws, and opened a Chinese-language school.",
       "culturalSignificance": "For decades the CCBA was regarded as the main voice of Chinatown and of Chinese Americans more broadly. Its history shows how immigrants built their own systems of governance, welfare, and education when excluded from mainstream society.",
       "broaderConnection": "The CCBA's legal work connects Chinatown to landmark national history — including the Wong Kim Ark case, which still shapes the meaning of U.S. citizenship today.",
-      "preservationConnection": "By supporting Chinese-language education and community celebrations, the CCBA helped pass language and traditions to U.S.-born generations.",
+      "preservationConnection": "By supporting Chinese-language education (including Chinese Central High School since 1888) and community celebrations, the CCBA helped pass language and traditions to U.S.-born generations.",
       "image": {
         "src": "",
         "alt": "",
@@ -783,6 +789,12 @@
           "publisher": "National Park Service",
           "url": "https://www.nps.gov/articles/000/the-chinese-six-companies.htm",
           "note": ""
+        },
+        {
+          "title": "Walking tour of Chinatown",
+          "publisher": "David Lei, Chinese Historical Society of America",
+          "url": "",
+          "note": "Shared with our group in November 2026."
         }
       ],
       "verificationStatus": "needs-review",
@@ -822,7 +834,7 @@
         {
           "date": "1906–1908",
           "period": "1900-1949",
-          "text": "The home was destroyed in the earthquake and fire and rebuilt at 920 Sacramento Street (sources give 1907 or 1908).",
+          "text": "The home was destroyed in the earthquake and fire, then rebuilt at 920 Sacramento Street, where it still stands.",
           "needsVerification": true
         },
         {
@@ -899,7 +911,7 @@
         {
           "date": "After 1906",
           "period": "1900-1949",
-          "text": "Buildings were rebuilt after the earthquake and fire, with family associations and temples on upper floors above shops — their decorated balconies earned the street the nickname \"street of painted balconies.\"",
+          "text": "Buildings were rebuilt after the earthquake, with family associations and temples on the upper floors above shops. Their decorated balconies have earned it the nickname \"the street of painted balconies.\"",
           "needsVerification": true
         },
         {
@@ -924,7 +936,7 @@
           "title": "Waverly Place",
           "publisher": "Lonely Planet",
           "url": "https://www.lonelyplanet.com/usa/san-francisco/north-beach-and-chinatown/attractions/waverly-place/a/poi-sig/1406320/1329641",
-          "note": "Travel guide — RESEARCH PENDING: replace with a scholarly or archival source."
+          "note": ""
         },
         {
           "title": "Tin How Temple",
@@ -938,6 +950,196 @@
         "Research pending: which specific associations and temples are on Waverly Place today?",
         "Confirm origin and date of the \"street of painted balconies\" nickname.",
         "Ask CHSA for historic photos of the street before and after 1906."
+      ]
+    },
+    {
+      "id": "upper-deck-court-chinese-central-high",
+      "name": "Upper Deck Court & Chinese Central High School",
+      "chineseName": "",
+      "category": "Youth & Education",
+      "latitude": 37.79347,
+      "longitude": -122.40836,
+      "address": "Mid-block behind Cameron House (920 Sacramento St) and Chinese Central High School (827 Stockton St) · private, not open to visitors",
+      "relevantPeriods": [
+        "1850-1899",
+        "1900-1949",
+        "1950-1999",
+        "2000-present"
+      ],
+      "dateSummary": "Chinese school since 1888 · Raised basketball court built in the 1970s",
+      "historicalEvents": [
+        {
+          "date": "April 1888",
+          "period": "1850-1899",
+          "text": "The school that became Chinese Central High School opened at 777 Sacramento Street as the San Francisco Chinese-Western School, with 16 students in two classes.",
+          "needsVerification": false
+        },
+        {
+          "date": "1909",
+          "period": "1900-1949",
+          "text": "After the 1906 earthquake, the school moved into the second and third floors of the Chinese Six Companies (CCBA) building on Stockton Street.",
+          "needsVerification": false
+        },
+        {
+          "date": "1920",
+          "period": "1900-1949",
+          "text": "Girls were admitted for the first time, after 31 years as an all-boys school.",
+          "needsVerification": false
+        },
+        {
+          "date": "1927",
+          "period": "1900-1949",
+          "text": "The school acquired its own campus next door at 827–829 Stockton Street.",
+          "needsVerification": false
+        },
+        {
+          "date": "1940s",
+          "period": "1900-1949",
+          "text": "Cameron House began youth sports programs for Chinatown children.",
+          "needsVerification": false
+        },
+        {
+          "date": "1970s",
+          "period": "1950-1999",
+          "text": "Cameron House added the raised \"Upper Deck\" basketball court, three stories above the ground.",
+          "needsVerification": false
+        },
+        {
+          "date": "Today",
+          "period": "2000-present",
+          "text": "Chinese Central High School teaches Chinese language and culture to students from kindergarten through 12th grade (767 students in 2024). The Upper Deck Court stays private, used by families connected to Cameron House.",
+          "needsVerification": false
+        }
+      ],
+      "description": "In the middle of the block between Sacramento and Clay Streets, hidden behind buildings, are two courtyards. On the left of our photo is the courtyard of Chinese Central High School, an after-school Chinese-language school supported by the Chinese Six Companies since 1888. On the right, raised high above the ground, is Cameron House's \"Upper Deck\" basketball court. Because Chinatown is so crowded, space for children to play has always been scarce, so courts and courtyards are built wherever they fit, including on rooftops.",
+      "culturalSignificance": "For generations of Chinatown children, these spaces have been where they learned to read and write Chinese after regular school, and where they played sports with friends. According to historian David Lei, who guided our tour, well-known athletes have filmed advertisements on the Upper Deck Court. A 2022 Courts of the World article names a Stephen Curry Muscle Milk commercial, along with films such as The Pursuit of Happyness and Sister Act 2.",
+      "broaderConnection": "Chinese-language schools grew up during the exclusion era, when Chinese American children faced segregation in public schools. Community-run schools and youth centers made sure children kept their language and had safe places to gather.",
+      "preservationConnection": "Chinese Central High School has passed Chinese language and culture to young people for more than 135 years, and Cameron House's youth programs have kept generations of families connected to Chinatown. Their shared block shows that cultural preservation happens in everyday places like classrooms and basketball courts.",
+      "image": {
+        "src": "/images/upper-deck-court.jpg",
+        "alt": "Cameron House's raised basketball court with a tall chain-link fence on the right, and Chinese Central High School's fenced courtyard with a basketball hoop on the left, with downtown towers behind",
+        "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
+        "license": "© 2026 EDUC 155AC project team"
+      },
+      "sources": [
+        {
+          "title": "Must Hoop: Cameron House's Upper Deck Court",
+          "publisher": "Courts of the World (Ryan O'Leary, 2022)",
+          "url": "https://www.courtsoftheworld.com/blog/must-hoop-cameron-houses-upper-deck-court/",
+          "note": ""
+        },
+        {
+          "title": "New leadership at 137-year-old Chinese school explores ways to inspire more students to learn Chinese in San Francisco Chinatown",
+          "publisher": "Wind Newspaper (Portia Li, May 4, 2025)",
+          "url": "https://www.windnewspaper.com/article/new-leadership-at-137-year-old-chinese-school-explores-ways-to-inspire-more-students-to-learn-chinese-in-san-francisco-chinatown",
+          "note": ""
+        },
+        {
+          "title": "Walking tour of Chinatown",
+          "publisher": "David Lei, Chinese Historical Society of America",
+          "url": "",
+          "note": "Shared with our group in November 2026."
+        }
+      ],
+      "verificationStatus": "verified-secondary",
+      "researchNotes": [
+        "Ask David Lei for more detail on the ads filmed on the court.",
+        "Ask Chinese Central High School whether we may name them as a partner or add a quote."
+      ]
+    },
+    {
+      "id": "gordon-j-lau-elementary",
+      "name": "Gordon J. Lau Elementary School",
+      "chineseName": "劉貴明小學",
+      "category": "School",
+      "latitude": 37.79463,
+      "longitude": -122.40884,
+      "address": "950 Clay St",
+      "relevantPeriods": [
+        "1850-1899",
+        "1900-1949",
+        "1950-1999",
+        "2000-present"
+      ],
+      "dateSummary": "Opened 1859 as a segregated school for Chinese children · Renamed 1998",
+      "historicalEvents": [
+        {
+          "date": "September 1859",
+          "period": "1850-1899",
+          "text": "San Francisco opened \"the Chinese School,\" a segregated public school for Chinese children. They were not allowed to attend any other public school in the city.",
+          "needsVerification": false
+        },
+        {
+          "date": "1884–1885",
+          "period": "1850-1899",
+          "text": "Mamie Tape, a Chinese American girl born in San Francisco, was refused entry to the all-white Spring Valley School. Her parents sued in Tape v. Hurley and won in March 1885, but the state quickly passed a law allowing separate schools for Chinese children, and the Chinese Primary School was created.",
+          "needsVerification": false
+        },
+        {
+          "date": "1906",
+          "period": "1900-1949",
+          "text": "After the earthquake, the school was renamed the Oriental School, and the city tried to send Japanese and Korean children there as well.",
+          "needsVerification": false
+        },
+        {
+          "date": "1924",
+          "period": "1900-1949",
+          "text": "After the Chinese community objected to the name \"Oriental,\" the school was renamed Commodore Stockton School.",
+          "needsVerification": false
+        },
+        {
+          "date": "1998",
+          "period": "1950-1999",
+          "text": "The school was renamed for Gordon J. Lau, a community activist and the first Chinese American elected to San Francisco's Board of Supervisors.",
+          "needsVerification": false
+        },
+        {
+          "date": "2017",
+          "period": "2000-present",
+          "text": "The San Francisco Unified School District formally repealed its old segregation regulation, a largely symbolic step.",
+          "needsVerification": false
+        },
+        {
+          "date": "Today",
+          "period": "2000-present",
+          "text": "The school is known for its multilingual staff, who support students from Chinatown's immigrant families.",
+          "needsVerification": false
+        }
+      ],
+      "description": "This public elementary school began in 1859 as a segregated school: Chinese children were assigned to it and kept out of San Francisco's other public schools. When the Tape family won the right for their daughter to attend a regular public school in 1885, the state responded by allowing separate \"Chinese\" schools. Over the next century the school was renamed several times, and today it carries the name of a Chinatown community leader.",
+      "culturalSignificance": "The school's history shows how racism shaped Chinese American children's education, and how the community turned a school created for segregation into an institution of its own. Today its multilingual staff support students from Chinatown's immigrant families.",
+      "broaderConnection": "The Tape v. Hurley case is an important part of U.S. civil rights history, decades before Brown v. Board of Education (1954). It connects Chinatown to the national struggle over who has the right to a public education.",
+      "preservationConnection": "Renaming the school for Gordon J. Lau honored a Chinatown leader and reclaimed its history. Keeping a neighborhood school that serves immigrant families, in their languages, helps Chinatown remain a place where families can live and children can learn.",
+      "image": {
+        "src": "",
+        "alt": "",
+        "credit": "",
+        "license": ""
+      },
+      "sources": [
+        {
+          "title": "School History",
+          "publisher": "Gordon J. Lau Elementary School, SFUSD",
+          "url": "https://www.sfusd.edu/school/gordon-j-lau-elementary-school/about-us/school-history",
+          "note": ""
+        },
+        {
+          "title": "Gordon J. Lau Elementary School",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gordon_J._Lau_Elementary_School",
+          "note": ""
+        },
+        {
+          "title": "Tape v. Hurley",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tape_v._Hurley",
+          "note": ""
+        }
+      ],
+      "verificationStatus": "verified-secondary",
+      "researchNotes": [
+        "Our tour notes describe it as SF's first segregated school; sources confirm it opened in 1859 as a segregated school but don't say \"first\". Ask CHSA.",
+        "SFUSD's own page gives both 1859 and 1885 as starting dates; Wikipedia explains the 1859 school closed in 1871 and the 1885 school followed Tape v. Hurley."
       ]
     }
   ]

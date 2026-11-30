@@ -1,7 +1,11 @@
 import type { ReactNode } from "react";
 import type { Location, PeriodFilter } from "../types";
 import { periodById } from "../data/periods";
-import VerificationBadge from "./VerificationBadge";
+
+/*
+ * Note: verificationStatus, needsVerification and researchNotes are internal fields for the
+ * project team (editable in /admin). They are intentionally not shown to visitors.
+ */
 
 interface LocationPanelProps {
   location: Location;
@@ -32,29 +36,8 @@ function TextSection({ title, text }: { title: string; text: string }) {
   );
 }
 
-function ImagePlaceholder({ name }: { name: string }) {
-  return (
-    <div
-      role="img"
-      aria-label={`Image placeholder for ${name}`}
-      className="flex aspect-[16/9] w-full flex-col items-center justify-center gap-2 rounded-md border border-dashed border-line bg-paper-dark text-center"
-    >
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" className="text-ink-soft/60" aria-hidden>
-        <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" strokeWidth="1.5" />
-        <circle cx="9" cy="10" r="1.6" stroke="currentColor" strokeWidth="1.5" />
-        <path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
-      </svg>
-      <p className="px-6 text-xs text-ink-soft">
-        Image pending — a properly licensed historical or present-day photograph will be added (e.g., from CHSA
-        archives, with permission).
-      </p>
-    </div>
-  );
-}
-
 export default function LocationPanel({ location, index, total, period, onClose, onPrev, onNext }: LocationPanelProps) {
   const loc = location;
-  const notes = loc.researchNotes ?? [];
   return (
     <article key={loc.id} className="fade-up flex flex-col gap-4" aria-labelledby="location-title">
       <div className="flex items-center justify-between gap-2">
@@ -89,12 +72,9 @@ export default function LocationPanel({ location, index, total, period, onClose,
       </div>
 
       <header>
-        <div className="mb-2 flex flex-wrap items-center gap-2">
-          {loc.category && (
-            <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-gold">{loc.category}</span>
-          )}
-          <VerificationBadge status={loc.verificationStatus} />
-        </div>
+        {loc.category && (
+          <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-gold">{loc.category}</p>
+        )}
         <h2 id="location-title" className="font-serif text-2xl font-semibold leading-tight text-ink">
           {loc.name}
           {loc.chineseName && <span className="ml-2 font-normal text-ink-soft">{loc.chineseName}</span>}
@@ -117,17 +97,20 @@ export default function LocationPanel({ location, index, total, period, onClose,
         )}
       </header>
 
-      {loc.image ? (
+      {loc.image && (
         <figure>
-          <img src={loc.image.src} alt={loc.image.alt} className="aspect-[16/9] w-full rounded-md object-cover" />
+          <img
+            src={loc.image.src}
+            alt={loc.image.alt}
+            loading="lazy"
+            className="max-h-[440px] w-full rounded-md bg-paper-dark object-cover"
+          />
           {(loc.image.credit || loc.image.license) && (
             <figcaption className="mt-1 text-[11px] text-ink-soft">
               {[loc.image.credit, loc.image.license].filter(Boolean).join(" · ")}
             </figcaption>
           )}
         </figure>
-      ) : (
-        <ImagePlaceholder name={loc.name} />
       )}
 
       <TextSection title="Historical background" text={loc.description} />
@@ -146,14 +129,7 @@ export default function LocationPanel({ location, index, total, period, onClose,
                     }`}
                     aria-hidden
                   />
-                  <p className="font-serif text-sm font-semibold text-ink">
-                    {e.date}
-                    {e.needsVerification && (
-                      <span className="ml-2 rounded bg-cinnabar-soft px-1.5 py-0.5 font-sans text-[10px] font-medium uppercase tracking-wide text-cinnabar-dark">
-                        Verify
-                      </span>
-                    )}
-                  </p>
+                  <p className="font-serif text-sm font-semibold text-ink">{e.date}</p>
                   <p className="text-sm leading-relaxed text-ink-soft">{e.text}</p>
                 </li>
               );
@@ -165,19 +141,6 @@ export default function LocationPanel({ location, index, total, period, onClose,
       <TextSection title="Cultural significance" text={loc.culturalSignificance} />
       <TextSection title="Connection to Chinatown history" text={loc.broaderConnection} />
       <TextSection title="Contribution to cultural preservation" text={loc.preservationConnection} />
-
-      {notes.length > 0 && (
-        <section className="rounded-md border border-gold/40 bg-gold-soft/50 p-3">
-          <h3 className="mb-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#7a5a1c]">
-            Research notes · open questions for CHSA
-          </h3>
-          <ul className="list-disc space-y-1 pl-4 text-sm text-ink-soft">
-            {notes.map((n, i) => (
-              <li key={i}>{n}</li>
-            ))}
-          </ul>
-        </section>
-      )}
 
       {loc.sources.length > 0 && (
         <Section title="Sources">

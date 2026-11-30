@@ -87,12 +87,12 @@ collections:
                   - { name: date, label: "Date", widget: string, hint: "e.g. '1906', 'c. 1852', '1960s', 'Today'" }
                   - { name: period, label: "Time period", widget: select, options: *period_options }
                   - { name: text, label: "What happened", widget: text }
-                  - { name: needsVerification, label: "Needs verification? (shows a red 'Verify' tag)", widget: boolean, default: false, required: false }
+                  - { name: needsVerification, label: "Needs checking? (team only, not shown on the website)", widget: boolean, default: false, required: false }
               - name: image
                 label: "Photo"
                 widget: object
                 collapsed: false
-                hint: "Only upload photos you have permission to use. Leave the photo empty to show the 'Image pending' placeholder."
+                hint: "Only upload photos you have permission to use. Photos you take yourselves are fine — credit the photographer. Leave it empty if there is no photo yet; nothing will show."
                 fields:
                   - { name: src, label: "Photo file", widget: image, required: false, choose_url: false }
                   - { name: alt, label: "Description for screen readers (alt text)", widget: string, required: false, hint: "Describe what is in the photo, e.g. 'Three-story brick building with red balconies'." }
@@ -111,7 +111,7 @@ collections:
                   - { name: url, label: "Link (optional)", widget: string, required: false, hint: "Full web address starting with https://" }
                   - { name: note, label: "Note (optional)", widget: string, required: false }
               - name: verificationStatus
-                label: "Verification status"
+                label: "Verification status (team only, not shown on the website)"
                 widget: select
                 options: &status_options
                   - { label: "Reviewed with CHSA", value: "chsa-reviewed" }
@@ -120,7 +120,7 @@ collections:
                   - { label: "Placeholder · research pending", value: "placeholder" }
                 default: "needs-review"
               - name: researchNotes
-                label: "Research notes / open questions for CHSA"
+                label: "Research notes / open questions (team only, not shown on the website)"
                 label_singular: "note"
                 widget: list
                 required: false
@@ -157,7 +157,7 @@ collections:
                 required: false
                 field: { name: theme, label: "Theme", widget: string }
               - name: verificationStatus
-                label: "Verification status"
+                label: "Verification status (team only, not shown on the website)"
                 widget: select
                 options: *status_options
 

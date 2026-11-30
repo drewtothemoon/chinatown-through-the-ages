@@ -6,11 +6,11 @@
   "allPeriodsText": "Choose a period above to highlight the sites connected to it and read about the broader history of that era. Sites are linked to a period by documented events or cultural significance — not only by when the current building was built.",
   "about": {
     "eyebrow": "About the project",
-    "heading": "A developing student resource",
+    "heading": "A community-informed map of Chinatown",
     "paragraphs": [
-      "*Chinatown Through the Ages* is a draft informational resource created by students in UC Berkeley's EDUC 155AC, in collaboration with the Chinese Historical Society of America (CHSA).",
-      "This is a work in progress. The selected sites, descriptions, and dates are preliminary and will be refined with community input. Every entry shows a verification label, and details that sources disagree on are marked {verify}. Please do not cite this prototype as an authoritative source.",
-      "Corrections and suggestions are welcome — especially from Chinatown residents, families, and organizations whose histories are represented here."
+      "*Chinatown Through the Ages* is an informational resource created by students in UC Berkeley's EDUC 155AC, in collaboration with the Chinese Historical Society of America (CHSA).",
+      "Each site on the map connects a place that still stands today to a chapter of Chinatown's history, from the Gold Rush to the present. The descriptions draw on published sources, listed in each site's panel, and on what CHSA board members shared with us, including a walking tour led by historian David Lei. Where sources disagree, we say so.",
+      "We welcome corrections and suggestions — especially from Chinatown residents, families, and organizations whose histories are represented here."
     ],
     "goals": [
       {
@@ -31,7 +31,7 @@
       },
       {
         "title": "Community collaboration",
-        "body": "Content will be reviewed and refined with the Chinese Historical Society of America, whose guidance shapes which sites and stories are included."
+        "body": "This map was developed with guidance from the Chinese Historical Society of America, whose board members helped shape which sites and stories are included."
       }
     ]
   },
@@ -39,9 +39,9 @@
     "courseLine": "UC Berkeley · EDUC 155AC",
     "collaborationLine": "In collaboration with the Chinese Historical Society of America",
     "groupMembersHeading": "Group members",
-    "groupMembers": ["[Names to be added]"],
+    "groupMembers": ["Renee Alatorre", "Giselle Bustos", "Connor Chang", "Andy Okazaki", "Madeline Olivares"],
     "sourcesHeading": "Sources & acknowledgments",
-    "sourcesText": "Site-specific sources are listed in each location panel.",
-    "creditsText": "Built with React and Leaflet. Draft prototype, {year}."
+    "sourcesText": "Site-specific sources are listed in each location panel. Thank you to David Lei, Curt Sanford, and Lei Huang of CHSA for their guidance.",
+    "creditsText": "Photos by the project team unless noted. © {year}."
   }
 }
