@@ -44,9 +44,11 @@ export default function PhotosSection({ onShowOnMap }: { onShowOnMap: (locationI
                   <button
                     type="button"
                     onClick={() => onShowOnMap(p.locationId!)}
-                    className="mt-1 self-start text-xs font-medium text-cinnabar underline decoration-cinnabar/30 underline-offset-2 hover:decoration-cinnabar"
+                    title={`Show ${linked} on the map`}
+                    aria-label={`Show ${linked} on the map`}
+                    className="mt-1 self-start text-left text-xs font-medium text-cinnabar underline decoration-cinnabar/30 underline-offset-2 hover:decoration-cinnabar"
                   >
-                    See {linked} on the map →
+                    See on the map →
                   </button>
                 )}
               </li>
