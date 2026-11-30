@@ -43,7 +43,19 @@
       "verificationStatus": "verified-secondary",
       "broaderConnection": "The square's history mirrors Chinatown's: an early settlement site, a space the community claimed for itself despite exclusion, and later a place where city planning decisions (like the 1960s garage) were made over residents' objections.",
       "longitude": -122.4053,
-      "gallery": [],
+      "gallery": [
+        {
+          "src": "/images/san_francisco_-_plaza_portsmouth_002.jpg",
+          "alt": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:San_Francisco_-_Plaza_Portsmouth_002.jpg",
+          "caption": "Portsmouth Square, 2019"
+        },
+        {
+          "src": "/images/cf1850_portsmouth_square-_san_francisco.jpg",
+          "caption": "Portsmouth Square (1850)",
+          "credit": "https://commons.wikimedia.org/wiki/File:CF1850_PORTSMOUTH_SQUARE,_SAN_FRANCISCO.jpg"
+        }
+      ],
       "address": "733 Kearny St (Kearny St between Clay & Washington)",
       "relevantPeriods": [
         "1850-1899",
@@ -56,20 +68,19 @@
       "sources": [
         {
           "title": "Portsmouth Square",
-          "publisher": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Portsmouth_Square",
-          "note": ""
+          "publisher": "The Cultural Landscape Foundation",
+          "url": "https://www.tclf.org/portsmouth-square"
         }
       ],
-      "preservationConnection": "Portsmouth Square preserves intangible heritage — games, exercise traditions, and social networks between neighbors — that depends on having shared public space. Efforts to protect and redesign it show that preservation includes keeping places usable for the people who live in Chinatown today.",
+      "preservationConnection": "Portsmouth Square preserves intangible heritage such as games, exercise traditions, and social networks between neighbors that depend on having shared public space. Efforts to protect and redesign it show that preservation includes keeping places usable for the people who live in Chinatown today.",
       "id": "portsmouth-square",
       "image": {
-        "src": "",
+        "src": "/images/cf1850_portsmouth_square-_san_francisco.jpg",
         "alt": "",
-        "credit": "",
+        "credit": "https://www.loc.gov/item/2018704837/",
         "license": ""
       },
-      "description": "Portsmouth Square is one of San Francisco's oldest public spaces. When Chinese immigrants settled nearby during the Gold Rush, the area around the square became the core of Chinatown. Because housing in Chinatown has long been crowded — many families and elderly residents live in single rooms — the square works as a shared backyard for the whole neighborhood.",
+      "description": "Portsmouth Square is San Francisco's oldest public space, established in 1833 as the center of what was then known as the settlement of Yerba Buena. When Chinese immigrants settled nearby during the Gold Rush, the area around the square became the core of Chinatown. Because housing in Chinatown has long been crowded, with many families and elderly residents living in single room housing, the square functions as a shared backyard for the whole neighborhood.",
       "category": "Public Space"
     },
     {
@@ -1164,93 +1175,6 @@
       },
       "description": "This public elementary school began in 1859 as a segregated school: Chinese children were assigned to it and kept out of San Francisco's other public schools. When the Tape family won the right for their daughter to attend a regular public school in 1885, the state responded by allowing separate \"Chinese\" schools. Over the next century the school was renamed several times, and today it carries the name of a Chinatown community leader.",
       "category": "School"
-    },
-    {
-      "culturalSignificance": "Spofford Alley is home to ",
-      "name": "Spofford Alley",
-      "latitude": 37.794603,
-      "verificationStatus": "needs-review",
-      "broaderConnection": "This alley has served as a central gathering area for various groups in Chinatown like The Chee Kung Tong, The Hakka Benevolent Association, and Family houses. It is a testament to how important Chinatown is for fostering community organizing.  ",
-      "longitude": -122.407412,
-      "address": "San Francisco, CA 94108",
-      "relevantPeriods": [
-        "1850-1899",
-        "1950-1999"
-      ],
-      "dateSummary": "Built between 1850 - 1870",
-      "chineseName": "斯呂宋巷",
-      "preservationConnection": "People within Chinatown who come from various regions in China and Taiwan aggregate here in their own regional groups. The preservation of distinct, regional cultures are preserved and reproduced here. ",
-      "id": "spofford-alley",
-      "description": "Spofford Alley was a central avenue of Chinatown. Notably, the Chee Kung Tong (Chinese Free Mason), located at 36 Spofford Alley, was the meeting place of the revolutionaries led by Dr. Sun Yat Sen, who planned the overthrow of the Man Chu government in China.\n\nMany district formed here during the early 1900's. Spofford Alley was the scene of many Tong confrontations until the consul general urged negotiation for peace and set up a peace treaty. In 1913, the General Peace Association was founded to calm open violence and rivalry.",
-      "category": "Historic Alleyway"
-    },
-    {
-      "culturalSignificance": "Work in progress",
-      "name": "NICOS Chinese Health Coalition",
-      "latitude": 37.793876,
-      "verificationStatus": "needs-review",
-      "broaderConnection": "Work in progress",
-      "longitude": -122.40855,
-      "address": "945 Clay St, San Francisco, CA 94108",
-      "relevantPeriods": [
-        "1950-1999"
-      ],
-      "dateSummary": "Founded in 1985",
-      "preservationConnection": "Work in progress",
-      "id": "nicos",
-      "description": "NICOS Chinese Health Coalition is a public-private-community partnership of more than 30 health and human service organizations and individuals. \n​Since 1985, NICOS has been engaged in advocacy, research, training, coalition-building and program implementation for the benefit of this population and the organizations that serve it.",
-      "category": "Community Organization"
-    },
-    {
-      "culturalSignificance": "Work in progress",
-      "name": "Wong Kim Ark Mural",
-      "latitude": 37.793311,
-      "verificationStatus": "needs-review",
-      "broaderConnection": "Work in progress",
-      "longitude": -122.406012,
-      "address": "San Francisco, CA 94108",
-      "relevantPeriods": [
-        "2000-present"
-      ],
-      "dateSummary": "Painted in June 2026",
-      "preservationConnection": "Work in progress",
-      "id": "wong-kim-ark-mural",
-      "description": "Wong Kim Ark was an American-born Chinese laborer whose legal battle established the foundational principle of birthright citizenship in the United States. He was born in San Francisco in 1873 to Chinese immigrants who ran a merchant business in Chinatown and were legal residents in the U.S.",
-      "category": "Mural Art"
-    },
-    {
-      "culturalSignificance": "Work in progress",
-      "name": "OUT Museum",
-      "latitude": 37.793804,
-      "verificationStatus": "needs-review",
-      "broaderConnection": "Work in progress",
-      "longitude": -122.408547,
-      "address": "949 Clay St, San Francisco, CA 94108",
-      "relevantPeriods": [
-        "2000-present"
-      ],
-      "dateSummary": "Museum opened here 2026",
-      "preservationConnection": "Work in progress",
-      "id": "out-museum",
-      "description": "OUT Museum is the world's first Chinese-language queer museum and archive. What matters is not the size of the space or the number of objects it holds, but the practice of coming “out”: acting so that community history comes alive and individual voices carry.",
-      "category": "Museum"
-    },
-    {
-      "culturalSignificance": "Work in progress",
-      "name": "Yumei Hou's Yangge: Dance of the Bride and Yangge: Dance of the New Year",
-      "latitude": 37.794805,
-      "verificationStatus": "needs-review",
-      "broaderConnection": "Work in progress",
-      "longitude": -122.408069,
-      "address": "Southwest corner of Stockton Street and Washington Street",
-      "relevantPeriods": [
-        "2000-present"
-      ],
-      "dateSummary": "Installed in 2022",
-      "preservationConnection": "Work in progress",
-      "id": "yumei-hou-dance-of-the-bride",
-      "description": "The works, Yangge: Dance of the Bride and Yangge: Dance of the New Year, are inspired by the Yangge (Rice Sprout Song), a popular folk dance from the northern provinces of China, which typically involves groups of people dancing in a variety of costumes to celebrate happy occasions.",
-      "category": "Public Art"
     }
   ]
 }
