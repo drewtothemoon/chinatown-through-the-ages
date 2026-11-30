@@ -149,43 +149,62 @@
       ]
     },
     {
-      "id": "waverly-place",
-      "name": "Waverly Place",
+      "id": "ross-alley",
+      "name": "Ross Alley",
       "chineseName": "",
       "category": "Historic Street",
-      "latitude": 37.7939,
-      "longitude": -122.40672,
-      "address": "Waverly Place, between Sacramento St & Washington St",
+      "latitude": 37.79546,
+      "longitude": -122.40736,
+      "address": "Ross Alley, between Washington St & Jackson St",
       "relevantPeriods": [
         "1850-1899",
         "1900-1949",
+        "1950-1999",
         "2000-present"
       ],
-      "dateSummary": "Associations & temples above storefronts · Rebuilt after 1906",
+      "dateSummary": "One of Chinatown's oldest alleys · Named for an 1840s merchant",
       "historicalEvents": [
         {
-          "date": "1850s",
+          "date": "c. 1849",
           "period": "1850-1899",
-          "text": "Tin How Temple was reportedly established on this street in the early 1850s.",
+          "text": "The alley was reportedly first laid out next to the house of pioneer merchant Charles L. Ross, for whom it is named. It is often described as the oldest alley in San Francisco.",
           "needsVerification": true
         },
         {
-          "date": "After 1906",
-          "period": "1900-1949",
-          "text": "Buildings were rebuilt after the earthquake and fire, with family associations and temples on upper floors above shops — their decorated balconies earned the street the nickname \"street of painted balconies.\"",
+          "date": "1889",
+          "period": "1850-1899",
+          "text": "A city ordinance banned the heavy iron doors that gambling halls in the alley and elsewhere in Chinatown used to slow down police raids.",
           "needsVerification": true
+        },
+        {
+          "date": "1898",
+          "period": "1850-1899",
+          "text": "Photographer Arnold Genthe photographed the alley as \"The Street of the Gamblers,\" one of many outsider images that shaped how white Americans saw Chinatown.",
+          "needsVerification": false
+        },
+        {
+          "date": "1906",
+          "period": "1900-1949",
+          "text": "Like almost all of Chinatown, the alley's buildings were destroyed by the earthquake and fire and later rebuilt.",
+          "needsVerification": false
+        },
+        {
+          "date": "1962",
+          "period": "1950-1999",
+          "text": "The Golden Gate Fortune Cookie Factory opened at 56 Ross Alley, where it still folds fortune cookies by hand.",
+          "needsVerification": false
         },
         {
           "date": "Today",
           "period": "2000-present",
-          "text": "Family and district associations and temples still occupy many upper floors along the street.",
+          "text": "The alley mixes small businesses, homes, and family associations, and draws many visitors to the fortune cookie factory.",
           "needsVerification": true
         }
       ],
-      "description": "Waverly Place is a short street one block west of Grant Avenue. Its upper floors house family associations (organizations for people who share a surname) and district associations (for people from the same region of China), along with temples. For immigrants far from home, these associations offered housing help, job connections, loans, and a sense of belonging.",
-      "culturalSignificance": "Waverly Place shows how Chinatown's community institutions are layered vertically: everyday businesses at street level, and associations and temples above, marked by colorful balconies. It is one of the best places to see the network of associations that has supported Chinatown's residents.",
-      "broaderConnection": "Family and district associations were central to Chinatown's self-governance during the exclusion era, when Chinese immigrants were shut out of many mainstream institutions.",
-      "preservationConnection": "Associations on Waverly Place continue to host celebrations, ancestor veneration, and gatherings that keep regional dialects and family traditions alive. The street's architecture itself is a preserved record of post-1906 rebuilding.",
+      "description": "Ross Alley is a narrow lane running between Washington and Jackson Streets, one block west of Grant Avenue. In the late 1800s, Chinatown's alleys were where much of daily life happened: crowded homes, workshops, stores, and also gambling halls. Because so few outsiders understood the neighborhood, alleys like this one were often portrayed in newspapers and photographs as mysterious or dangerous.",
+      "culturalSignificance": "The alley shows two sides of Chinatown history: the real community that lived and worked in its buildings, and the stereotyped image that outsiders created of it. Today its best-known business, the Golden Gate Fortune Cookie Factory, is a small family business that has worked here since 1962. The fortune cookie itself is an American creation, commonly traced to Japanese immigrant bakers in California.",
+      "broaderConnection": "Chinatown's alleys were shaped by segregation: Chinese residents were largely confined to these few blocks, so every lane was densely used. The way outsiders depicted the alleys was also used to justify anti-Chinese policies.",
+      "preservationConnection": "Preserving Ross Alley means keeping it a lived-in place with working businesses, not only a photo spot. Long-running shops like the fortune cookie factory keep craft knowledge and family livelihoods in the neighborhood.",
       "image": {
         "src": "",
         "alt": "",
@@ -194,23 +213,505 @@
       },
       "sources": [
         {
-          "title": "Waverly Place",
-          "publisher": "Lonely Planet",
-          "url": "https://www.lonelyplanet.com/usa/san-francisco/north-beach-and-chinatown/attractions/waverly-place/a/poi-sig/1406320/1329641",
-          "note": "Travel guide — RESEARCH PENDING: replace with a scholarly or archival source."
+          "title": "Ross Alley",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ross_Alley",
+          "note": ""
         },
         {
-          "title": "Tin How Temple",
+          "title": "Chinatown Life at Turn of 20th Century",
+          "publisher": "FoundSF",
+          "url": "https://foundsf.org/Chinatown_Life_at_Turn_of_20th_Century",
+          "note": ""
+        },
+        {
+          "title": "Golden Gate Fortune Cookie Company",
           "publisher": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Tin_How_Temple",
+          "url": "https://en.wikipedia.org/wiki/Golden_Gate_Fortune_Cookie_Company",
+          "note": ""
+        },
+        {
+          "title": "History",
+          "publisher": "Golden Gate Fortune Cookie Company",
+          "url": "https://www.goldengatefortunecookies.com/history",
           "note": ""
         }
       ],
       "verificationStatus": "needs-review",
       "researchNotes": [
-        "Research pending: which specific associations and temples are on Waverly Place today?",
-        "Confirm origin and date of the \"street of painted balconies\" nickname.",
-        "Ask CHSA for historic photos of the street before and after 1906."
+        "Confirm the c. 1849 date and the \"oldest alley in San Francisco\" claim with CHSA.",
+        "Confirm whether the 1889 iron-door ordinance applied to Ross Alley specifically.",
+        "Research pending: a scholarly or journalistic source on the fortune cookie's Japanese American origins.",
+        "Ask David Lei what he would highlight about the alley from his tour."
+      ]
+    },
+    {
+      "id": "sing-chong-sing-fat",
+      "name": "Sing Chong and Sing Fat Buildings",
+      "chineseName": "",
+      "category": "Historic Building",
+      "latitude": 37.79252,
+      "longitude": -122.40598,
+      "address": "Grant Ave at California St (Sing Chong: 601–615 Grant Ave; Sing Fat: 555–597 Grant Ave)",
+      "relevantPeriods": [
+        "1900-1949",
+        "2000-present"
+      ],
+      "dateSummary": "Built 1907–1908 · Among the first buildings rebuilt after 1906",
+      "historicalEvents": [
+        {
+          "date": "1906",
+          "period": "1900-1949",
+          "text": "The earthquake and fire destroyed Chinatown, and some city officials pushed to move the Chinese community to another part of the city.",
+          "needsVerification": false
+        },
+        {
+          "date": "1907–1908",
+          "period": "1900-1949",
+          "text": "Merchant Look Tin Eli, manager of the Sing Chong bazaar, raised money from investors in Hong Kong and China and hired architect T. Paterson Ross and engineer A. W. Burgren to rebuild. The Sing Fat (1907) and Sing Chong (1908) buildings, with pagoda-style corner towers, were among the first buildings completed in the new Chinatown.",
+          "needsVerification": true
+        },
+        {
+          "date": "Today",
+          "period": "2000-present",
+          "text": "Both buildings still stand at Grant and California, at what was the entrance to pre-1906 Chinatown.",
+          "needsVerification": false
+        }
+      ],
+      "description": "After the 1906 earthquake and fire, Chinatown's future was uncertain: some officials wanted to relocate Chinese residents away from valuable land near downtown. Chinese merchants responded by rebuilding quickly and deliberately. Led by Look Tin Eli, they commissioned buildings with curved pagoda-style towers and decorative eaves designed to make Chinatown look distinctively \"Oriental\" to visitors.",
+      "culturalSignificance": "These two buildings helped create the look that most people now associate with Chinatown. That style was a strategy: by making Chinatown a tourist attraction, merchants gave the city an economic reason to let the community stay. The buildings were designed by white American architects, which raises questions about who shaped Chinatown's image.",
+      "broaderConnection": "The rebuilding shows how Chinese Americans used limited power to resist displacement during the exclusion era, by turning the city's interest in tourism to their advantage.",
+      "preservationConnection": "The buildings are physical evidence of how the community kept its neighborhood after 1906. They also invite the question raised by researchers like Xie & Batunova (2019): does preserving a building's \"Chinese\" look also preserve the community's culture?",
+      "image": {
+        "src": "",
+        "alt": "",
+        "credit": "",
+        "license": ""
+      },
+      "sources": [
+        {
+          "title": "Look Tin Eli",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Look_Tin_Eli",
+          "note": ""
+        },
+        {
+          "title": "T. Paterson Ross",
+          "publisher": "NoeHill (San Francisco architects listing)",
+          "url": "https://noehill.com/architects/ross.aspx",
+          "note": "Gives Sing Fat 1907 and Sing Chong 1908."
+        },
+        {
+          "title": "Shrinking Historic Neighborhoods and Authenticity Dilution (Xie & Batunova, 2019)",
+          "publisher": "Sustainability",
+          "url": "https://doi.org/10.3390/su12010282",
+          "note": ""
+        }
+      ],
+      "verificationStatus": "needs-review",
+      "researchNotes": [
+        "The group's draft says these were THE first buildings after 1906; sources say \"among the first.\" Confirm with CHSA.",
+        "Exact addresses differ between sources (615 Grant Ave vs. 685 California St for Sing Chong).",
+        "Look for historic photos of the 1908 construction (Calisphere / OpenSFHistory have some)."
+      ]
+    },
+    {
+      "id": "hang-ah-tea-room",
+      "name": "Hang Ah Tea Room",
+      "chineseName": "",
+      "category": "Legacy Business",
+      "latitude": 37.79334,
+      "longitude": -122.40738,
+      "address": "1 Pagoda Place (off Sacramento St)",
+      "relevantPeriods": [
+        "1900-1949",
+        "2000-present"
+      ],
+      "dateSummary": "Opened 1920 · Often called the oldest dim sum restaurant in the U.S.",
+      "historicalEvents": [
+        {
+          "date": "1920",
+          "period": "1900-1949",
+          "text": "Hang Ah Tea Room opened in a small alley. It is widely described as the first dim sum restaurant in the United States, though New York's Nom Wah Tea Parlor also dates to 1920.",
+          "needsVerification": true
+        },
+        {
+          "date": "2020",
+          "period": "2000-present",
+          "text": "The restaurant reached its 100th anniversary during the COVID-19 pandemic and survived on takeout and delivery after business dropped sharply.",
+          "needsVerification": false
+        },
+        {
+          "date": "Today",
+          "period": "2000-present",
+          "text": "The restaurant has had several owners over the century; its founder's name is not recorded in the sources we found.",
+          "needsVerification": true
+        }
+      ],
+      "description": "Hang Ah Tea Room sits at the end of a narrow alley off Sacramento Street. Dim sum — small dishes served with tea — is a Cantonese tradition, and most early Chinese immigrants to San Francisco came from the Cantonese-speaking Pearl River Delta. Restaurants like Hang Ah brought this everyday food culture to the U.S. and later introduced it to non-Chinese diners.",
+      "culturalSignificance": "Food is one of the most visible ways culture is passed on. A restaurant that has served dim sum for about a century connects today's diners to the Cantonese roots of Chinatown, and to the community gatherings that happen over \"yum cha\" (drinking tea).",
+      "broaderConnection": "Restaurants and other small businesses were among the few kinds of work open to Chinese Americans during the exclusion era, and they became central to Chinatown's economy.",
+      "preservationConnection": "Legacy restaurants preserve recipes, language, and social traditions. Hang Ah's near-closure risk during the pandemic shows how fragile this kind of heritage is.",
+      "image": {
+        "src": "",
+        "alt": "",
+        "credit": "",
+        "license": ""
+      },
+      "sources": [
+        {
+          "title": "On its 100th anniversary, Hang Ah remains entwined in the roots of Chinatown",
+          "publisher": "Resy",
+          "url": "https://blog.resy.com/2020/09/on-its-100th-anniversary-hang-ah-remains-entwined-in-the-roots-of-chinatown/",
+          "note": ""
+        },
+        {
+          "title": "Article on Hang Ah's 100th year during the pandemic",
+          "publisher": "San Francisco Chronicle",
+          "url": "https://www.sfchronicle.com/food/restaurants/article/S-F-s-100-year-old-Hang-Ah-the-country-s-15941254.php",
+          "note": "Replace with the article's exact headline; may be paywalled."
+        },
+        {
+          "title": "San Francisco Is Home To America's Oldest Dim Sum Restaurant",
+          "publisher": "Tasting Table",
+          "url": "https://www.tastingtable.com/1397641/san-francisco-america-oldest-dim-sum-restaurant",
+          "note": "Notes the competing claim from Nom Wah Tea Parlor."
+        }
+      ],
+      "verificationStatus": "needs-review",
+      "researchNotes": [
+        "\"First dim sum restaurant in the U.S.\" is a common claim but contested — ask CHSA how to phrase it.",
+        "Check current hours and whether the dining room is open before listing visiting information.",
+        "If possible, interview the current owners about the restaurant's history."
+      ]
+    },
+    {
+      "id": "chsa",
+      "name": "Chinatown YWCA (now the Chinese Historical Society of America)",
+      "chineseName": "",
+      "category": "Museum & Archive",
+      "latitude": 37.79374,
+      "longitude": -122.40882,
+      "address": "965 Clay St (former Chinatown YWCA)",
+      "relevantPeriods": [
+        "1900-1949",
+        "1950-1999",
+        "2000-present"
+      ],
+      "dateSummary": "Building opened 1932 · Society founded 1963 · Museum opened here 2001",
+      "historicalEvents": [
+        {
+          "date": "1932",
+          "period": "1900-1949",
+          "text": "The Chinatown YWCA building, designed by architect Julia Morgan, was constructed here. The YWCA's Chinatown branch had served women and girls in the neighborhood since 1916.",
+          "needsVerification": false
+        },
+        {
+          "date": "January 5, 1963",
+          "period": "1950-1999",
+          "text": "CHSA was incorporated, founded by Thomas W. Chinn, C.H. Kwock, Chingwah Lee, H.K. Wong, and Thomas W.S. Wu.",
+          "needsVerification": false
+        },
+        {
+          "date": "1996",
+          "period": "1950-1999",
+          "text": "The YWCA sold the building to CHSA.",
+          "needsVerification": false
+        },
+        {
+          "date": "November 2001",
+          "period": "2000-present",
+          "text": "CHSA opened its museum and learning center in the former YWCA building.",
+          "needsVerification": false
+        }
+      ],
+      "description": "CHSA was founded in 1963 by community members who wanted to research and document the history of Chinese people in America — at a time when that history was largely missing from textbooks and museums. Today it runs a museum, exhibitions, public programs, and an archive of documents, photographs, and artifacts.",
+      "culturalSignificance": "CHSA describes itself as the oldest and largest archive and history center documenting the Chinese American experience. Its building is itself a landmark: the former YWCA was a place where Chinatown women and girls found classes, recreation, and support.",
+      "broaderConnection": "CHSA's founding was part of a broader movement in the 1960s–70s to recover and teach Asian American history — the same movement that produced ethnic studies programs like those at UC Berkeley.",
+      "preservationConnection": "CHSA is directly dedicated to cultural preservation: collecting family papers, photographs, and oral histories; preserving a historic building; and making Chinese American history accessible to the public. It is the partner organization for this project.",
+      "image": {
+        "src": "",
+        "alt": "",
+        "credit": "",
+        "license": ""
+      },
+      "sources": [
+        {
+          "title": "Chinese Historical Society of America",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chinese_Historical_Society_of_America",
+          "note": ""
+        },
+        {
+          "title": "Chinese YWCA, Chinatown, San Francisco",
+          "publisher": "Pacific Coast Architecture Database (University of Washington)",
+          "url": "https://pcad.lib.washington.edu/building/6825",
+          "note": ""
+        }
+      ],
+      "verificationStatus": "needs-review",
+      "researchNotes": [
+        "One source says CHSA moved into the YWCA building in 1989; others say 1996 (purchase) / 2001 (museum opening). Confirm with CHSA.",
+        "Ask CHSA how they would like their mission described, and request permission for images."
+      ]
+    },
+    {
+      "id": "golden-star-radio",
+      "name": "Golden Star Radio",
+      "chineseName": "",
+      "category": "Media & Communication",
+      "latitude": 37.79424,
+      "longitude": -122.40716,
+      "address": "850 Clay St",
+      "relevantPeriods": [
+        "1900-1949",
+        "1950-1999",
+        "2000-present"
+      ],
+      "dateSummary": "\"The Chinese Hour\" on air 1939–1979 · Neon sign relit 2026",
+      "historicalEvents": [
+        {
+          "date": "1939",
+          "period": "1900-1949",
+          "text": "Tommy Tong and May Chin Tong founded the Golden Star Radio company and began producing \"The Chinese Hour\" from a basement studio, buying airtime on station KSAN. It is believed to be the first Chinese-language radio program in North America.",
+          "needsVerification": true
+        },
+        {
+          "date": "1979",
+          "period": "1950-1999",
+          "text": "After about 40 years of Cantonese-language news, music, and entertainment, the program ended.",
+          "needsVerification": false
+        },
+        {
+          "date": "July 2026",
+          "period": "2000-present",
+          "text": "Golden Star Radio's neon sign at 850 Clay Street was restored and relit after decades in the dark.",
+          "needsVerification": false
+        }
+      ],
+      "description": "Before television and the internet, radio was how many families got their news. For Cantonese-speaking residents who were shut out of English-language media, \"The Chinese Hour\" offered news, music, and entertainment in their own language. Tommy Tong and May Chin Tong produced it from their own home and bought time on a mainstream San Francisco station to reach listeners across the Bay Area.",
+      "culturalSignificance": "The program kept Cantonese language and Chinese music in daily life for a generation of listeners. It also gave Chinatown its own voice in the media at a time when outsiders mostly told stories about the community.",
+      "broaderConnection": "The program began during the exclusion era and lasted through World War II, the repeal of exclusion, and the new immigration after 1965 — connecting several chapters of Chinatown history.",
+      "preservationConnection": "Restoring the neon sign in 2026 is a recent example of community-led preservation: keeping a visible marker of a story that could otherwise be forgotten.",
+      "image": {
+        "src": "",
+        "alt": "",
+        "credit": "",
+        "license": ""
+      },
+      "sources": [
+        {
+          "title": "Golden Star Radio: San Francisco Broadcasting Pioneers",
+          "publisher": "Bay Area Radio Museum",
+          "url": "https://bayarearadio.org/news/golden-star-radio",
+          "note": ""
+        },
+        {
+          "title": "Golden Star Radio's iconic sign gets restoration",
+          "publisher": "KALW",
+          "url": "https://www.kalw.org/bay-area-news/2026-07-14/golden-star-radios-iconic-sign-gets-restoration",
+          "note": ""
+        },
+        {
+          "title": "SF Chinatown's historic Golden Star Radio sign restored back to life after nearly 60 years",
+          "publisher": "ABC7 News",
+          "url": "https://abc7news.com/post/san-francisco-chinatowns-historic-golden-star-radio-sign-restored-back-life-60-years/19484294/",
+          "note": ""
+        }
+      ],
+      "verificationStatus": "needs-review",
+      "researchNotes": [
+        "\"First Chinese-language radio program in North America\" is described as believed, not proven. Sources also differ on the exact start date and frequency.",
+        "Confirm whether 850 Clay St was the studio, the business office, or only the sign location.",
+        "Archival audio of \"The Chinese Hour\" would be a great addition if any exists (ask CHSA)."
+      ]
+    },
+    {
+      "id": "ping-yuen",
+      "name": "Ping Yuen",
+      "chineseName": "",
+      "category": "Housing",
+      "latitude": 37.79656,
+      "longitude": -122.40814,
+      "address": "Pacific Ave between Grant Ave & Powell St (Central Ping Yuen: 711–799 Pacific Ave)",
+      "relevantPeriods": [
+        "1950-1999",
+        "2000-present"
+      ],
+      "dateSummary": "Opened 1951 · Site of a landmark 1970s tenant rent strike",
+      "historicalEvents": [
+        {
+          "date": "1938–1951",
+          "period": "1950-1999",
+          "text": "Chinese American leaders campaigned for about a decade for public housing to relieve Chinatown's overcrowded tenements. The first section of Ping Yuen opened in 1951; the complex was built for the San Francisco Housing Authority between 1951 and 1959.",
+          "needsVerification": false
+        },
+        {
+          "date": "1978–1981",
+          "period": "1950-1999",
+          "text": "After the 1978 murder of resident Julia Wong, tenants organized rent strikes demanding better security and maintenance. Their success encouraged tenants in other public housing to do the same.",
+          "needsVerification": true
+        },
+        {
+          "date": "Today",
+          "period": "2000-present",
+          "text": "Ping Yuen still provides affordable homes in Chinatown, with 434 apartments across its buildings.",
+          "needsVerification": true
+        }
+      ],
+      "description": "Ping Yuen is a public housing complex on Pacific Avenue. For decades, Chinese residents were confined to Chinatown's few blocks, and families often lived in single crowded rooms. When Ping Yuen opened in 1951, it was celebrated as a sign of progress for a community that had faced a century of discrimination.",
+      "culturalSignificance": "Ping Yuen made it possible for working families and seniors to stay in Chinatown, close to their language, shops, and community. Its tenants' organizing in the late 1970s is remembered as an important moment of Asian American community activism.",
+      "broaderConnection": "The complex connects to two big themes in Chinatown history: the fight for decent housing under segregation, and the Asian American Movement's focus on community self-determination.",
+      "preservationConnection": "Affordable housing is a form of cultural preservation: if residents are priced out, the community that keeps Chinatown's culture alive disappears. Ping Yuen helps keep Chinatown a place where people live, not only a destination for visitors.",
+      "image": {
+        "src": "",
+        "alt": "",
+        "credit": "",
+        "license": ""
+      },
+      "sources": [
+        {
+          "title": "Ping Yuen",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ping_Yuen",
+          "note": ""
+        },
+        {
+          "title": "Chinatown Tenants Win Public Housing Rent Strike",
+          "publisher": "FoundSF",
+          "url": "https://foundsf.org/Chinatown_Tenants_Win_Public_Housing_Rent_Strike",
+          "note": ""
+        },
+        {
+          "title": "Ping Yuen",
+          "publisher": "Chinatown Community Development Center",
+          "url": "https://www.chinatowncdc.org/our-portfolio/ping-yuen",
+          "note": ""
+        }
+      ],
+      "verificationStatus": "needs-review",
+      "researchNotes": [
+        "The group's draft calls this the first public housing in Chinatown — confirm with CHSA.",
+        "Rent strike dates and length differ between sources (ended Jan. 1979 vs. a second strike lasting until Sept. 1981). Check FoundSF and Amy Lynne Howard's book More Than Shelter.",
+        "Ask Chinatown CDC about Ping Yuen today and whether residents would share their perspectives (with consent)."
+      ]
+    },
+    {
+      "id": "dragon-gate",
+      "name": "Chinatown Gate (Dragon Gate)",
+      "chineseName": "",
+      "category": "Landmark",
+      "latitude": 37.7907,
+      "longitude": -122.4056,
+      "address": "Grant Ave at Bush St",
+      "relevantPeriods": [
+        "1950-1999",
+        "2000-present"
+      ],
+      "dateSummary": "Design contest 1967 · Dedicated October 18, 1970",
+      "historicalEvents": [
+        {
+          "date": "1967",
+          "period": "1950-1999",
+          "text": "A design contest open to architects of Chinese descent was won by architect Clayton Lee with landscape architects Melvin H. Lee and Joseph Yee.",
+          "needsVerification": false
+        },
+        {
+          "date": "1969",
+          "period": "1950-1999",
+          "text": "The Republic of China (Taiwan) donated materials including roof tiles and the guardian lions; the City of San Francisco funded construction.",
+          "needsVerification": false
+        },
+        {
+          "date": "October 18, 1970",
+          "period": "1950-1999",
+          "text": "The gate was dedicated with a parade. About 50 protesters criticized spending on a gate for tourists instead of housing, and objected to the Taiwanese government's involvement.",
+          "needsVerification": false
+        },
+        {
+          "date": "Today",
+          "period": "2000-present",
+          "text": "The gate is the best-known entrance to Chinatown and a major tourist landmark.",
+          "needsVerification": false
+        }
+      ],
+      "description": "The gate at Grant Avenue and Bush Street marks the southern entrance to Chinatown. Its design draws on traditional Chinese village gateways. The central inscription, 天下為公 (\"all under heaven is for the good of the people\"), is a motto associated with Sun Yat-sen.",
+      "culturalSignificance": "The gate is a powerful symbol of Chinatown's identity — but its history is also a reminder of debate. When it opened, some residents argued that the money should have gone to urgent needs like housing, and its funding was tied to Cold War-era politics between Taiwan and mainland China.",
+      "broaderConnection": "The gate reflects tensions present throughout Chinatown history: between presenting Chinatown to tourists and meeting the needs of residents, and between different political loyalties within the community.",
+      "preservationConnection": "The gate shows that \"preservation\" includes questions about who represents a culture and for whom. It is a useful case for discussing the difference between symbolic heritage and community well-being.",
+      "image": {
+        "src": "",
+        "alt": "",
+        "credit": "",
+        "license": ""
+      },
+      "sources": [
+        {
+          "title": "Dragon Gate (San Francisco)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dragon_Gate_(San_Francisco)",
+          "note": ""
+        }
+      ],
+      "verificationStatus": "verified-secondary",
+      "researchNotes": [
+        "Look for 1970 newspaper coverage of the dedication and protest (CHSA or SF Public Library archives)."
+      ]
+    },
+    {
+      "id": "unbound-books",
+      "name": "Unbound Bookstore",
+      "chineseName": "格外书店",
+      "category": "Bookstore & Community Space",
+      "latitude": 37.79387,
+      "longitude": -122.40666,
+      "address": "38 Waverly Place",
+      "relevantPeriods": [
+        "2000-present"
+      ],
+      "dateSummary": "Opened 2025 · Chinese-language bookstore, coffee bar, and community space",
+      "historicalEvents": [
+        {
+          "date": "December 2025",
+          "period": "2000-present",
+          "text": "Owner Lala Huo quietly opened Unbound in a Waverly Place storefront that once sold Chinese medicine, followed by a grand opening in 2026.",
+          "needsVerification": true
+        },
+        {
+          "date": "2026",
+          "period": "2000-present",
+          "text": "The store hosts book talks, reading clubs, film screenings, and other events, many in Chinese.",
+          "needsVerification": false
+        }
+      ],
+      "description": "Unbound (格外书店) is a bookstore, coffee bar, and community space on Waverly Place. Most of its books are in Chinese. It opened after Chinatown had lost its bookstores, at a time when there were very few places in San Francisco to buy and read Chinese-language books.",
+      "culturalSignificance": "A bookstore is a place to keep a language alive: to read it, buy it, and talk about it. Unbound's events bring together different parts of the Chinese-speaking community and show that Chinatown's culture is still being created, not only remembered.",
+      "broaderConnection": "Unbound represents Chinatown's newest chapter: new immigrants and younger residents adding to a neighborhood with more than 170 years of history.",
+      "preservationConnection": "Preservation is not only about old buildings. New spaces like Unbound keep Chinese language and reading culture part of everyday life in Chinatown.",
+      "image": {
+        "src": "",
+        "alt": "",
+        "credit": "",
+        "license": ""
+      },
+      "sources": [
+        {
+          "title": "Article on Unbound bookstore (June 2026)",
+          "publisher": "Mission Local",
+          "url": "https://missionlocal.org/2026/06/unbound-bookstore-sf-chinatown/",
+          "note": "Replace with the article's exact headline."
+        },
+        {
+          "title": "Unbound events",
+          "publisher": "Luma (Unbound's event listings)",
+          "url": "https://luma.com/unboundevents",
+          "note": ""
+        }
+      ],
+      "verificationStatus": "needs-review",
+      "researchNotes": [
+        "The group's draft calls Unbound Chinatown's only Chinese-language bookstore; sources say \"only independent\" one, and at least one other shop sells some Chinese books. Confirm wording.",
+        "If possible, ask the owner for a short quote about why she opened the store (with permission)."
       ]
     },
     {
@@ -375,174 +876,43 @@
       ]
     },
     {
-      "id": "chsa",
-      "name": "Chinese Historical Society of America (CHSA)",
+      "id": "waverly-place",
+      "name": "Waverly Place",
       "chineseName": "",
-      "category": "Museum & Archive",
-      "latitude": 37.79374,
-      "longitude": -122.40882,
-      "address": "965 Clay St (former Chinatown YWCA)",
+      "category": "Historic Street",
+      "latitude": 37.7933,
+      "longitude": -122.40672,
+      "address": "Waverly Place, between Sacramento St & Washington St",
       "relevantPeriods": [
+        "1850-1899",
         "1900-1949",
-        "1950-1999",
         "2000-present"
       ],
-      "dateSummary": "Building opened 1932 · Society founded 1963 · Museum opened here 2001",
+      "dateSummary": "Associations & temples above storefronts · Rebuilt after 1906",
       "historicalEvents": [
         {
-          "date": "1932",
+          "date": "1850s",
+          "period": "1850-1899",
+          "text": "Tin How Temple was reportedly established on this street in the early 1850s.",
+          "needsVerification": true
+        },
+        {
+          "date": "After 1906",
           "period": "1900-1949",
-          "text": "The Chinatown YWCA building, designed by architect Julia Morgan, was constructed here. The YWCA's Chinatown branch had served women and girls in the neighborhood since 1916.",
-          "needsVerification": false
-        },
-        {
-          "date": "January 5, 1963",
-          "period": "1950-1999",
-          "text": "CHSA was incorporated, founded by Thomas W. Chinn, C.H. Kwock, Chingwah Lee, H.K. Wong, and Thomas W.S. Wu.",
-          "needsVerification": false
-        },
-        {
-          "date": "1996",
-          "period": "1950-1999",
-          "text": "The YWCA sold the building to CHSA.",
-          "needsVerification": false
-        },
-        {
-          "date": "November 2001",
-          "period": "2000-present",
-          "text": "CHSA opened its museum and learning center in the former YWCA building.",
-          "needsVerification": false
-        }
-      ],
-      "description": "CHSA was founded in 1963 by community members who wanted to research and document the history of Chinese people in America — at a time when that history was largely missing from textbooks and museums. Today it runs a museum, exhibitions, public programs, and an archive of documents, photographs, and artifacts.",
-      "culturalSignificance": "CHSA describes itself as the oldest and largest archive and history center documenting the Chinese American experience. Its building is itself a landmark: the former YWCA was a place where Chinatown women and girls found classes, recreation, and support.",
-      "broaderConnection": "CHSA's founding was part of a broader movement in the 1960s–70s to recover and teach Asian American history — the same movement that produced ethnic studies programs like those at UC Berkeley.",
-      "preservationConnection": "CHSA is directly dedicated to cultural preservation: collecting family papers, photographs, and oral histories; preserving a historic building; and making Chinese American history accessible to the public. It is the partner organization for this project.",
-      "image": {
-        "src": "",
-        "alt": "",
-        "credit": "",
-        "license": ""
-      },
-      "sources": [
-        {
-          "title": "Chinese Historical Society of America",
-          "publisher": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Chinese_Historical_Society_of_America",
-          "note": ""
-        },
-        {
-          "title": "Chinese YWCA, Chinatown, San Francisco",
-          "publisher": "Pacific Coast Architecture Database (University of Washington)",
-          "url": "https://pcad.lib.washington.edu/building/6825",
-          "note": ""
-        }
-      ],
-      "verificationStatus": "needs-review",
-      "researchNotes": [
-        "One source says CHSA moved into the YWCA building in 1989; others say 1996 (purchase) / 2001 (museum opening). Confirm with CHSA.",
-        "Ask CHSA how they would like their mission described, and request permission for images."
-      ]
-    },
-    {
-      "id": "dragon-gate",
-      "name": "Chinatown Gate (Dragon Gate)",
-      "chineseName": "",
-      "category": "Landmark",
-      "latitude": 37.7907,
-      "longitude": -122.4056,
-      "address": "Grant Ave at Bush St",
-      "relevantPeriods": [
-        "1950-1999",
-        "2000-present"
-      ],
-      "dateSummary": "Design contest 1967 · Dedicated October 18, 1970",
-      "historicalEvents": [
-        {
-          "date": "1967",
-          "period": "1950-1999",
-          "text": "A design contest open to architects of Chinese descent was won by architect Clayton Lee with landscape architects Melvin H. Lee and Joseph Yee.",
-          "needsVerification": false
-        },
-        {
-          "date": "1969",
-          "period": "1950-1999",
-          "text": "The Republic of China (Taiwan) donated materials including roof tiles and the guardian lions; the City of San Francisco funded construction.",
-          "needsVerification": false
-        },
-        {
-          "date": "October 18, 1970",
-          "period": "1950-1999",
-          "text": "The gate was dedicated with a parade. About 50 protesters criticized spending on a gate for tourists instead of housing, and objected to the Taiwanese government's involvement.",
-          "needsVerification": false
-        },
-        {
-          "date": "Today",
-          "period": "2000-present",
-          "text": "The gate is the best-known entrance to Chinatown and a major tourist landmark.",
-          "needsVerification": false
-        }
-      ],
-      "description": "The gate at Grant Avenue and Bush Street marks the southern entrance to Chinatown. Its design draws on traditional Chinese village gateways. The central inscription, 天下為公 (\"all under heaven is for the good of the people\"), is a motto associated with Sun Yat-sen.",
-      "culturalSignificance": "The gate is a powerful symbol of Chinatown's identity — but its history is also a reminder of debate. When it opened, some residents argued that the money should have gone to urgent needs like housing, and its funding was tied to Cold War-era politics between Taiwan and mainland China.",
-      "broaderConnection": "The gate reflects tensions present throughout Chinatown history: between presenting Chinatown to tourists and meeting the needs of residents, and between different political loyalties within the community.",
-      "preservationConnection": "The gate shows that \"preservation\" includes questions about who represents a culture and for whom. It is a useful case for discussing the difference between symbolic heritage and community well-being.",
-      "image": {
-        "src": "",
-        "alt": "",
-        "credit": "",
-        "license": ""
-      },
-      "sources": [
-        {
-          "title": "Dragon Gate (San Francisco)",
-          "publisher": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Dragon_Gate_(San_Francisco)",
-          "note": ""
-        }
-      ],
-      "verificationStatus": "verified-secondary",
-      "researchNotes": [
-        "Look for 1970 newspaper coverage of the dedication and protest (CHSA or SF Public Library archives)."
-      ]
-    },
-    {
-      "id": "golden-gate-fortune-cookie",
-      "name": "Golden Gate Fortune Cookie Factory",
-      "chineseName": "",
-      "category": "Legacy Business",
-      "latitude": 37.7957,
-      "longitude": -122.40735,
-      "address": "56 Ross Alley",
-      "relevantPeriods": [
-        "1950-1999",
-        "2000-present"
-      ],
-      "dateSummary": "Making cookies on Ross Alley since 1962",
-      "historicalEvents": [
-        {
-          "date": "1962",
-          "period": "1950-1999",
-          "text": "The factory opened on Ross Alley, between Jackson and Washington Streets.",
-          "needsVerification": false
-        },
-        {
-          "date": "2016",
-          "period": "2000-present",
-          "text": "According to the company, the City recognized it as a \"San Francisco Legendary Business.\"",
+          "text": "Buildings were rebuilt after the earthquake and fire, with family associations and temples on upper floors above shops — their decorated balconies earned the street the nickname \"street of painted balconies.\"",
           "needsVerification": true
         },
         {
           "date": "Today",
           "period": "2000-present",
-          "text": "The small factory continues to make fortune cookies on site and welcomes visitors.",
-          "needsVerification": false
+          "text": "Family and district associations and temples still occupy many upper floors along the street.",
+          "needsVerification": true
         }
       ],
-      "description": "This small family-run business folds fortune cookies in a narrow alley storefront. It is one of the few places where visitors can watch fortune cookies being made.",
-      "culturalSignificance": "Small family businesses have long been the economic backbone of Chinatown. The fortune cookie itself is an American creation; its origins are commonly traced to Japanese immigrant bakers in California, which makes it a story about how immigrant cultures in the U.S. interacted and how \"Chinese\" food was shaped for American customers.",
-      "broaderConnection": "Legacy businesses like this face rising rents and changing tourism, the same pressures affecting many long-running Chinatown shops.",
-      "preservationConnection": "Keeping small, long-running businesses open preserves craft knowledge, family livelihoods, and the character of Chinatown's alleys.",
+      "description": "Waverly Place is a short street one block west of Grant Avenue. Its upper floors house family associations (organizations for people who share a surname) and district associations (for people from the same region of China), along with temples. For immigrants far from home, these associations offered housing help, job connections, loans, and a sense of belonging.",
+      "culturalSignificance": "Waverly Place shows how Chinatown's community institutions are layered vertically: everyday businesses at street level, and associations and temples above, marked by colorful balconies. It is one of the best places to see the network of associations that has supported Chinatown's residents.",
+      "broaderConnection": "Family and district associations were central to Chinatown's self-governance during the exclusion era, when Chinese immigrants were shut out of many mainstream institutions.",
+      "preservationConnection": "Associations on Waverly Place continue to host celebrations, ancestor veneration, and gatherings that keep regional dialects and family traditions alive. The street's architecture itself is a preserved record of post-1906 rebuilding.",
       "image": {
         "src": "",
         "alt": "",
@@ -551,22 +921,23 @@
       },
       "sources": [
         {
-          "title": "Golden Gate Fortune Cookie Company",
-          "publisher": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Golden_Gate_Fortune_Cookie_Company",
-          "note": ""
+          "title": "Waverly Place",
+          "publisher": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/usa/san-francisco/north-beach-and-chinatown/attractions/waverly-place/a/poi-sig/1406320/1329641",
+          "note": "Travel guide — RESEARCH PENDING: replace with a scholarly or archival source."
         },
         {
-          "title": "History",
-          "publisher": "Golden Gate Fortune Cookie Company",
-          "url": "https://www.goldengatefortunecookies.com/history",
+          "title": "Tin How Temple",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tin_How_Temple",
           "note": ""
         }
       ],
       "verificationStatus": "needs-review",
       "researchNotes": [
-        "Research pending: cite a scholarly/journalistic source on the fortune cookie's Japanese American origins.",
-        "Ross Alley's own history (pre-1906 uses, film locations) — research pending."
+        "Research pending: which specific associations and temples are on Waverly Place today?",
+        "Confirm origin and date of the \"street of painted balconies\" nickname.",
+        "Ask CHSA for historic photos of the street before and after 1906."
       ]
     }
   ]
