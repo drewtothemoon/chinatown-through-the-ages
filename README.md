@@ -24,17 +24,24 @@ All content lives in JSON files, which the CMS edits:
 
 | What | File |
 | --- | --- |
-| Sites (text, coordinates, sources, photo) | `src/content/locations.json` |
+| Sites (text, coordinates, sources, photo, extra photos) | `src/content/locations.json` |
 | Timeline periods and their overviews | `src/content/periods.json` |
-| Page title, About section, footer, group members | `src/content/site.json` |
+| Page title, About section, footer, group members, Photos tab on/off | `src/content/site.json` |
+| Photos tab (photos not tied to a confirmed site) | `src/content/photos.json` |
 | Uploaded photos | `public/images/` |
 | CMS form layout | `public/admin/config.yml` |
 
 Code (only needed for layout/design changes): types in `src/types.ts`, loaders that validate the JSON in `src/data/`, components in `src/components/`, colors and fonts in `src/index.css`.
 
 - **Map numbers** follow the order of the locations list. Drag items in the CMS to reorder them.
-- **Photos:** only use images you have permission to use (CHSA archives with permission, public domain, or Creative Commons with attribution). An empty photo shows the "Image pending" placeholder.
-- **About paragraphs** support `*italics*` and `{verify}`, which shows the red Verify tag.
+- **Photos:** only use images you have permission to use (your own photos, CHSA archives with permission, public domain, or Creative Commons with attribution). A site with no photo simply shows none.
+- **Verification status, "needs checking" flags and research notes** are for the team only and are not shown to visitors.
+- **About paragraphs** support `*italics*`.
+
+### Undoing the Photos tab
+
+- **Hide it:** in `/admin` → Site text, untick "Show the Photos tab" and Publish. The photos are kept.
+- **Remove it completely:** the version of the site before the Photos tab is saved as the git tag `before-photos-tab`. Revert the single commit that added it (`git revert <commit>`), then push.
 - **Adding a new period** needs a code change: add the id to `PeriodId` in `src/types.ts` and `PERIOD_IDS` in `src/data/normalize.ts`, add it to `periods.json`, and add the option to both `period_options` lists in `public/admin/config.yml`.
 
 ### Verification labels

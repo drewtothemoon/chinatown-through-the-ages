@@ -1,0 +1,54 @@
+{
+  "heading": "Around Chinatown",
+  "intro": "Scenes from our walking tour of Chinatown with historian David Lei in November 2026: public art, street life, and signs of the many communities that call Chinatown home. Photos connected to a specific site on the map appear in that site's panel.",
+  "photos": [
+    {
+      "src": "/images/mural-housing-for-the-people.jpg",
+      "caption": "“Housing for the People / 全民住屋” and “Chinatown Is Our Home”: a housing-justice mural in English and Chinese",
+      "alt": "A colorful mural with a recessed red-to-yellow panel reading Housing for the People in English and Chinese, above the words Chinatown Is Our Home, surrounded by sunflowers and hand prints",
+      "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
+      "license": "© 2026 EDUC 155AC project team",
+      "locationId": ""
+    },
+    {
+      "src": "/images/mural-stop-racism.jpg",
+      "caption": "A hand-painted “Together We Can Stop Racism” mural beside job notices posted in Chinese",
+      "alt": "A painted wooden panel showing three women's faces with the words Together We Can Stop Racism, mounted on a brick wall next to flyers and a Chinese-language panel, with potted plants in front",
+      "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
+      "license": "© 2026 EDUC 155AC project team",
+      "locationId": ""
+    },
+    {
+      "src": "/images/mural-doorway-lanterns.jpg",
+      "caption": "Mural of two figures at a doorway with red lanterns and couplets, including 一巷萬客来 (roughly, “one alley, ten thousand guests”)",
+      "alt": "A pink and red mural on a brick wall showing a man with raised arms in a doorway and a woman beside him, framed by red lanterns and vertical Chinese couplets",
+      "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
+      "license": "© 2026 EDUC 155AC project team",
+      "locationId": ""
+    },
+    {
+      "src": "/images/chinatown-two-flags.jpg",
+      "caption": "The flag of Taiwan (left) and the flag of the People's Republic of China (right) flying near each other in Chinatown",
+      "alt": "A Chinatown street sloping down toward the Transamerica Pyramid, with Taiwan's flag on a rooftop at left, the People's Republic of China flag at right, and a NICOS Chinese Health Coalition sign",
+      "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
+      "license": "© 2026 EDUC 155AC project team",
+      "locationId": ""
+    },
+    {
+      "src": "/images/stockton-street-view.jpg",
+      "caption": "Shops and apartments at 850–898 Stockton Street, across the street from the Chinese Six Companies (CCBA)",
+      "alt": "A three-story yellow brick building on Stockton Street with laundry hanging in the windows above a grocery, a lottery shop, and Cafe New Honolulu",
+      "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
+      "license": "© 2026 EDUC 155AC project team",
+      "locationId": "ccba-six-companies"
+    },
+    {
+      "src": "/images/stockton-street-roc-emblem.jpg",
+      "caption": "Stockton Street across from the CCBA, next to a building displaying the Republic of China (Taiwan) emblem",
+      "alt": "A fire engine passing the same yellow brick building on Stockton Street, beside a cream-colored building with a blue and white sun emblem",
+      "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
+      "license": "© 2026 EDUC 155AC project team",
+      "locationId": "ccba-six-companies"
+    }
+  ]
+}

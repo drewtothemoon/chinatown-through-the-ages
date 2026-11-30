@@ -8,6 +8,7 @@ import Timeline from "./components/Timeline";
 import LocationPanel from "./components/LocationPanel";
 import LocationList from "./components/LocationList";
 import { About, Footer, Header } from "./components/SiteChrome";
+import PhotosSection from "./components/PhotosSection";
 
 export default function App() {
   const [period, setPeriod] = useState<PeriodFilter>("all");
@@ -140,6 +141,14 @@ export default function App() {
         </div>
       </main>
 
+      {site.showPhotosTab && (
+        <PhotosSection
+          onShowOnMap={(id) => {
+            select(id);
+            document.getElementById("explore")?.scrollIntoView({ behavior: "smooth" });
+          }}
+        />
+      )}
       <About />
       <Footer />
     </div>

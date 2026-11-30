@@ -42,6 +42,14 @@ export function Header() {
           >
             Explore<span className="hidden sm:inline"> Map</span>
           </a>
+          {site.showPhotosTab && (
+            <a
+              href="#photos"
+              className="rounded-md px-3 py-1.5 text-ink-soft transition-colors hover:bg-paper-dark hover:text-ink"
+            >
+              Photos
+            </a>
+          )}
           <a
             href="#about"
             className="rounded-md px-3 py-1.5 text-ink-soft transition-colors hover:bg-paper-dark hover:text-ink"

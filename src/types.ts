@@ -83,8 +83,22 @@ export interface Location {
   researchNotes?: string[];
 }
 
+/** A photo in the Photos tab. locationId (optional) links it to a map site. */
+export interface GalleryPhoto extends LocationImage {
+  locationId?: string;
+}
+
+/** The Photos tab, from src/content/photos.json. */
+export interface PhotoGalleryContent {
+  heading: string;
+  intro: string;
+  photos: GalleryPhoto[];
+}
+
 /** General page text, from src/content/site.json. */
 export interface SiteContent {
+  /** On/off switch for the Photos tab. */
+  showPhotosTab: boolean;
   siteName: string;
   pageTitle: string;
   pageSubtitle: string;

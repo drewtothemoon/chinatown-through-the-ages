@@ -8,6 +8,7 @@ const about = obj(r.about);
 const footer = obj(r.footer);
 
 export const site: SiteContent = {
+  showPhotosTab: r.showPhotosTab === true,
   siteName: str(r.siteName),
   pageTitle: str(r.pageTitle),
   pageSubtitle: str(r.pageSubtitle),
