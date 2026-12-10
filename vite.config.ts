@@ -20,6 +20,11 @@ function adminRoute(): Plugin {
   };
 }
 
+// GitHub Pages serves the site from /chinatown-through-the-ages/; its workflow sets BASE_PATH.
+// Netlify leaves it unset, so the site stays at "/".
+const env = (globalThis as unknown as { process?: { env: Record<string, string | undefined> } }).process?.env ?? {};
+
 export default defineConfig({
+  base: env.BASE_PATH || "/",
   plugins: [adminRoute(), react(), tailwindcss()],
 });

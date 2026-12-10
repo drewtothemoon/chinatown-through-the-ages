@@ -1,6 +1,6 @@
 import type { HistoricalEvent, Location, LocationImage, Source } from "../types";
 import raw from "../content/locations.json";
-import { arr, isPeriodId, num, obj, optStr, status, str, strList } from "./normalize";
+import { arr, assetUrl, isPeriodId, num, obj, optStr, status, str, strList } from "./normalize";
 
 /**
  * LOCATIONS
@@ -40,7 +40,7 @@ function toLocation(value: unknown, index: number): Location | null {
     const img = obj(value);
     return str(img.src)
       ? {
-          src: str(img.src),
+          src: assetUrl(str(img.src)),
           alt: str(img.alt) || name,
           credit: str(img.credit),
           license: str(img.license),

@@ -26,7 +26,14 @@ export const strList = (v: unknown): string[] =>
 
 export const num = (v: unknown): number => (typeof v === "number" ? v : parseFloat(str(v)));
 
-export const isPeriodId = (v: unknown): v is PeriodId => PERIOD_IDS.includes(v as PeriodId);
+/**
+ * Image paths in the JSON start with "/images/…". When the site is served from a sub-folder
+ * (e.g. GitHub Pages at /chinatown-through-the-ages/), add that folder in front. On Netlify it's just "/".
+ */
+const BASE = (import.meta as unknown as { env: { BASE_URL: string } }).env.BASE_URL.replace(/\/$/, "");
+export const assetUrl = (src: string): string => (src.startsWith("/") && !src.startsWith("//") ? BASE + src : src);
+
+export const isPeriodId =(v: unknown): v is PeriodId => PERIOD_IDS.includes(v as PeriodId);
 
 export const status = (v: unknown): VerificationStatus =>
   STATUSES.includes(v as VerificationStatus) ? (v as VerificationStatus) : "placeholder";

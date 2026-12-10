@@ -1,6 +1,6 @@
 import type { GalleryPhoto, PhotoGalleryContent } from "../types";
 import raw from "../content/photos.json";
-import { arr, obj, optStr, str } from "./normalize";
+import { arr, assetUrl, obj, optStr, str } from "./normalize";
 
 /**
  * PHOTO GALLERY (the "Photos" tab)
@@ -17,7 +17,7 @@ export const photoGallery: PhotoGalleryContent = {
     .filter((p) => str(p.src))
     .map(
       (p): GalleryPhoto => ({
-        src: str(p.src),
+        src: assetUrl(str(p.src)),
         alt: str(p.alt) || str(p.caption),
         caption: optStr(p.caption),
         credit: str(p.credit),
