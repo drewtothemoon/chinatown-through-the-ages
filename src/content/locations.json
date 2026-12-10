@@ -566,19 +566,15 @@
         {
           "date": "Today",
           "period": "2000-present",
-          "text": "Ping Yuen still provides affordable homes in Chinatown, with 434 apartments across its buildings.",
-          "needsVerification": true
+          "text": "As of 2019, Ping Yuen's ownership was transferred to the Chinatown Community Development Center, and it still provides affordable homes in Chinatown, with 434 apartments across its buildings.",
+          "needsVerification": false
         }
       ],
-      "culturalSignificance": "Ping Yuen made it possible for working families and seniors to stay in Chinatown, close to their language, shops, and community. Its tenants' organizing in the late 1970s is remembered as an important moment of Asian American community activism.",
-      "researchNotes": [
-        "The group's draft calls this the first public housing in Chinatown — confirm with CHSA.",
-        "Rent strike dates and length differ between sources (ended Jan. 1979 vs. a second strike lasting until Sept. 1981). Check FoundSF and Amy Lynne Howard's book More Than Shelter.",
-        "Ask Chinatown CDC about Ping Yuen today and whether residents would share their perspectives (with consent)."
-      ],
+      "culturalSignificance": "Ping Yuen made it possible for working families and seniors to stay in Chinatown, close to their language, shops, and community. In the 1970s, the building faced challenges with crime rates, underfunding, and lack of maintenance. Tenants and community members advocated against this through strikes, now remembered as an important moment of Asian American community activism.",
+      "researchNotes": [],
       "name": "Ping Yuen",
       "latitude": 37.79656,
-      "verificationStatus": "needs-review",
+      "verificationStatus": "verified-secondary",
       "broaderConnection": "The complex connects to two big themes in Chinatown history: the fight for decent housing under segregation, and the Asian American Movement's focus on community self-determination.",
       "longitude": -122.40814,
       "gallery": [],
@@ -592,8 +588,8 @@
       "sources": [
         {
           "title": "Ping Yuen",
-          "publisher": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ping_Yuen",
+          "publisher": "Chinatown Community Development Center",
+          "url": "https://www.chinatowncdc.org/our-portfolio/ping-yuen",
           "note": ""
         },
         {
@@ -601,18 +597,12 @@
           "publisher": "FoundSF",
           "url": "https://foundsf.org/Chinatown_Tenants_Win_Public_Housing_Rent_Strike",
           "note": ""
-        },
-        {
-          "title": "Ping Yuen",
-          "publisher": "Chinatown Community Development Center",
-          "url": "https://www.chinatowncdc.org/our-portfolio/ping-yuen",
-          "note": ""
         }
       ],
-      "preservationConnection": "Affordable housing is a form of cultural preservation: if residents are priced out, the community that keeps Chinatown's culture alive disappears. Ping Yuen helps keep Chinatown a place where people live, not only a destination for visitors.",
+      "preservationConnection": "Affordable housing is a form of cultural preservation: if residents are priced out, the community that keeps Chinatown's culture alive disappears. Ping Yuen helps keep Chinatown a place where people live, not only a destination for visitors. Today it is managed by the Chinatown Community Development Center, with major improvements in upgraded infrastructure and restored garden-like landscaping.",
       "id": "ping-yuen",
       "image": {
-        "src": "",
+        "src": "/images/screenshot-2026-12-09-230629.png",
         "alt": "",
         "credit": "",
         "license": ""
