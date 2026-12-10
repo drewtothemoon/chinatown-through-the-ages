@@ -627,24 +627,22 @@
         {
           "date": "October 18, 1970",
           "period": "1950-1999",
-          "text": "The gate was dedicated with a parade. About 50 protesters criticized spending on a gate for tourists instead of housing, and objected to the Taiwanese government's involvement.",
+          "text": "The gate was dedicated with a parade and a ribbon-cutting. About 3,000 people attended the official opening, and 50 protesters criticized spending on a tourist gate instead of housing and objected to the Taiwanese government's involvement.",
           "needsVerification": false
         },
         {
           "date": "Today",
           "period": "2000-present",
-          "text": "The gate is the best-known entrance to Chinatown and a major tourist landmark.",
+          "text": "The gate is the best-known entrance to Chinatown and a major tourist landmark. This phenomenal representation of Chinese Culture is so iconic that many parts of Chinatown even have miniature three-portal design gates like this one inside restaurants, art displays, and even mini-golf venues.",
           "needsVerification": false
         }
       ],
-      "culturalSignificance": "The gate is a powerful symbol of Chinatown's identity — but its history is also a reminder of debate. When it opened, some residents argued that the money should have gone to urgent needs like housing, and its funding was tied to Cold War-era politics between Taiwan and mainland China.",
-      "researchNotes": [
-        "Look for 1970 newspaper coverage of the dedication and protest (CHSA or SF Public Library archives)."
-      ],
+      "culturalSignificance": "The gate is a powerful symbol of Chinatown's identity, but its history is also a reminder of debate. When the creation of the gate was first suggested, the cost was approximately $50,000. When this plan was turned down, the San Francisco Art Commission ultimately decided on a costly $70,000 gate design. When it opened, some residents argued that the money should have gone to urgent needs like housing, and its funding was tied to Cold War-era politics between Taiwan and mainland China.",
+      "researchNotes": [],
       "name": "Chinatown Gate (Dragon Gate)",
       "latitude": 37.7907,
       "verificationStatus": "verified-secondary",
-      "broaderConnection": "The gate reflects tensions present throughout Chinatown history: between presenting Chinatown to tourists and meeting the needs of residents, and between different political loyalties within the community.",
+      "broaderConnection": "The gate reflects tensions present throughout Chinatown's history: between presenting Chinatown to tourists and meeting the needs of residents, and between different political loyalties within the community.",
       "longitude": -122.4056,
       "gallery": [],
       "address": "Grant Ave at Bush St",
@@ -656,18 +654,23 @@
       "chineseName": "",
       "sources": [
         {
-          "title": "Dragon Gate (San Francisco)",
-          "publisher": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Dragon_Gate_(San_Francisco)",
-          "note": ""
+          "url": "https://www.sfchronicle.com/projects/2022/visuals/dragon-gate-chinatown-grant-avenue/",
+          "publisher": "San Francisco Chronicle",
+          "title": "How S.F. Chinatown's Dragon Gate came to be ",
+          "note": "Notes, images, and journalism from found archives"
+        },
+        {
+          "title": "San Francisco Chinatown Dragon Gate: History, Lions & Visitor Guide",
+          "publisher": "Electric Tour Company",
+          "url": "https://electrictourcompany.com/attractions/chinatown-dragon-gate/"
         }
       ],
       "preservationConnection": "The gate shows that \"preservation\" includes questions about who represents a culture and for whom. It is a useful case for discussing the difference between symbolic heritage and community well-being.",
       "id": "dragon-gate",
       "image": {
-        "src": "",
+        "src": "/images/screenshot-2026-12-10-001824.png",
         "alt": "",
-        "credit": "",
+        "credit": "San Francisco Chronicle",
         "license": ""
       },
       "description": "The gate at Grant Avenue and Bush Street marks the southern entrance to Chinatown. Its design draws on traditional Chinese village gateways. The central inscription, 天下為公 (\"all under heaven is for the good of the people\"), is a motto associated with Sun Yat-sen.",
