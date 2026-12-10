@@ -483,13 +483,13 @@
         {
           "date": "1979",
           "period": "1950-1999",
-          "text": "After about 40 years of Cantonese-language news, music, and entertainment, the program ended.",
+          "text": "After about 40 years of Cantonese-language news, music, and entertainment, the program ended due to a rise in alternative Chinese-language media. Additionally, with the arrival of new immigrants over the years and listeners beginning to move away, the community felt the program was not needed as much.",
           "needsVerification": false
         },
         {
           "date": "July 2026",
           "period": "2000-present",
-          "text": "Golden Star Radio's neon sign at 850 Clay Street was restored and relit after decades in the dark.",
+          "text": "Forty-seven years later, Golden Star Radio's neon sign at 850 Clay Street was restored and relit after decades in the dark. The sign has become a cultural landmark and a public recognition of the Tong Family's contribution to broadcasting.",
           "needsVerification": false
         }
       ],
@@ -505,13 +505,13 @@
       "broaderConnection": "The program began during the exclusion era and lasted through World War II, the repeal of exclusion, and the new immigration after 1965 — connecting several chapters of Chinatown history.",
       "longitude": -122.40716,
       "gallery": [],
-      "address": "850 Clay St",
+      "address": "850 Clay St San Francisco, CA",
       "relevantPeriods": [
         "1900-1949",
         "1950-1999",
         "2000-present"
       ],
-      "dateSummary": "\"The Chinese Hour\" on air 1939–1979 · Neon sign relit 2026",
+      "dateSummary": "\"The Chinese Hour\" on air 1939–1979 · Neon sign relit in 2026",
       "chineseName": "",
       "sources": [
         {
@@ -531,9 +531,14 @@
           "publisher": "ABC7 News",
           "url": "https://abc7news.com/post/san-francisco-chinatowns-historic-golden-star-radio-sign-restored-back-life-60-years/19484294/",
           "note": ""
+        },
+        {
+          "url": "https://www.cbsnews.com/sanfrancisco/news/golden-star-radio-sign-san-francisco-chinese-language-radio-show/",
+          "title": "Golden Star Radio sign relit in San Francisco at site of historic Chinese-language radio program",
+          "publisher": "Kenny Choi CBS News"
         }
       ],
-      "preservationConnection": "Restoring the neon sign in 2026 is a recent example of community-led preservation: keeping a visible marker of a story that could otherwise be forgotten.",
+      "preservationConnection": "Golden Star Radio filled a gap in the media that previously did not represent the Chinese or Cantonese language. Restoring the neon sign in 2026 is a recent example of community-led preservation: keeping a visible marker of a story that could otherwise be forgotten.",
       "id": "golden-star-radio",
       "image": {
         "src": "",
@@ -1177,143 +1182,143 @@
       "category": "School"
     },
     {
-      "chineseName": "斯呂宋巷",
       "historicalEvents": [],
-      "image": {
-        "src": "",
-        "alt": "",
-        "credit": "",
-        "license": ""
-      },
-      "gallery": [],
-      "sources": [],
-      "researchNotes": [],
       "culturalSignificance": "Spofford Alley is home to ",
+      "researchNotes": [],
       "name": "Spofford Alley",
       "latitude": 37.794603,
       "verificationStatus": "needs-review",
       "broaderConnection": "This alley has served as a central gathering area for various groups in Chinatown like The Chee Kung Tong, The Hakka Benevolent Association, and Family houses. It is a testament to how important Chinatown is for fostering community organizing.  ",
       "longitude": -122.407412,
+      "gallery": [],
       "address": "San Francisco, CA 94108",
       "relevantPeriods": [
         "1850-1899",
         "1950-1999"
       ],
       "dateSummary": "Built between 1850 - 1870",
+      "chineseName": "斯呂宋巷",
+      "sources": [],
       "preservationConnection": "People within Chinatown who come from various regions in China and Taiwan aggregate here in their own regional groups. The preservation of distinct, regional cultures are preserved and reproduced here. ",
       "id": "spofford-alley",
-      "description": "Spofford Alley was a central avenue of Chinatown. Notably, the Chee Kung Tong (Chinese Free Mason), located at 36 Spofford Alley, was the meeting place of the revolutionaries led by Dr. Sun Yat Sen, who planned the overthrow of the Man Chu government in China.\n\nMany district formed here during the early 1900's. Spofford Alley was the scene of many Tong confrontations until the consul general urged negotiation for peace and set up a peace treaty. In 1913, the General Peace Association was founded to calm open violence and rivalry.",
-      "category": "Historic Alleyway"
-    },
-    {
-      "chineseName": "",
-      "historicalEvents": [],
       "image": {
         "src": "",
         "alt": "",
         "credit": "",
         "license": ""
       },
-      "gallery": [],
-      "sources": [],
-      "researchNotes": [],
+      "description": "Spofford Alley was a central avenue of Chinatown. Notably, the Chee Kung Tong (Chinese Free Mason), located at 36 Spofford Alley, was the meeting place of the revolutionaries led by Dr. Sun Yat Sen, who planned the overthrow of the Man Chu government in China.\n\nMany district formed here during the early 1900's. Spofford Alley was the scene of many Tong confrontations until the consul general urged negotiation for peace and set up a peace treaty. In 1913, the General Peace Association was founded to calm open violence and rivalry.",
+      "category": "Historic Alleyway"
+    },
+    {
+      "historicalEvents": [],
       "culturalSignificance": "Work in progress",
+      "researchNotes": [],
       "name": "NICOS Chinese Health Coalition",
       "latitude": 37.793876,
       "verificationStatus": "needs-review",
       "broaderConnection": "Work in progress",
       "longitude": -122.40855,
+      "gallery": [],
       "address": "945 Clay St, San Francisco, CA 94108",
       "relevantPeriods": [
         "1950-1999"
       ],
       "dateSummary": "Founded in 1985",
+      "chineseName": "",
+      "sources": [],
       "preservationConnection": "Work in progress",
       "id": "nicos",
-      "description": "NICOS Chinese Health Coalition is a public-private-community partnership of more than 30 health and human service organizations and individuals. \n​Since 1985, NICOS has been engaged in advocacy, research, training, coalition-building and program implementation for the benefit of this population and the organizations that serve it.",
-      "category": "Community Organization"
-    },
-    {
-      "chineseName": "",
-      "historicalEvents": [],
       "image": {
         "src": "",
         "alt": "",
         "credit": "",
         "license": ""
       },
-      "gallery": [],
-      "sources": [],
-      "researchNotes": [],
+      "description": "NICOS Chinese Health Coalition is a public-private-community partnership of more than 30 health and human service organizations and individuals. \n​Since 1985, NICOS has been engaged in advocacy, research, training, coalition-building and program implementation for the benefit of this population and the organizations that serve it.",
+      "category": "Community Organization"
+    },
+    {
+      "historicalEvents": [],
       "culturalSignificance": "Work in progress",
+      "researchNotes": [],
       "name": "Wong Kim Ark Mural",
       "latitude": 37.793311,
       "verificationStatus": "needs-review",
       "broaderConnection": "Work in progress",
       "longitude": -122.406012,
+      "gallery": [],
       "address": "San Francisco, CA 94108",
       "relevantPeriods": [
         "2000-present"
       ],
       "dateSummary": "Painted in June 2026",
+      "chineseName": "",
+      "sources": [],
       "preservationConnection": "Work in progress",
       "id": "wong-kim-ark-mural",
-      "description": "Wong Kim Ark was an American-born Chinese laborer whose legal battle established the foundational principle of birthright citizenship in the United States. He was born in San Francisco in 1873 to Chinese immigrants who ran a merchant business in Chinatown and were legal residents in the U.S.",
-      "category": "Mural Art"
-    },
-    {
-      "chineseName": "",
-      "historicalEvents": [],
       "image": {
         "src": "",
         "alt": "",
         "credit": "",
         "license": ""
       },
-      "gallery": [],
-      "sources": [],
-      "researchNotes": [],
+      "description": "Wong Kim Ark was an American-born Chinese laborer whose legal battle established the foundational principle of birthright citizenship in the United States. He was born in San Francisco in 1873 to Chinese immigrants who ran a merchant business in Chinatown and were legal residents in the U.S.",
+      "category": "Mural Art"
+    },
+    {
+      "historicalEvents": [],
       "culturalSignificance": "Work in progress",
+      "researchNotes": [],
       "name": "OUT Museum",
       "latitude": 37.793804,
       "verificationStatus": "needs-review",
       "broaderConnection": "Work in progress",
       "longitude": -122.408547,
+      "gallery": [],
       "address": "949 Clay St, San Francisco, CA 94108",
       "relevantPeriods": [
         "2000-present"
       ],
       "dateSummary": "Museum opened here 2026",
+      "chineseName": "",
+      "sources": [],
       "preservationConnection": "Work in progress",
       "id": "out-museum",
-      "description": "OUT Museum is the world's first Chinese-language queer museum and archive. What matters is not the size of the space or the number of objects it holds, but the practice of coming “out”: acting so that community history comes alive and individual voices carry.",
-      "category": "Museum"
-    },
-    {
-      "chineseName": "",
-      "historicalEvents": [],
       "image": {
         "src": "",
         "alt": "",
         "credit": "",
         "license": ""
       },
-      "gallery": [],
-      "sources": [],
-      "researchNotes": [],
+      "description": "OUT Museum is the world's first Chinese-language queer museum and archive. What matters is not the size of the space or the number of objects it holds, but the practice of coming “out”: acting so that community history comes alive and individual voices carry.",
+      "category": "Museum"
+    },
+    {
+      "historicalEvents": [],
       "culturalSignificance": "Work in progress",
+      "researchNotes": [],
       "name": "Yumei Hou's Yangge: Dance of the Bride and Yangge: Dance of the New Year",
       "latitude": 37.794805,
       "verificationStatus": "needs-review",
       "broaderConnection": "Work in progress",
       "longitude": -122.408069,
+      "gallery": [],
       "address": "Southwest corner of Stockton Street and Washington Street",
       "relevantPeriods": [
         "2000-present"
       ],
       "dateSummary": "Installed in 2022",
+      "chineseName": "",
+      "sources": [],
       "preservationConnection": "Work in progress",
       "id": "yumei-hou-dance-of-the-bride",
+      "image": {
+        "src": "",
+        "alt": "",
+        "credit": "",
+        "license": ""
+      },
       "description": "The works, Yangge: Dance of the Bride and Yangge: Dance of the New Year, are inspired by the Yangge (Rice Sprout Song), a popular folk dance from the northern provinces of China, which typically involves groups of people dancing in a variety of costumes to celebrate happy occasions.",
       "category": "Public Art"
     }
