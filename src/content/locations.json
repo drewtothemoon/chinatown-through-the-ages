@@ -1233,10 +1233,13 @@
       "longitude": -122.407412,
       "gallery": [
         {
-          "src": "/images/img_5221.jpg"
+          "src": "/images/img_5221.jpg",
+          "caption": "",
+          "credit": "Photo: EDUC 155AC project team, on a tour with David Lei"
         },
         {
-          "src": "/images/img_5225.jpg"
+          "src": "/images/img_5225.jpg",
+          "credit": "Photo: EDUC 155AC project team, on a tour with David Lei"
         }
       ],
       "address": "San Francisco, CA 94108",
@@ -1319,7 +1322,7 @@
       "image": {
         "src": "/images/img_5211.jpg",
         "alt": "",
-        "credit": "",
+        "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
         "license": ""
       },
       "description": "Founded in 1985 by combining the 5 most prominent San Francisco Chinatown health agencies—North East Medical Services, the Independent Practitioners Association at Chinese Hospital, Chinese Hospital, On Lok Senior Health Services, and Self-Help for the Elderly—NICOS Chinese Health Coalition formed to unify community health advocacy. Its creation responded to persistent healthcare discrimination, language barriers, and systemic neglect affecting immigrant families, seniors, and small-business workers who were often underserved by mainstream providers and commercial insurers.",
@@ -1498,7 +1501,7 @@
       "image": {
         "src": "/images/img_5284.jpg",
         "alt": "",
-        "credit": "",
+        "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
         "license": ""
       },
       "description": "Created by Chinatown-based paper-cutting artist Yumei Hou and installed at the Chinatown–Rose Pak Central Subway station (with fabrication and installation recorded in February 2022), the two works scale up her traditional paper-cutting practice into large red laser-cut stainless steel screens. Both pieces draw their titles from Yangge (\"Rice Sprout Song\"), a folk dance tradition from northern China, depicting a Manchu wedding celebration with a bride in a sedan chair, musicians, stilt walkers, and fan dancers in Dance of the Bride, alongside Journey to the West figures (Tang Monk, Sand Monk, Pig, and Monkey King) and dragon and lion dancers in Dance of the New Year.",
