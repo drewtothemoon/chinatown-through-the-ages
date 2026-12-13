@@ -1175,23 +1175,91 @@
       "category": "School"
     },
     {
-      "historicalEvents": [],
-      "culturalSignificance": "Spofford Alley is home to ",
+      "historicalEvents": [
+        {
+          "needsVerification": false,
+          "date": "Pre-Chinese Settlement",
+          "text": "Before Chinese settlement expanded across the area, gambling houses patronized by Spanish-speaking residents operated along the small street linking Clay and Washington Streets. As Chinese residents moved in and crowded out Spanish occupants, the alley became known as Sun Louie Sun Hong (\"New Spanish Alley\")."
+        },
+        {
+          "needsVerification": false,
+          "date": "1853 - 1870s",
+          "period": "1850-1899",
+          "text": "The Chee Kung Tong was founded in San Francisco in 1853 and incorporated in 1879. Its first city directory listing in 1879 placed it at 827 Washington Street before its move onto Spofford Alley."
+        },
+        {
+          "needsVerification": false,
+          "date": "1880s - 1890s",
+          "period": "1850-1899",
+          "text": "By 1881, the Chee Kung Tong established its three-story headquarters at 69 Spofford Alley and later expanded onto an adjoining lot by 1894 while keeping the 69 address. The alley also housed the Guanyin Temple on Washington Street, which saw police raids and altar damage in 1891, and became well known for Tong conflicts and crime."
+        },
+        {
+          "needsVerification": false,
+          "date": "1900 - 1904",
+          "period": "1900-1949",
+          "text": "The Chee Kung Tong aligned with revolutionary efforts against the Qing dynasty and supported Sun Yat-sen, including helping secure his entry in 1904. Sun stayed at the Spofford Alley headquarters and used its Chinese Free Press and tours with leader Wong Sam Ark to build support."
+        },
+        {
+          "needsVerification": false,
+          "date": "1906 - 1907",
+          "period": "1900-1949",
+          "text": "The 1906 San Francisco earthquake and fire destroyed the Guanyin Temple and severely damaged the Chee Kung Tong's brick headquarters, renumbering the property to 32 Spofford Alley (later appearing as 36 Spofford Alley). In October 1907, the tong announced plans for a rebuilt three-story structure with a lodge and family house."
+        },
+        {
+          "needsVerification": false,
+          "date": "1911 - 1912",
+          "period": "1900-1949",
+          "text": "In July 1911, the Chee Kung Tong joined Sun Yat-sen's Tongmenghui to form the Hongmen Fundraising Bureau at 36 Spofford Alley, and in October 1911 it distributed republican government bonds. Chinatown celebrated the new republic in November 1911, with flags of the new Republic of China flying over Spofford Alley by c.1912 alongside Ta Chiu ritual displays."
+        },
+        {
+          "needsVerification": false,
+          "date": "2018",
+          "period": "2000-present",
+          "text": "San Francisco completed the Chinatown Spofford Living Alley project through the Public Utilities Commission and Department of Public Works. Upgrades added stormwater flow-through planters, decorative concrete pavers, pedestrian lighting, raised crosswalks, bollards, and seating."
+        },
+        {
+          "needsVerification": false,
+          "date": "Today",
+          "period": "2000-present",
+          "text": "Spofford Alley is now characterized by the constant noise of clanging Mahjong tiles and its 2018 green infrastructure upgrades. The Chee Kung Tong building at 36 Spofford Alley still stands, flying the flags of the Kuomintang and Republic of China while preserving historical artifacts like the wooden office desk traditionally associated with Dr. Sun Yat-sen."
+        }
+      ],
+      "culturalSignificance": "Many districts were established here during the early 1900's. Spofford Alley was the backdrop of many Tong confrontations until the consul general urged negotiation for peace and set up a peace treaty. In 1913, the General Peace Association was founded to calm open violence and rivalry.",
       "researchNotes": [],
       "name": "Spofford Alley",
       "latitude": 37.794603,
-      "verificationStatus": "needs-review",
+      "verificationStatus": "verified-secondary",
       "broaderConnection": "This alley has served as a central gathering area for various groups in Chinatown like The Chee Kung Tong, The Hakka Benevolent Association, and Family houses. It is a testament to how important Chinatown is for fostering community organizing.  ",
       "longitude": -122.407412,
-      "gallery": [],
+      "gallery": [
+        {
+          "src": "/images/img_5221.jpg"
+        },
+        {
+          "src": "/images/img_5225.jpg"
+        }
+      ],
       "address": "San Francisco, CA 94108",
       "relevantPeriods": [
         "1850-1899",
-        "1950-1999"
+        "1900-1949",
+        "1950-1999",
+        "2000-present"
       ],
       "dateSummary": "Built between 1850 - 1870",
       "chineseName": "斯呂宋巷",
-      "sources": [],
+      "sources": [
+        {
+          "title": "Spofford Alley Historical Marker",
+          "url": "https://www.hmdb.org/m.asp?m=175269",
+          "publisher": "HMdb.org"
+        },
+        {
+          "url": "https://medium.com/@dougchan/of-tong-and-temple-spofford-alley-%E6%96%B0%E5%91%82%E5%AE%8B%E5%B7%B7-68d229831ad3",
+          "title": "Spofford Alley — 新呂宋巷: Tong and Temple",
+          "publisher": " Chinatown Streetscape & Urban Memory by Doug Chan"
+        }
+      ],
       "preservationConnection": "People within Chinatown who come from various regions in China and Taiwan aggregate here in their own regional groups. The preservation of distinct, regional cultures are preserved and reproduced here. ",
       "id": "spofford-alley",
       "image": {
@@ -1200,45 +1268,105 @@
         "credit": "",
         "license": ""
       },
-      "description": "Spofford Alley was a central avenue of Chinatown. Notably, the Chee Kung Tong (Chinese Free Mason), located at 36 Spofford Alley, was the meeting place of the revolutionaries led by Dr. Sun Yat Sen, who planned the overthrow of the Man Chu government in China.\n\nMany district formed here during the early 1900's. Spofford Alley was the scene of many Tong confrontations until the consul general urged negotiation for peace and set up a peace treaty. In 1913, the General Peace Association was founded to calm open violence and rivalry.",
+      "description": "Spofford Alley was a central avenue of Chinatown. Notably, the Chee Kung Tong, located at 36 Spofford Alley, was the meeting place of the revolutionaries led by Dr. Sun Yat Sen, who planned the overthrow of the Man Chu government in China.",
       "category": "Historic Alleyway"
     },
     {
-      "historicalEvents": [],
-      "culturalSignificance": "Work in progress",
+      "historicalEvents": [
+        {
+          "needsVerification": false,
+          "date": "1985",
+          "period": "1950-1999",
+          "text": "Five major Chinatown health and aging organizations—North East Medical Services, the Independent Practitioners Association at Chinese Hospital, Chinese Hospital, On Lok Senior Health Services, and Self-Help for the Elderly—formed NICOS to coordinate advocacy, research, training, and health programs."
+        },
+        {
+          "needsVerification": false,
+          "date": "1990s - 2000s",
+          "period": "1950-1999",
+          "text": "NICOS grew into a broader public-private-community partnership of health and human service organizations. In 2000, with funding from the California Office of Problem Gambling, NICOS launched a toll-free community helpline for Asian American communities in California."
+        },
+        {
+          "needsVerification": false,
+          "date": "2010s - 2000s",
+          "period": "2000-present",
+          "text": "NICOS has continued addressing health disparities, disaster preparedness, and culturally and linguistically tailored health initiatives in Chinatown, including multilingual outreach and community support during public health emergencies like the COVID-19 pandemic."
+        }
+      ],
+      "culturalSignificance": "Within San Francisco's Chinese community, NICOS is an anchor for health promotion. It's mission reflects culturally resonant values of collective care, intergenerational responsibility, and mutual aid. The coalition delivers multilingual outreach, workshops, and helplines tailored to Cantonese- and Mandarin-speaking residents, that address culturally sensitive topics like gambling, mental wellness, and elder care.",
       "researchNotes": [],
       "name": "NICOS Chinese Health Coalition",
       "latitude": 37.793876,
-      "verificationStatus": "needs-review",
-      "broaderConnection": "Work in progress",
+      "verificationStatus": "verified-secondary",
+      "broaderConnection": "NICOS continues a century-long effort from Chinese American's to take control of their own health. It's creation was forged in response to medical exclusion and anti-Chinese discrimination in San Francisco. Just as earlier Chinatown leaders established the Tung Wah Dispensary in 1899–1900 and Chinese Hospital in 1925 when municipal hospitals marginalized Chinese patients, NICOS united the neighborhood's modern health institutions to protect community health through collective organizing.",
       "longitude": -122.40855,
       "gallery": [],
       "address": "945 Clay St, San Francisco, CA 94108",
       "relevantPeriods": [
-        "1950-1999"
+        "1950-1999",
+        "2000-present"
       ],
       "dateSummary": "Founded in 1985",
-      "chineseName": "",
-      "sources": [],
-      "preservationConnection": "Work in progress",
+      "chineseName": "華人健康組織聯會",
+      "sources": [
+        {
+          "title": "NICOS Chinese Health Coalition",
+          "publisher": "NICOS Chinese Health Coalition",
+          "url": "https://www.nicoschc.org/"
+        }
+      ],
+      "preservationConnection": "NICOS safeguards Chinatown's social fabric by helping longtime residents and monolingual seniors remain healthy, informed, and rooted in their neighborhood rather than displaced by unmanaged health crises or inaccessible care systems. Through multilingual health education, community leadership training, and coalition advocacy, it sustains linguistic access and institutional memory across generations of Chinatown health workers and families.",
       "id": "nicos",
       "image": {
-        "src": "",
+        "src": "/images/img_5211.jpg",
         "alt": "",
         "credit": "",
         "license": ""
       },
-      "description": "NICOS Chinese Health Coalition is a public-private-community partnership of more than 30 health and human service organizations and individuals. \n​Since 1985, NICOS has been engaged in advocacy, research, training, coalition-building and program implementation for the benefit of this population and the organizations that serve it.",
+      "description": "Founded in 1985 by combining the 5 most prominent San Francisco Chinatown health agencies—North East Medical Services, the Independent Practitioners Association at Chinese Hospital, Chinese Hospital, On Lok Senior Health Services, and Self-Help for the Elderly—NICOS Chinese Health Coalition formed to unify community health advocacy. Its creation responded to persistent healthcare discrimination, language barriers, and systemic neglect affecting immigrant families, seniors, and small-business workers who were often underserved by mainstream providers and commercial insurers.",
       "category": "Community Organization"
     },
     {
-      "historicalEvents": [],
-      "culturalSignificance": "Work in progress",
+      "historicalEvents": [
+        {
+          "needsVerification": false,
+          "date": "1873",
+          "period": "1850-1899",
+          "text": "Wong Kim Ark was born at 751 Sacramento Street in San Francisco's Chinatown to Chinese immigrant parents who were permanent residents and merchants, though barred from naturalization under U.S. law."
+        },
+        {
+          "needsVerification": false,
+          "date": "1882",
+          "text": "Congress enacted the Chinese Exclusion Act, halting Chinese labor immigration and hardening federal efforts to deny citizenship rights to people of Chinese descent.",
+          "period": "1850-1899"
+        },
+        {
+          "needsVerification": false,
+          "date": "1895",
+          "text": "After visiting China, Wong Kim Ark returned to San Francisco in August 1895 and was detained aboard steamships in San Francisco Bay for five months by customs officials who claimed he was not a U.S. citizen.",
+          "period": "1850-1899"
+        },
+        {
+          "needsVerification": false,
+          "date": "1896",
+          "period": "1850-1899",
+          "text": "With legal backing from the Chinese Consolidated Benevolent Association (Chinese Six Companies), Wong petitioned for a writ of habeas corpus; on January 3, 1896, the U.S. District Court in San Francisco ruled he was a birthright citizen, prompting a federal appeal."
+        },
+        {
+          "needsVerification": false,
+          "date": "1898",
+          "period": "1850-1899",
+          "text": "In a 6–2 decision in United States v. Wong Kim Ark, the Supreme Court affirmed that the 14th Amendment guarantees birthright citizenship to virtually anyone born on U.S. soil, regardless of race or their parents' nationality."
+        },
+        {
+          "needsVerification": false
+        }
+      ],
+      "culturalSignificance": "Within Chinese and Chinese American culture, the mural transforms this wall into a statement of belonging, dignity, and collective agency against a long history of being treated as \"perpetual foreigners.\" By centering Wong Kim Ark alongside early Chinese immigrants and the Chinese Six Companies who funded his legal defense, the piece celebrates community solidarity and mutual aid as core pillars of Chinese American survival and civil rights advocacy.",
       "researchNotes": [],
       "name": "Wong Kim Ark Mural",
       "latitude": 37.793311,
       "verificationStatus": "needs-review",
-      "broaderConnection": "Work in progress",
+      "broaderConnection": "Positioned at the southwest corner of Grant Avenue and Sacramento Street, the mural is steps away from 751 Sacramento Street, where Wong Kim Ark was born in 1873. Its imagery visually brings together 19th-century Chinatown streets, the San Francisco Bay where Wong was detained, and portraits of the Chinese Consolidated Benevolent Association leaders who organized his defense during the Chinese Exclusion era.",
       "longitude": -122.406012,
       "gallery": [],
       "address": "San Francisco, CA 94108",
@@ -1248,25 +1376,56 @@
       "dateSummary": "Painted in June 2026",
       "chineseName": "",
       "sources": [],
-      "preservationConnection": "Work in progress",
+      "preservationConnection": "Paired with an on-site plaque and CHSA's K–12 educational curriculum, the mural anchors an otherwise overlooked civil rights milestone directly in the neighborhood's living streetscape. By translating legal and archival history into accessible public art, it ensures that future generations of residents, students, and visitors encounter Wong Kim Ark's story as a foundational chapter of both Chinatown and American constitutional history.",
       "id": "wong-kim-ark-mural",
       "image": {
-        "src": "",
+        "src": "/images/img_5259.jpg",
         "alt": "",
         "credit": "",
         "license": ""
       },
-      "description": "Wong Kim Ark was an American-born Chinese laborer whose legal battle established the foundational principle of birthright citizenship in the United States. He was born in San Francisco in 1873 to Chinese immigrants who ran a merchant business in Chinatown and were legal residents in the U.S.",
+      "description": "Commissioned by the Chinese Historical Society of America (CHSA) and Chinese for Affirmative Action (CAA) and completed in June 2026, the mural \"I Am an American\" was painted by Twin Walls Mural Company (Elaine Chu and Marina Perez-Wong) and Norman \"Vogue\" Chuck at 701 Grant Avenue. Created during national debates over birthright citizenship, the artwork honors San Francisco Chinatown native Wong Kim Ark, whose 1898 Supreme Court victory affirmed the 14th Amendment's Citizenship Clause for all children born on U.S. soil.",
       "category": "Mural Art"
     },
     {
-      "historicalEvents": [],
-      "culturalSignificance": "Work in progress",
+      "historicalEvents": [
+        {
+          "needsVerification": false,
+          "date": "2020",
+          "text": "Early co-builders and supporters laid the groundwork for the Chinese Queer Museum in 2020, emerging alongside online queer organizing and deepening censorship pressures in China during the pandemic era.",
+          "period": "2000-present"
+        },
+        {
+          "needsVerification": false,
+          "date": "2022",
+          "period": "2000-present",
+          "text": "Founder Xiangqi Chen, a longtime Chinese LGBTQ+ activist who had founded grassroots lesbian and queer cultural spaces in Shanghai, came to the United States in 2022 as a visiting scholar at Georgetown University."
+        },
+        {
+          "needsVerification": false,
+          "date": "2024",
+          "text": "Following visibility in San Francisco's Asian Art Museum programming and a residency with the Chinese Culture Center of San Francisco (CCC), the OUT | 出 | MUSEUM pilot exhibition opened at 41 Ross Alley in San Francisco's Chinatown in April 2024, later preserved as a 3D archive.",
+          "period": "2000-present"
+        },
+        {
+          "needsVerification": false,
+          "date": "2025",
+          "period": "2000-present",
+          "text": "The museum built momentum, community partnerships, and archive initiatives as it prepared to establish a dedicated physical presence in Chinatown."
+        },
+        {
+          "needsVerification": false,
+          "date": "2026",
+          "period": "2000-present",
+          "text": "OUT Museum celebrated its grand opening in May 2026 (including a May 29 celebration and ribbon-cutting) on Clay Street in San Francisco's Chinatown as a volunteer-run Chinese-language queer museum and archive, followed by summer exhibitions and Pride visibility."
+        }
+      ],
+      "culturalSignificance": "Within Chinese and diasporic queer culture, OUT Museum is a home where LGBTQ+ people from China and the Chinese diaspora can tell their stories in their own languages and cultural idioms. Its exhibits—spanning personal memory, opera-inspired work, and queer resilience—challenge invisibility and stigma while celebrating solidarity across generations and borders.",
       "researchNotes": [],
       "name": "OUT Museum",
       "latitude": 37.793804,
-      "verificationStatus": "needs-review",
-      "broaderConnection": "Work in progress",
+      "verificationStatus": "verified-secondary",
+      "broaderConnection": "Located in San Francisco's Chinatown, the museum links contemporary Chinese queer visibility to a neighborhood shaped by migration, survival, and community institution-building. Operating alongside historic Chinatown cultural spaces and partner institutions like CCC, it expands what counts as Chinatown heritage by bringing queer lives directly into the neighborhood's cultural map.",
       "longitude": -122.408547,
       "gallery": [],
       "address": "949 Clay St, San Francisco, CA 94108",
@@ -1274,9 +1433,14 @@
         "2000-present"
       ],
       "dateSummary": "Museum opened here 2026",
-      "chineseName": "",
-      "sources": [],
-      "preservationConnection": "Work in progress",
+      "chineseName": "華語酷兒博物館",
+      "sources": [
+        {
+          "title": "OUT Museum",
+          "publisher": "OUT Museum"
+        }
+      ],
+      "preservationConnection": "Through exhibitions and initiatives such as The Archives Breathing Project, OUT Museum documents and safeguards Chinese-language queer histories, artworks, and lived experiences that might otherwise be lost to censorship, displacement, or archival silence. By pairing community-driven archiving with public exhibitions, it preserves living queer memory for both current residents and future researchers.",
       "id": "out-museum",
       "image": {
         "src": "",
@@ -1284,17 +1448,36 @@
         "credit": "",
         "license": ""
       },
-      "description": "OUT Museum is the world's first Chinese-language queer museum and archive. What matters is not the size of the space or the number of objects it holds, but the practice of coming “out”: acting so that community history comes alive and individual voices carry.",
+      "description": "Founded by LGBTQ+ activist Xiangqi Chen after years of grassroots organizing in Shanghai and subsequent work in the United States, OUT Museum grew out of early co-building efforts starting in 2020 and a 2024 pilot exhibition at 41 Ross Alley in partnership with the Chinese Culture Center of San Francisco. In May 2026, it opened as a Chinese-language queer museum and archive on Clay Street in San Francisco's Chinatown to center Chinese queer voices and art.",
       "category": "Museum"
     },
     {
-      "historicalEvents": [],
-      "culturalSignificance": "Work in progress",
+      "historicalEvents": [
+        {
+          "needsVerification": false,
+          "date": "2010",
+          "period": "2000-present",
+          "text": "In 2010, the San Francisco Arts Commission selected Yumei Hou to design artwork for the new Chinatown Central Subway station."
+        },
+        {
+          "needsVerification": false,
+          "date": "2022",
+          "period": "2000-present",
+          "text": "Hou's paper-cut designs were translated into large laser-cut stainless steel panels painted vibrant red, and Yangge: Dance of the Bride and Yangge: Dance of the New Year at Chinatown–Rose Pak Station was fabricated and installed with Gizmo Art Production."
+        },
+        {
+          "needsVerification": false,
+          "date": "2023",
+          "period": "2000-present",
+          "text": "Public transit service opened at Chinatown–Rose Pak Station on February 19, 2023."
+        }
+      ],
+      "culturalSignificance": "Within Chinese and Chinese American culture, the works celebrate communal festivity, storytelling, and folk performance through the recognizable visual language of red paper-cuts and Yangge movement. By uniting wedding pageantry, Lunar New Year dance, and classic literary figures on a grand art piece, the sculptures transform a part of commuting into a vivid celebration of joyous heritage.",
       "researchNotes": [],
       "name": "Yumei Hou's Yangge: Dance of the Bride and Yangge: Dance of the New Year",
       "latitude": 37.794805,
-      "verificationStatus": "needs-review",
-      "broaderConnection": "Work in progress",
+      "verificationStatus": "verified-secondary",
+      "broaderConnection": "Located inside the Chinatown–Rose Pak station in the heart of San Francisco's Chinatown, the sculptures connect the neighborhood's living cultural traditions with a major modern civic transit milestone. Created by a longtime Chinatown artist recognized by the Chinese Culture Center, they root contemporary public infrastructure in decades of Chinese American artistic labor and neighborhood identity.",
       "longitude": -122.408069,
       "gallery": [],
       "address": "Southwest corner of Stockton Street and Washington Street",
@@ -1303,16 +1486,22 @@
       ],
       "dateSummary": "Installed in 2022",
       "chineseName": "",
-      "sources": [],
-      "preservationConnection": "Work in progress",
+      "sources": [
+        {
+          "title": "Dance by Yumei Hou",
+          "url": "https://artandarchitecture-sf.com/dance-by-yumei-you.html",
+          "publisher": "Art and Architecture SF"
+        }
+      ],
+      "preservationConnection": "Transforming delicate traditional paper-cutting into durable red stainless steel ensures that intricate folk motifs and ceremonial imagery stay prominent in a high-traffic public space. By placing Yangge dance and Journey to the West storytelling directly before riders of all ages, the artworks keep folk traditions visible and active within contemporary urban life.",
       "id": "yumei-hou-dance-of-the-bride",
       "image": {
-        "src": "",
+        "src": "/images/img_5284.jpg",
         "alt": "",
         "credit": "",
         "license": ""
       },
-      "description": "The works, Yangge: Dance of the Bride and Yangge: Dance of the New Year, are inspired by the Yangge (Rice Sprout Song), a popular folk dance from the northern provinces of China, which typically involves groups of people dancing in a variety of costumes to celebrate happy occasions.",
+      "description": "Created by Chinatown-based paper-cutting artist Yumei Hou and installed at the Chinatown–Rose Pak Central Subway station (with fabrication and installation recorded in February 2022), the two works scale up her traditional paper-cutting practice into large red laser-cut stainless steel screens. Both pieces draw their titles from Yangge (\"Rice Sprout Song\"), a folk dance tradition from northern China, depicting a Manchu wedding celebration with a bride in a sedan chair, musicians, stilt walkers, and fan dancers in Dance of the Bride, alongside Journey to the West figures (Tang Monk, Sand Monk, Pig, and Monkey King) and dragon and lion dancers in Dance of the New Year.",
       "category": "Public Art"
     }
   ]
