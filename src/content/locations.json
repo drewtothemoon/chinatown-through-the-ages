@@ -681,17 +681,17 @@
         {
           "date": "December 2025",
           "period": "2000-present",
-          "text": "Owner Lala Huo quietly opened Unbound in a Waverly Place storefront that once sold Chinese medicine, followed by a grand opening in 2026.",
+          "text": "Owner Lala Huo quietly opened Unbound in a Waverly Place storefront that once sold Chinese medicine, followed by a grand opening in 2026. It opened as Chinatown’s only Chinese-language bookstore, bringing literary spaces back to the neighborhood after years of closures. ",
           "needsVerification": true
         },
         {
           "date": "2026",
           "period": "2000-present",
-          "text": "The store hosts book talks, reading clubs, film screenings, and other events, many in Chinese.",
+          "text": "It quickly became more than just a shop by hosting regular book talks, author readings, and community gatherings, found on their Luma events page, that bring together multilingual readers and local organizers. ",
           "needsVerification": false
         }
       ],
-      "culturalSignificance": "A bookstore is a place to keep a language alive: to read it, buy it, and talk about it. Unbound's events bring together different parts of the Chinese-speaking community and show that Chinatown's culture is still being created, not only remembered.",
+      "culturalSignificance": "Unbound works as a welcoming \"third space\" where Cantonese, Mandarin, and English speakers can hang out over coffee and books. It pushes back against the idea that Chinatown is just a tourist spot or stuck in the past, showing there is still a huge demand for Chinese literature, art, and conversation right in the neighborhood. ",
       "researchNotes": [
         "The group's draft calls Unbound Chinatown's only Chinese-language bookstore; sources say \"only independent\" one, and at least one other shop sells some Chinese books. Confirm wording.",
         "If possible, ask the owner for a short quote about why she opened the store (with permission)."
@@ -699,14 +699,14 @@
       "name": "Unbound Bookstore",
       "latitude": 37.79387,
       "verificationStatus": "needs-review",
-      "broaderConnection": "Unbound represents Chinatown's newest chapter: new immigrants and younger residents adding to a neighborhood with more than 170 years of history.",
+      "broaderConnection": "Just like early Chinatown newspapers, reading rooms, and Freedom Schools kept immigrants connected to their roots and political movements, Unbound Bookstore carries on that tradition of using books and print culture to build community. ",
       "longitude": -122.40666,
       "gallery": [],
-      "address": "38 Waverly Place",
+      "address": "38 Waverly Place ",
       "relevantPeriods": [
         "2000-present"
       ],
-      "dateSummary": "Opened 2025 · Chinese-language bookstore, coffee bar, and community space",
+      "dateSummary": "Bookstore and Community Space · Opened in 2025 · Chinese-language bookstore, coffee shop and community space. ",
       "chineseName": "格外书店",
       "sources": [
         {
@@ -722,7 +722,7 @@
           "note": ""
         }
       ],
-      "preservationConnection": "Preservation is not only about old buildings. New spaces like Unbound keep Chinese language and reading culture part of everyday life in Chinatown.",
+      "preservationConnection": "By keeping Chinese-language books physically accessible in the middle of Chinatown and hosting live events, Unbound Bookstore helps keep language heritage alive, supports diaspora writers, and connects both longtime residents and younger generations to their culture. ",
       "id": "unbound-books",
       "image": {
         "src": "",
@@ -730,7 +730,7 @@
         "credit": "",
         "license": ""
       },
-      "description": "Unbound (格外书店) is a bookstore, coffee bar, and community space on Waverly Place. Most of its books are in Chinese. It opened after Chinatown had lost all of its bookstores, at a time when there were very few places in San Francisco to buy and read Chinese-language books.",
+      "description": "Chinatown used to have a lot of Chinese-language bookstores where immigrants, elders and families could easily find books from home. Over the years, rising rents and changing times forces all of them to shut down. leaving the oldest Chinatown in North America without a single dedicated Chinese Language bookstore. Unbound Bookstore opened in 2025 to bring that back, mixing an independent Chinese-language bookstore with a coffee shop and a community hangout spot. ",
       "category": "Bookstore & Community Space"
     },
     {
@@ -1179,7 +1179,8 @@
         {
           "needsVerification": false,
           "date": "Pre-Chinese Settlement",
-          "text": "Before Chinese settlement expanded across the area, gambling houses patronized by Spanish-speaking residents operated along the small street linking Clay and Washington Streets. As Chinese residents moved in and crowded out Spanish occupants, the alley became known as Sun Louie Sun Hong (\"New Spanish Alley\")."
+          "text": "Before Chinese settlement expanded across the area, gambling houses patronized by Spanish-speaking residents operated along the small street linking Clay and Washington Streets. As Chinese residents moved in and crowded out Spanish occupants, the alley became known as Sun Louie Sun Hong (\"New Spanish Alley\").",
+          "period": "1850-1899"
         },
         {
           "needsVerification": false,
@@ -1359,9 +1360,6 @@
           "date": "1898",
           "period": "1850-1899",
           "text": "In a 6–2 decision in United States v. Wong Kim Ark, the Supreme Court affirmed that the 14th Amendment guarantees birthright citizenship to virtually anyone born on U.S. soil, regardless of race or their parents' nationality."
-        },
-        {
-          "needsVerification": false
         }
       ],
       "culturalSignificance": "Within Chinese and Chinese American culture, the mural transforms this wall into a statement of belonging, dignity, and collective agency against a long history of being treated as \"perpetual foreigners.\" By centering Wong Kim Ark alongside early Chinese immigrants and the Chinese Six Companies who funded his legal defense, the piece celebrates community solidarity and mutual aid as core pillars of Chinese American survival and civil rights advocacy.",
