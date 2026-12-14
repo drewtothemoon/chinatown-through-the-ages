@@ -738,13 +738,13 @@
         {
           "date": "1850s",
           "period": "1850-1899",
-          "text": "District associations formed by immigrants from different regions of Guangdong began working together; this alliance became known as the \"Six Companies.\"",
+          "text": "District associations formed by immigrants from different regions of Guangdong began working together. This alliance became known as the \"Six Companies.\" \n",
           "needsVerification": false
         },
         {
           "date": "1882",
           "period": "1850-1899",
-          "text": "The Six Companies was formally established — the same year Congress passed the Chinese Exclusion Act.",
+          "text": "The Six Companies was formally established the same year Congress passed the Chinese Exclusion Act. ",
           "needsVerification": false
         },
         {
@@ -756,7 +756,7 @@
         {
           "date": "1901",
           "period": "1900-1949",
-          "text": "Officially incorporated as the Chinese Consolidated Benevolent Association (CCBA).",
+          "text": "It was officially incorporated as the Chinese Consolidated Benevolent Association (CCBA).",
           "needsVerification": false
         },
         {
@@ -769,10 +769,10 @@
           "date": "Today",
           "period": "2000-present",
           "text": "The CCBA remains active as an umbrella organization for Chinatown associations at its Stockton Street headquarters.",
-          "needsVerification": true
+          "needsVerification": false
         }
       ],
-      "culturalSignificance": "For decades the CCBA was regarded as the main voice of Chinatown and of Chinese Americans more broadly. Its history shows how immigrants built their own systems of governance, welfare, and education when excluded from mainstream society.",
+      "culturalSignificance": "Sitting at 843 Stockton Street, the CCBA building stands as a major symbol of self-governance and survival. For over a hundred years, it acted like Chinatown’s \"City Hall,\" showing how immigrants built their own support systems when the U.S. legal system denied them citizenship and basic rights. ",
       "researchNotes": [
         "Research pending: when was the 843 Stockton St headquarters built or acquired?",
         "Some sources date the organization's origins to 1849 (a 175th anniversary was celebrated in 2024). Confirm founding chronology with CHSA.",
@@ -781,7 +781,7 @@
       "name": "Chinese Consolidated Benevolent Association (Chinese Six Companies)",
       "latitude": 37.79375,
       "verificationStatus": "needs-review",
-      "broaderConnection": "The CCBA's legal work connects Chinatown to landmark national history — including the Wong Kim Ark case, which still shapes the meaning of U.S. citizenship today.",
+      "broaderConnection": "The CCBA’s story follows the exact timeline of Chinese American history. From Gold Rush mutual aid and fighting back during the Exclusion Era to rebuilding after the 1906 earthquake and doing modern civic work. ",
       "longitude": -122.40819,
       "gallery": [
         {
@@ -799,7 +799,7 @@
         "1950-1999",
         "2000-present"
       ],
-      "dateSummary": "Organized 1850s · Formally established 1882 · Incorporated 1901",
+      "dateSummary": "Community Organization · Organized 1850s · Formally established 1882 · Incorporated 1901 ",
       "chineseName": "",
       "sources": [
         {
@@ -821,7 +821,7 @@
           "note": "Shared with our group in November 2026."
         }
       ],
-      "preservationConnection": "By supporting Chinese-language education (including Chinese Central High School since 1888) and community celebrations, the CCBA helped pass language and traditions to U.S.-born generations.",
+      "preservationConnection": "Along with keeping up its historic Stockton Street headquarters and traditional community rituals (like cemetery ceremonies honoring early pioneers), the CCBA has teamed up with historians and volunteers, including David Lei and Anna Eng, to digitize its massive archive of historical records so over a century of community history isn't lost.  ",
       "id": "ccba-six-companies",
       "image": {
         "src": "/images/ccba-david-lei.jpg",
@@ -829,8 +829,8 @@
         "credit": "Photo: EDUC 155AC project team. David Lei leading our tour at the CCBA",
         "license": "© 2026 EDUC 155AC project team, shared with permission"
       },
-      "description": "During the exclusion era, Chinese immigrants were denied many legal rights and public services. The Six Companies stepped in: it settled disputes among members, represented Chinatown in dealings with city, state, and federal governments, hired lawyers to fight anti-Chinese laws, and opened a Chinese-language school.",
-      "category": "Community Organization"
+      "description": "Started in the 1850s as a group of regional district associations representing immigrants from different parts of Guangdong province, the Chinese Six Companies (officially the Chinese Consolidated Benevolent Association, or CCBA) formed during the Gold Rush to help Chinese newcomers find housing, jobs, and support when the city shut them out of basic services. It was formally established in 1882. The same year the Chinese Exclusion Act passed and was incorporated in 1901. ",
+      "category": "Community Organization "
     },
     {
       "historicalEvents": [
