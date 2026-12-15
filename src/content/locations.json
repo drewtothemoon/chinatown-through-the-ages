@@ -837,19 +837,19 @@
         {
           "date": "1874",
           "period": "1850-1899",
-          "text": "The Occidental Mission Home for Girls was founded by Presbyterian women.",
+          "text": "Opened on Sacramento Street as a safe space offering housing, education, and job training for vulnerable Chinese women and kids. ",
           "needsVerification": false
         },
         {
           "date": "1895",
           "period": "1850-1899",
-          "text": "Donaldina Cameron arrived as a sewing teacher; she later led the home until her retirement in 1934.",
+          "text": "Donaldina Cameron arrived as a sewing teacher. She later led the home until her retirement in 1934.",
           "needsVerification": false
         },
         {
           "date": "1906–1908",
           "period": "1900-1949",
-          "text": "The home was destroyed in the earthquake and fire, then rebuilt at 920 Sacramento Street, where it still stands.",
+          "text": "The original building burned down in the 1906 earthquake and fire, so the community rebuilt the iconic red-brick building, designed by architect Julia Morgan, around 1907–1908. ",
           "needsVerification": true
         },
         {
@@ -861,11 +861,11 @@
         {
           "date": "Today",
           "period": "2000-present",
-          "text": "Cameron House operates at the same address, serving low-income Asian immigrant families and youth.",
+          "text": "It grew from a residential rescue home into a full community center supporting youth, families, and seniors. \n",
           "needsVerification": false
         }
       ],
-      "culturalSignificance": "Cameron House is remembered for sheltering vulnerable women and girls, and later for decades of youth programs, social services, and leadership development in Chinatown. Its history also raises important questions about the role of Christian missions and outsiders' views of Chinese culture.",
+      "culturalSignificance": "Cameron House captures both the complicated history of early missionary work in Chinatown and the lasting power of women-centered safety and community care. Its red-brick building, now an official San Francisco Landmark, is one of the most recognizable anchors in the neighborhood. ",
       "researchNotes": [
         "Was the pre-1906 home also at 920 Sacramento? Sources differ — confirm.",
         "Add critical perspectives on the mission's approach (e.g., historian Peggy Pascoe's work on Protestant rescue homes) — research pending.",
@@ -874,7 +874,7 @@
       "name": "Cameron House",
       "latitude": 37.79318,
       "verificationStatus": "verified-secondary",
-      "broaderConnection": "The home's history connects to how exclusion-era laws shaped Chinatown's family life — creating a largely male \"bachelor society\" and a vulnerable position for women.",
+      "broaderConnection": "In the late 1800s and early 1900s, harsh immigration laws created a massive gender imbalance in Chinatown and fueled exploitation. Watching Cameron House shift from a protective shelter into a multi-generational youth and family center shows how Chinatown evolved from a mostly male \"bachelor society\" into a family neighborhood. ",
       "longitude": -122.40841,
       "gallery": [],
       "address": "920 Sacramento St",
@@ -883,7 +883,7 @@
         "1900-1949",
         "2000-present"
       ],
-      "dateSummary": "Mission home founded 1874 · Rebuilt c. 1907–1908 · Renamed 1942",
+      "dateSummary": "Community Organization · Mission home founded 1874· Rebuilt c. 1907–1908 · Renamed 1942",
       "chineseName": "",
       "sources": [
         {
@@ -905,7 +905,7 @@
           "note": ""
         }
       ],
-      "preservationConnection": "As a long-running organization at its original post-1906 address, Cameron House preserves institutional memory and continues to serve immigrant families — a form of preservation through ongoing community service.",
+      "preservationConnection": "Today, Cameron House keeps Chinatown’s community strong through bilingual family services, youth leadership programs, and local traditions like its annual Carnival, while also partnering with historians to digitize its old records so future generations can learn from the women who lived and organized there. ",
       "id": "cameron-house",
       "image": {
         "src": "",
@@ -913,7 +913,7 @@
         "credit": "",
         "license": ""
       },
-      "description": "In the late 1800s, exclusion laws made it very hard for Chinese women to immigrate legally, and some women and girls were trafficked into forced labor and prostitution. The mission home sheltered women and girls who escaped or were removed from these situations. Over time it became a broader community and youth center.",
+      "description": "Originally opened in 1874 as the Occidental Mission Home by the Presbyterian Church at 920 Sacramento Street, this place started as a safe shelter for Chinese women and girls who had been trafficked into prostitution or forced labor in San Francisco. In 1895, Donaldina Cameron joined the staff and spent forty years leading rescues and fighting for women's safety, which eventually led the organization to rename itself Donaldina Cameron House in 1942. ",
       "category": "Community Organization"
     },
     {
