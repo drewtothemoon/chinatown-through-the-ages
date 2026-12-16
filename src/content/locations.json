@@ -307,23 +307,23 @@
         {
           "date": "1906",
           "period": "1900-1949",
-          "text": "The earthquake and fire destroyed Chinatown, and some city officials pushed to move the Chinese community to another part of the city.",
+          "text": "Earthquake and fire destroy Chinatown, and some city officials push to force the Chinese community to another part of the city.",
           "needsVerification": false
         },
         {
           "date": "1907–1908",
           "period": "1900-1949",
-          "text": "Merchant Look Tin Eli, manager of the Sing Chong bazaar, raised money from investors in Hong Kong and China and hired architect T. Paterson Ross and engineer A. W. Burgren to rebuild. The Sing Fat (1907) and Sing Chong (1908) buildings, with pagoda-style corner towers, were among the first buildings completed in the new Chinatown.",
+          "text": "Merchant Look Tin Eli, manager of the Sing Chong bazaar, raises money from investors in Hong Kong and China and hires architect T. Paterson Ross and engineer A. W. Burgren to rebuild. The Sing Fat (1907) and Sing Chong (1908) buildings, with distinctive pagoda roofs, are among the first buildings completed in the new Chinatown. ",
           "needsVerification": true
         },
         {
           "date": "Today",
           "period": "2000-present",
-          "text": "Both buildings still stand at Grant and California, at what was the entrance to pre-1906 Chinatown.",
+          "text": "Both buildings still stand at Grant and California, at what was historically the entrance to pre-1906 Chinatown.",
           "needsVerification": false
         }
       ],
-      "culturalSignificance": "These two buildings helped create the look that most people now associate with Chinatown. That style was a strategy: by making Chinatown a tourist attraction, merchants gave the city an economic reason to let the community stay. The buildings were designed by white American architects, which raises questions about who shaped Chinatown's image.",
+      "culturalSignificance": "These two buildings pioneered look that most people now associate with Chinatown. They also represent the acumen and tenacity of the Chinatown community at the turn of the century. Even as the community reeled from the 1906 catastrophe, they refused give up their rightful home.",
       "researchNotes": [
         "The group's draft says these were THE first buildings after 1906; sources say \"among the first.\" Confirm with CHSA.",
         "Exact addresses differ between sources (615 Grant Ave vs. 685 California St for Sing Chong).",
@@ -332,7 +332,7 @@
       "name": "Sing Chong and Sing Fat Buildings",
       "latitude": 37.79252,
       "verificationStatus": "needs-review",
-      "broaderConnection": "The rebuilding shows how Chinese Americans used limited power to resist displacement during the exclusion era, by turning the city's interest in tourism to their advantage.",
+      "broaderConnection": "The rebuilding shows how Chinese Americans leveraged their limited power to resist displacement during a hostile period. It also predicts Chinatown's modern-day status as both living community and tourist attraction.",
       "longitude": -122.40598,
       "gallery": [],
       "address": "Grant Ave at California St (Sing Chong: 601–615 Grant Ave; Sing Fat: 555–597 Grant Ave)",
@@ -340,7 +340,7 @@
         "1900-1949",
         "2000-present"
       ],
-      "dateSummary": "Built 1907–1908 · Among the first buildings rebuilt after 1906",
+      "dateSummary": "Built 1907–1908 · Among the first buildings rebuilt after earthquake",
       "chineseName": "",
       "sources": [
         {
@@ -362,7 +362,7 @@
           "note": ""
         }
       ],
-      "preservationConnection": "The buildings are physical evidence of how the community kept its neighborhood after 1906. They also invite the question raised by researchers like Xie & Batunova (2019): does preserving a building's \"Chinese\" look also preserve the community's culture?",
+      "preservationConnection": "The buildings are physical proof of how the community held onto their neighborhood even after complete destruction.",
       "id": "sing-chong-sing-fat",
       "image": {
         "src": "",
@@ -370,7 +370,7 @@
         "credit": "",
         "license": ""
       },
-      "description": "After the 1906 earthquake and fire, Chinatown's future was uncertain: some officials wanted to relocate Chinese residents away from valuable land near downtown. Chinese merchants responded by rebuilding quickly and deliberately. Led by Look Tin Eli, they commissioned buildings with curved pagoda-style towers and decorative eaves designed to make Chinatown look distinctively \"Oriental\" to visitors.",
+      "description": "After the 1906 earthquake and fire, Chinatown's future hung in the balance. Land in downtown San Francisco had become valuable, and many wanted the Chinese to be forced to rebuild farther away from the center of the city. Chinese merchants responded by rebuilding quickly and purposefully. Led by Look Tin Eli, they commissioned new buildings designed to give Chinatown a cohesive \"Oriental\" look that appealed to visitors, the first of which were the Sing Chong and Sing Fat buildings. This resulted in the distinctive architecture Chinatown is famous for today.",
       "category": "Historic Building"
     },
     {
