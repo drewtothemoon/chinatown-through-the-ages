@@ -209,41 +209,35 @@
         {
           "date": "c. 1849",
           "period": "1850-1899",
-          "text": "The alley was reportedly first laid out next to the house of pioneer merchant Charles L. Ross, for whom it is named. It is often described as the oldest alley in San Francisco.",
+          "text": "The alley is first laid out next to the house of pioneer merchant Charles L. Ross, for whom it is named. This makes it one of the oldest alleys in San Francisco.",
           "needsVerification": true
         },
         {
           "date": "1889",
           "period": "1850-1899",
-          "text": "An 1889 city ordinance banned the iron doors used by gambling halls, including those on Ross Alley.",
+          "text": "An 1889 city ordinance bans the iron doors used by gambling halls, including those on Ross Alley.",
           "needsVerification": true
-        },
-        {
-          "date": "1898",
-          "period": "1850-1899",
-          "text": "Photographer Arnold Genthe photographed the alley as \"The Street of the Gamblers,\" one of many outsider images that shaped how white Americans saw Chinatown.",
-          "needsVerification": false
         },
         {
           "date": "1906",
           "period": "1900-1949",
-          "text": "Like almost all of Chinatown, the alley's buildings were destroyed by the earthquake and fire and later rebuilt.",
+          "text": "The alley's buildings are destroyed by the San Francisco earthquake and fire and later rebuilt.",
           "needsVerification": false
         },
         {
           "date": "1962",
           "period": "1950-1999",
-          "text": "The Golden Gate Fortune Cookie Factory opened at 56 Ross Alley, where it still folds fortune cookies by hand.",
+          "text": "The Golden Gate Fortune Cookie Factory opens at 56 Ross Alley, where it still folds fortune cookies by hand.",
           "needsVerification": false
         },
         {
           "date": "Today",
           "period": "2000-present",
-          "text": "Today the alley is a well-known stop for visitors, many drawn by the fortune cookie factory. According to David Lei, it is one of 19 alleys still open in Chinatown.",
+          "text": "Today the alley is a well-known stop for visitors, with many drawn by the fortune cookie factory. ",
           "needsVerification": true
         }
       ],
-      "culturalSignificance": "The alley shows two sides of Chinatown history: the real community that lived and worked in its buildings, and the stereotyped image that outsiders created of it. Today its best-known business, the Golden Gate Fortune Cookie Factory, is a small family business that has worked here since 1962.",
+      "culturalSignificance": "The alley is at once evidence of Chinatown's vibrant industry, and also harkens back to the neighborhood's days of infamy during San Francisco's more lawless era.",
       "researchNotes": [
         "Confirm the c. 1849 date and the \"oldest alley in San Francisco\" claim with CHSA.",
         "Confirm whether the 1889 iron-door ordinance applied to Ross Alley specifically.",
@@ -253,7 +247,7 @@
       "name": "Ross Alley",
       "latitude": 37.79546,
       "verificationStatus": "needs-review",
-      "broaderConnection": "Chinatown's alleys were shaped by segregation: Chinese residents were largely confined to these few blocks, so every lane was densely used. The way outsiders depicted the alleys was also used to justify anti-Chinese policies.",
+      "broaderConnection": "Chinatown's alleys, like the neighborhood itself, were shaped by segregation. Because Chinese residents were largely confined to these few blocks, every inch of space was used, including the alleys. The dark alleys also served as a useful cudgel to justify anti-Chinese policies.",
       "longitude": -122.40736,
       "gallery": [],
       "address": "Ross Alley, between Washington St & Jackson St",
@@ -263,7 +257,7 @@
         "1950-1999",
         "2000-present"
       ],
-      "dateSummary": "One of Chinatown's oldest alleys · Named for an 1840s merchant",
+      "dateSummary": "One of San Francisco's oldest alleys ",
       "chineseName": "",
       "sources": [
         {
@@ -297,7 +291,7 @@
           "note": "Shared with our group in November 2026."
         }
       ],
-      "preservationConnection": "Preserving Ross Alley means keeping it a lived-in place with working businesses, not only a photo spot. Long-running shops like the fortune cookie factory keep craft knowledge and family livelihoods in the neighborhood.",
+      "preservationConnection": "Today, long-running shops like the fortune cookie factory keep craft knowledge and family livelihoods alive while drawing visitors to the neighborhood.",
       "id": "ross-alley",
       "image": {
         "src": "/images/ross-alley.jpg",
@@ -305,7 +299,7 @@
         "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
         "license": "© 2026 EDUC 155AC project team"
       },
-      "description": "Ross Alley is a narrow lane running between Washington and Jackson Streets, one block west of Grant Avenue. In the late 1800s, Chinatown's alleys were where much of daily life happened: crowded homes, workshops, stores, and also gambling halls. Because so few outsiders understood the neighborhood, alleys like this one were often portrayed in newspapers and photographs as mysterious or dangerous.",
+      "description": "Ross Alley is a narrow lane running between Washington and Jackson Streets, one block west of Grant Avenue. In the 19th century, this alley as home to brothels and gambling halls. ",
       "category": "Historic Street"
     },
     {
