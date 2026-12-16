@@ -3,21 +3,57 @@
     {
       "historicalEvents": [
         {
-          "date": "July 9, 1846",
+          "needsVerification": false,
+          "date": "1833",
           "period": "1850-1899",
-          "text": "Captain John B. Montgomery of the USS Portsmouth raised the first U.S. flag in the area here; the square was later named after his ship.",
-          "needsVerification": false
+          "text": "The Mexican settlement of Yerba Buena is formed around what will become known as Portsmouth Square"
         },
         {
-          "date": "1880s",
+          "needsVerification": false,
+          "date": "1846",
           "period": "1850-1899",
-          "text": "The growing Chinese community adopted the square as a gathering place, calling it \"the garden corner.\"",
-          "needsVerification": false
+          "text": "Amidst the Mexican-American War, Captain John Berrien Montgomery of the USS Portsmouth claims Yerba Buena for the United States by raising an American flag in the center of the plaza. The square is renamed after the USS Portsmouth later this year."
+        },
+        {
+          "needsVerification": false,
+          "date": "1847",
+          "period": "1850-1899",
+          "text": "California’s first public school is built in the square"
+        },
+        {
+          "needsVerification": false,
+          "date": "1849",
+          "period": "1850-1899",
+          "text": "The discovery of gold is announced to a crowd gathered in the square, launching the California Gold Rush"
+        },
+        {
+          "needsVerification": false,
+          "date": "1850",
+          "period": "1850-1899",
+          "text": "John W. Geary, the first mayor of San Francisco, holds a ceremony in the square to welcome about 300 “China Boys” to the city, and offer them Christian scripture"
+        },
+        {
+          "needsVerification": false,
+          "date": "1850",
+          "period": "1850-1899",
+          "text": "California becomes a state, and the first Admission Day celebration is held in Portsmouth Square"
+        },
+        {
+          "needsVerification": false,
+          "date": "1880",
+          "period": "1850-1899",
+          "text": "Portsmouth Square has become established as the heart of a burgeoning Chinatown. The Chinese call the Square Fa Yuhn Gok, Cantonese for “the garden corner.”"
+        },
+        {
+          "needsVerification": false,
+          "date": "1906",
+          "period": "1900-1949",
+          "text": "Portsmouth Square serves as a staging area for US troops posted in the area after the earthquake and resulting fires, and then as a refugee camp for displaced residents"
         },
         {
           "date": "1959–1963",
           "period": "1950-1999",
-          "text": "Despite strong public opposition, the Board of Supervisors approved an underground parking garage (Oct. 1959); construction from 1961 to 1963 required removing the original park.",
+          "text": "Despite strong public opposition, the Board of Supervisors approves an underground parking garage. Construction from 1961 to 1963 requires razing the original park.",
           "needsVerification": false
         },
         {
@@ -25,15 +61,9 @@
           "period": "1950-1999",
           "text": "A pedestrian bridge connecting the square to the Chinese Culture Center across Kearny Street was completed.",
           "needsVerification": false
-        },
-        {
-          "date": "Today",
-          "period": "2000-present",
-          "text": "Residents — many of them seniors living in nearby small apartments — use the square daily for exercise, card games, tai chi, and socializing.",
-          "needsVerification": false
         }
       ],
-      "culturalSignificance": "Often called the \"heart\" or \"living room\" of Chinatown, the square is where everyday cultural life happens in public: elders play xiangqi (Chinese chess) and cards, people practice tai chi in the morning, and community festivals and rallies gather here.",
+      "culturalSignificance": "Often called Chinatown's \"living room\", the plaza is a site of everyday cultural life and community. Elders play games and chat, children play, and locals practice tai chi. Community festivals, local events, and protest rallies often gather here.",
       "researchNotes": [
         "Ask CHSA about community activism and rallies held at the square (dates and events).",
         "Research current redesign plans for the square and how residents have been involved."
@@ -41,7 +71,7 @@
       "name": "Portsmouth Square",
       "latitude": 37.7947,
       "verificationStatus": "verified-secondary",
-      "broaderConnection": "The square's history mirrors Chinatown's: an early settlement site, a space the community claimed for itself despite exclusion, and later a place where city planning decisions (like the 1960s garage) were made over residents' objections.",
+      "broaderConnection": "Portsmouth Square has been present for every iteration of San Francisco's Chinatown, from its humble beginnings to its lively present. Currently, its reconstruction status reflects Chinatown's dynamic development.",
       "longitude": -122.4053,
       "gallery": [
         {
@@ -70,9 +100,24 @@
           "title": "Portsmouth Square",
           "publisher": "The Cultural Landscape Foundation",
           "url": "https://www.tclf.org/portsmouth-square"
+        },
+        {
+          "title": "Chinatown Reopens Portsmouth Square / Community gets its “living room” back",
+          "publisher": "SFGate",
+          "url": "https://www.sfgate.com/news/article/Chinatown-Reopens-Portsmouth-Square-Community-2957564.php"
+        },
+        {
+          "title": "Portsmouth Square improvement project | San Francisco Recreation and Parks",
+          "publisher": "San Francisco Recreation and Parks",
+          "url": "https://recpark.sf.gov/1166/Portsmouth-Square-Improvement-Project"
+        },
+        {
+          "title": "Portsmouth Square Historic Resource Evaluation",
+          "publisher": "MIG, Inc",
+          "url": "https://sfplanning.org/sites/default/files/documents/citywide/portsmouth-square/Portsmouth_Square_Final_Report_lores.pdf#page=111"
         }
       ],
-      "preservationConnection": "Portsmouth Square preserves intangible heritage such as games, exercise traditions, and social networks between neighbors that depend on having shared public space. Efforts to protect and redesign it show that preservation includes keeping places usable for the people who live in Chinatown today.",
+      "preservationConnection": "Portsmouth Square preserves the intangible heritage found in routine public life. Efforts to protect and improve act as a modern day example of community activism.",
       "id": "portsmouth-square",
       "image": {
         "src": "/images/cf1850_portsmouth_square-_san_francisco.jpg",
@@ -80,7 +125,7 @@
         "credit": "https://www.loc.gov/item/2018704837/",
         "license": ""
       },
-      "description": "Portsmouth Square is San Francisco's oldest public space, established in 1833 as the center of what was then known as the settlement of Yerba Buena. When Chinese immigrants settled nearby during the Gold Rush, the area around the square became the core of Chinatown. Because housing in Chinatown has long been crowded, with many families and elderly residents living in single room housing, the square functions as a shared backyard for the whole neighborhood.",
+      "description": "Portsmouth Square is San Francisco's oldest public space, established in 1833 as the center of what was then known as the settlement of Yerba Buena. When Chinese immigrants settled nearby during the Gold Rush, the area around the square became the core of Chinatown. Because housing in Chinatown has long been crowded, with many families and elderly residents living in single-room-occupancy housing, the square functions as a shared backyard for the neighborhood.",
       "category": "Public Space"
     },
     {
@@ -88,31 +133,31 @@
         {
           "date": "c. 1852–1853",
           "period": "1850-1899",
-          "text": "The temple was reportedly founded around this time, making it one of the oldest still-operating Chinese temples in the United States.",
+          "text": "The temple is reportedly founded around this time, making it one of the oldest still-operating Chinese temples in the United States.",
           "needsVerification": true
         },
         {
           "date": "1906",
           "period": "1900-1949",
-          "text": "The earthquake and fire destroyed the building, but the image of the goddess, the temple bell, and part of the altar survived.",
+          "text": "The earthquake and fire destroy the building, but the image of the goddess, the temple bell, and part of the altar survive.",
           "needsVerification": false
         },
         {
           "date": "1910",
           "period": "1900-1949",
-          "text": "The Sue Hing Benevolent Association reopened the temple on the top floor of a new four-story building on the same site.",
+          "text": "The Sue Hing Benevolent Association reopens the temple on the top floor of a new four-story building, on the same site.",
           "needsVerification": false
         },
         {
           "date": "1955–1975",
           "period": "1950-1999",
-          "text": "The temple closed in 1955 and reopened on May 4, 1975.",
+          "text": "The temple closes in 1955 and reopens on May 4, 1975.",
           "needsVerification": false
         },
         {
           "date": "Today",
           "period": "2000-present",
-          "text": "The temple remains an active place of worship that visitors may enter.",
+          "text": "The temple remains an active place of worship.",
           "needsVerification": false
         }
       ],
@@ -124,7 +169,7 @@
       "name": "Tin How Temple",
       "latitude": 37.79456,
       "verificationStatus": "needs-review",
-      "broaderConnection": "The temple's story — founded during the Gold Rush, destroyed in 1906, rebuilt by a community association, closed and later revived — follows the major turning points of Chinatown history.",
+      "broaderConnection": "The temple's story mirrors that of Chinatown's: it was founded during the Gold Rush, destroyed in the 1906 Earthquake, rebuilt by a community association, and kept alive by generations of residents.",
       "longitude": -122.407,
       "gallery": [],
       "address": "125 Waverly Place (top floor)",
@@ -138,27 +183,25 @@
       "chineseName": "",
       "sources": [
         {
-          "title": "Tin How Temple",
-          "publisher": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Tin_How_Temple",
-          "note": "Describes the 1852/1853 founding date as \"purported.\""
+          "title": "Historic Walks in San Francisco: 18 Trails Through the City's Past",
+          "publisher": "Heritage House Publishers",
+          "url": "https://books.google.com/books?hl=en&lr=&id=SMuQi_WnKyQC&oi=fnd&pg=PR7&dq=tin+how+temple+san+francisco&ots=fhXEL8a7n1&sig=QyCI_Y6I6owTZRVlyRH4---bhxE#v=onepage&q=tin%20how%20temple&f=false"
         },
         {
           "title": "Tin How Temple",
           "publisher": "Chinatownology",
-          "url": "https://chinatownology.com/tin_how_temple.html",
-          "note": ""
+          "url": "https://www.chinatownology.com/tin_how_temple.html"
         }
       ],
-      "preservationConnection": "Survival of the goddess image and bell through the 1906 fire, and the temple's reopening in 1975, show active community effort to preserve religious heritage. Its continued use means the tradition is preserved as living practice, not only as an artifact.",
+      "preservationConnection": "Survival of the goddess image and bell through the 1906 fire, and the temple's reopening in 1975, are evidence of active community efforts to preserve religious heritage, and the importance of religion to residents.",
       "id": "tin-how-temple",
       "image": {
-        "src": "",
+        "src": "/images/tin-how-temple.jpg",
         "alt": "",
-        "credit": "",
+        "credit": "https://digicoll.lib.berkeley.edu/record/178639?v=uv#?xywh=403%2C-32%2C1414%2C803",
         "license": ""
       },
-      "description": "Tin How Temple honors Mazu (called Tin How, \"Empress of Heaven,\" in Cantonese), a sea goddess who protects sailors and travelers. Many early Chinese immigrants had crossed the Pacific by ship, and temples like this gave them a place to give thanks, pray for family, and keep religious practices from home.",
+      "description": "Tin How Temple honors Mazu (called Tin How, \"Empress of Heaven,\" in Cantonese), a sea goddess who protects sailors and travelers. Many early Chinese immigrants had crossed the Pacific by ship, and temples like this gave them a place to give thanks, pray for family, and keep religious practices from home alive.",
       "category": "Religious Site"
     },
     {
