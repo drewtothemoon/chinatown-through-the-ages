@@ -919,25 +919,25 @@
     {
       "historicalEvents": [
         {
-          "date": "1850s",
+          "date": "Early 1850s",
           "period": "1850-1899",
-          "text": "Tin How Temple was reportedly established on this street in the early 1850s.",
+          "text": "Tin How Temple was reportedly founded on Waverly Place around this time.",
           "needsVerification": true
         },
         {
           "date": "After 1906",
           "period": "1900-1949",
-          "text": "Buildings were rebuilt after the earthquake, with family associations and temples on the upper floors above shops. Their decorated balconies have earned it the nickname \"the street of painted balconies.\"",
+          "text": "The community rebuilt after the earthquake. Shops occupied the ground floors, with associations and temples upstairs. The colorful balconies gave Waverly Place its nickname, “the street of painted balconies.”",
           "needsVerification": true
         },
         {
           "date": "Today",
           "period": "2000-present",
-          "text": "Family and district associations and temples still occupy many upper floors along the street.",
+          "text": "Many of the upper floors are still home to family associations, district associations, and temples.",
           "needsVerification": true
         }
       ],
-      "culturalSignificance": "Waverly Place shows how Chinatown's community institutions are layered vertically: everyday businesses at street level, and associations and temples above, marked by colorful balconies. It is one of the best places to see the network of associations that has supported Chinatown's residents.",
+      "culturalSignificance": "For immigrants far from home, having a place to meet people who spoke the same dialect or came from the same region could make it easier to settle in. Some of those meeting places are still right above the shops people walk past today.",
       "researchNotes": [
         "Research pending: which specific associations and temples are on Waverly Place today?",
         "Confirm origin and date of the \"street of painted balconies\" nickname.",
@@ -946,16 +946,16 @@
       "name": "Waverly Place",
       "latitude": 37.7933,
       "verificationStatus": "needs-review",
-      "broaderConnection": "Family and district associations were central to Chinatown's self-governance during the exclusion era, when Chinese immigrants were shut out of many mainstream institutions.",
+      "broaderConnection": "During the Chinese exclusion era, Chinese immigrants were shut out of many institutions outside Chinatown. Associations like the ones on Waverly Place gave residents a way to organize, look after one another, and handle problems within the neighborhood.",
       "longitude": -122.40672,
       "gallery": [],
-      "address": "Waverly Place, between Sacramento St & Washington St",
+      "address": "Waverly Place, between Sacramento and Washington Streets",
       "relevantPeriods": [
         "1850-1899",
         "1900-1949",
         "2000-present"
       ],
-      "dateSummary": "Associations & temples above storefronts · Rebuilt after 1906",
+      "dateSummary": "Associations and temples above storefronts · Rebuilt after 1906",
       "chineseName": "",
       "sources": [
         {
@@ -971,7 +971,7 @@
           "note": ""
         }
       ],
-      "preservationConnection": "Associations on Waverly Place continue to host celebrations, ancestor veneration, and gatherings that keep regional dialects and family traditions alive. The street's architecture itself is a preserved record of post-1906 rebuilding.",
+      "preservationConnection": "Families still gather on Waverly Place to celebrate holidays and honor their ancestors. At these gatherings, younger relatives can hear the dialect their family speaks and take part in traditions that earlier generations brought to San Francisco.",
       "id": "waverly-place",
       "image": {
         "src": "",
@@ -979,7 +979,7 @@
         "credit": "",
         "license": ""
       },
-      "description": "Waverly Place is a short street one block west of Grant Avenue. Its upper floors house family associations (organizations for people who share a surname) and district associations (for people from the same region of China), along with temples. For immigrants far from home, these associations offered housing help, job connections, loans, and a sense of belonging.",
+      "description": "Waverly Place is a short street one block west of Grant Avenue. If you look up from the shops, you can see the balconies of temples and associations on the floors above. Family associations brought together people who shared a last name, while district associations connected people from the same part of China. For someone who had just arrived in San Francisco, one of these groups could help them find a room, hear about a job, or borrow money.",
       "category": "Historic Street"
     },
     {
@@ -987,47 +987,41 @@
         {
           "date": "April 1888",
           "period": "1850-1899",
-          "text": "The school that became Chinese Central High School opened at 777 Sacramento Street as the San Francisco Chinese-Western School, with 16 students in two classes.",
+          "text": "With support from the Chinese Six Companies, the San Francisco Chinese-Western School opened at 777 Sacramento Street. It started with 16 students in two classes and later became Chinese Central High School.",
           "needsVerification": false
         },
         {
           "date": "1909",
           "period": "1900-1949",
-          "text": "After the 1906 earthquake, the school moved into the second and third floors of the Chinese Six Companies (CCBA) building on Stockton Street.",
+          "text": "After the 1906 earthquake, the school moved into the upper floors of the Chinese Six Companies building on Stockton Street.",
           "needsVerification": false
         },
         {
           "date": "1920",
           "period": "1900-1949",
-          "text": "Girls were admitted for the first time, after 31 years as an all-boys school.",
+          "text": "The school admitted girls for the first time.",
           "needsVerification": false
         },
         {
           "date": "1927",
           "period": "1900-1949",
-          "text": "The school acquired its own campus next door at 827–829 Stockton Street.",
+          "text": "The school got its own campus next door at 827–829 Stockton Street.",
           "needsVerification": false
         },
         {
-          "date": "1940s",
+          "date": "1940s–1970s",
           "period": "1900-1949",
-          "text": "Cameron House began youth sports programs for Chinatown children.",
-          "needsVerification": false
-        },
-        {
-          "date": "1970s",
-          "period": "1950-1999",
-          "text": "Cameron House added the raised \"Upper Deck\" basketball court, three stories above the ground.",
+          "text": "Cameron House began offering youth sports in the 1940s and added the raised basketball court in the 1970s.",
           "needsVerification": false
         },
         {
           "date": "Today",
           "period": "2000-present",
-          "text": "Chinese Central High School teaches Chinese language and culture to students from kindergarten through 12th grade (767 students in 2024). The Upper Deck Court stays private, used by families connected to Cameron House.",
+          "text": "Chinese Central High School teaches students from kindergarten through 12th grade. It had 767 students in 2024. Families connected to Cameron House still use the Upper Deck.",
           "needsVerification": false
         }
       ],
-      "culturalSignificance": "For generations of Chinatown children, these spaces have been where they learned to read and write Chinese after regular school, and where they played sports with friends. According to David Lei, who guided our tour, well-known athletes have filmed advertisements on the Upper Deck Court. A 2022 Courts of the World article names a Stephen Curry Muscle Milk commercial, along with films such as The Pursuit of Happyness and Sister Act 2.",
+      "culturalSignificance": "For generations of kids, this block has been part of growing up in Chinatown. Students could spend the afternoon learning to read and write Chinese or playing basketball with friends. On the walking tour, David Lei told our group that athletes have filmed commercials on the Upper Deck. One example mentioned by Courts of the World is a Muscle Milk commercial featuring Stephen Curry.",
       "researchNotes": [
         "Ask David Lei for more detail on the ads filmed on the court.",
         "Ask Chinese Central High School whether we may name them as a partner or add a quote."
@@ -1035,17 +1029,17 @@
       "name": "Upper Deck Court & Chinese Central High School",
       "latitude": 37.79347,
       "verificationStatus": "verified-secondary",
-      "broaderConnection": "Chinese-language schools grew up during the exclusion era, when Chinese American children faced segregation in public schools. Community-run schools and youth centers made sure children kept their language and had safe places to gather.",
+      "broaderConnection": "Chinese Central High School opened when Chinese American children faced segregation in San Francisco’s public schools. By supporting a school of their own, Chinatown families and the Chinese Six Companies gave children a place to learn to read and write in the language they spoke at home.",
       "longitude": -122.40836,
       "gallery": [],
-      "address": "Mid-block behind Cameron House (920 Sacramento St) and Chinese Central High School (827 Stockton St) · private, not open to visitors",
+      "address": "Behind Cameron House (920 Sacramento Street) and Chinese Central High School (827 Stockton Street). The Upper Deck is private and closed to visitors.",
       "relevantPeriods": [
         "1850-1899",
         "1900-1949",
         "1950-1999",
         "2000-present"
       ],
-      "dateSummary": "Chinese school since 1888 · Raised basketball court built in the 1970s",
+      "dateSummary": "Chinese-language school founded in 1888 · Upper Deck built in the 1970s",
       "chineseName": "",
       "sources": [
         {
@@ -1067,7 +1061,7 @@
           "note": "Shared with our group in November 2026."
         }
       ],
-      "preservationConnection": "Chinese Central High School has passed Chinese language and culture to young people for more than 135 years, and Cameron House's youth programs have kept generations of families connected to Chinatown. Their shared block shows that cultural preservation happens in everyday places like classrooms and basketball courts.",
+      "preservationConnection": "This block shows what cultural preservation can look like in a kid’s everyday life. Learning Chinese after school helps students use the language with their families. Playing basketball at Cameron House gives them another reason to spend time with friends in the neighborhood.",
       "id": "upper-deck-court-chinese-central-high",
       "image": {
         "src": "/images/upper-deck-court.jpg",
@@ -1075,7 +1069,7 @@
         "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
         "license": "© 2026 EDUC 155AC project team"
       },
-      "description": "In the middle of the block between Sacramento and Clay Streets, hidden behind buildings, are two courtyards. On the left of our photo is the courtyard of Chinese Central High School, an after-school Chinese-language school supported by the Chinese Six Companies since 1888. On the right, raised high above the ground, is Cameron House's \"Upper Deck\" basketball court. Because Chinatown is so crowded, space for children to play has always been scarce, so courts and courtyards are built wherever they fit, including on rooftops.",
+      "description": "Our photo shows two spaces that are easy to miss from the street. On the left is the courtyard of Chinese Central High School, where students learn Chinese after their regular school day. On the right is Cameron House’s Upper Deck, a basketball court built three stories above the ground. With so little open space in Chinatown, building upward gave neighborhood kids a place to play.",
       "category": "Youth & Education"
     },
     {
