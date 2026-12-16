@@ -927,17 +927,11 @@
         {
           "date": "After 1906",
           "period": "1900-1949",
-          "text": "The community rebuilt after the earthquake. Shops occupied the ground floors, with associations and temples upstairs. The colorful balconies gave Waverly Place its nickname, “the street of painted balconies.”",
-          "needsVerification": true
-        },
-        {
-          "date": "Today",
-          "period": "2000-present",
-          "text": "Many of the upper floors are still home to family associations, district associations, and temples.",
+          "text": "After the 1906 earthquake, the community rebuilt. Stores occupied the ground floors, with associations and temples upstairs. The colorful balconies gave Waverly Place its nickname, “the street of painted balconies.”",
           "needsVerification": true
         }
       ],
-      "culturalSignificance": "For immigrants far from home, having a place to meet people who spoke the same dialect or came from the same region could make it easier to settle in. Some of those meeting places are still right above the shops people walk past today.",
+      "culturalSignificance": "From the sidewalk, the shops are easy to see. What’s easier to miss are the rooms above them. People still go upstairs to visit the temples or meet with their family and district associations.",
       "researchNotes": [
         "Research pending: which specific associations and temples are on Waverly Place today?",
         "Confirm origin and date of the \"street of painted balconies\" nickname.",
@@ -971,7 +965,7 @@
           "note": ""
         }
       ],
-      "preservationConnection": "Families still gather on Waverly Place to celebrate holidays and honor their ancestors. At these gatherings, younger relatives can hear the dialect their family speaks and take part in traditions that earlier generations brought to San Francisco.",
+      "preservationConnection": "Families still gather on Waverly Place to celebrate holidays and honor their ancestors. When kids come along, they get to hear the dialect their relatives speak and learn family traditions by taking part in them.",
       "id": "waverly-place",
       "image": {
         "src": "",
@@ -979,7 +973,7 @@
         "credit": "",
         "license": ""
       },
-      "description": "Waverly Place is a short street one block west of Grant Avenue. If you look up from the shops, you can see the balconies of temples and associations on the floors above. Family associations brought together people who shared a last name, while district associations connected people from the same part of China. For someone who had just arrived in San Francisco, one of these groups could help them find a room, hear about a job, or borrow money.",
+      "description": "Waverly Place is a short street one block west of Grant Avenue. New arrivals could find an association through their last name or the part of China they came from. It gave them somewhere to go if they needed a room, a job lead, or a loan.",
       "category": "Historic Street"
     },
     {
@@ -1021,7 +1015,7 @@
           "needsVerification": false
         }
       ],
-      "culturalSignificance": "For generations of kids, this block has been part of growing up in Chinatown. Students could spend the afternoon learning to read and write Chinese or playing basketball with friends. On the walking tour, David Lei told our group that athletes have filmed commercials on the Upper Deck. One example mentioned by Courts of the World is a Muscle Milk commercial featuring Stephen Curry.",
+      "culturalSignificance": "For generations, this block has been part of growing up in Chinatown for many kids. Students can spend the afternoon learning to read and write Chinese or playing basketball with friends. On our walking tour, David Lei told our group that athletes have filmed commercials on the Upper Deck. One example mentioned by Courts of the World is a Muscle Milk commercial featuring Stephen Curry.",
       "researchNotes": [
         "Ask David Lei for more detail on the ads filmed on the court.",
         "Ask Chinese Central High School whether we may name them as a partner or add a quote."
@@ -1029,7 +1023,7 @@
       "name": "Upper Deck Court & Chinese Central High School",
       "latitude": 37.79347,
       "verificationStatus": "verified-secondary",
-      "broaderConnection": "Chinese Central High School opened when Chinese American children faced segregation in San Francisco’s public schools. By supporting a school of their own, Chinatown families and the Chinese Six Companies gave children a place to learn to read and write in the language they spoke at home.",
+      "broaderConnection": "Chinese Central High School opened when Chinese American children faced segregation in San Francisco’s public schools. With help from local families and the Chinese Six Companies, students had a place to study Chinese after their regular school day.",
       "longitude": -122.40836,
       "gallery": [],
       "address": "Behind Cameron House (920 Sacramento Street) and Chinese Central High School (827 Stockton Street). The Upper Deck is private and closed to visitors.",
@@ -1061,7 +1055,7 @@
           "note": "Shared with our group in November 2026."
         }
       ],
-      "preservationConnection": "This block shows what cultural preservation can look like in a kid’s everyday life. Learning Chinese after school helps students use the language with their families. Playing basketball at Cameron House gives them another reason to spend time with friends in the neighborhood.",
+      "preservationConnection": "At the school, kids can practice the Chinese they use with their families. At Cameron House, they can spend time with other kids from the neighborhood. For families who come here year after year, both places become part of growing up in Chinatown.",
       "id": "upper-deck-court-chinese-central-high",
       "image": {
         "src": "/images/upper-deck-court.jpg",
@@ -1069,7 +1063,7 @@
         "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
         "license": "© 2026 EDUC 155AC project team"
       },
-      "description": "Our photo shows two spaces that are easy to miss from the street. On the left is the courtyard of Chinese Central High School, where students learn Chinese after their regular school day. On the right is Cameron House’s Upper Deck, a basketball court built three stories above the ground. With so little open space in Chinatown, building upward gave neighborhood kids a place to play.",
+      "description": "Our photo shows two spaces that are pretty easy to miss from the street. On the left is the courtyard of Chinese Central High School, where students learn Chinese after their regular school day. On the right is Cameron House’s Upper Deck, a basketball court built three stories above the ground. With limited space on the ground, building up gave neighborhood kids a place to play.",
       "category": "Youth & Education"
     },
     {
@@ -1083,7 +1077,7 @@
         {
           "date": "1884–1885",
           "period": "1850-1899",
-          "text": "Mamie Tape, who was born in San Francisco, was denied admission to Spring Valley School. Her parents sued and won in Tape v. Hurley. Soon after, the state allowed separate schools for Chinese children, and San Francisco established the Chinese Primary School.",
+          "text": "In 1884, Spring Valley School refused to admit Mamie Tape, who was born in San Francisco. Her parents challenged the decision and won in Tape v. Hurley in 1885. Soon after, California allowed districts to set up separate schools for Chinese children, and San Francisco established the Chinese Primary School.",
           "needsVerification": false
         },
         {
@@ -1095,7 +1089,7 @@
         {
           "date": "1924",
           "period": "1900-1949",
-          "text": "After community members objected to the name, the school was renamed Commodore Stockton School.",
+          "text": "Residents objected to the name, and the school became Commodore Stockton School.",
           "needsVerification": false
         },
         {
@@ -1107,11 +1101,11 @@
         {
           "date": "2017",
           "period": "2000-present",
-          "text": "The San Francisco Unified School District formally repealed its old segregation rule, long after it had stopped enforcing it.",
+          "text": "The district had stopped enforcing segregation long before 2017, but that was the year it finally took the rule off the books.",
           "needsVerification": false
         }
       ],
-      "culturalSignificance": "For Chinatown families, getting a public education once depended on which school would let their children through the door. Residents also helped shape how the school changed over time. In 1924, their objections to the name “Oriental” led the city to change the name children saw on their school building.",
+      "culturalSignificance": "Chinese parents had little say in where their children went to school because the city decided which public schools would admit them. Over time, Chinatown residents helped shape the school itself. Families spoke up about its name, and students today know it by the name of someone who represented their neighborhood in city government.",
       "researchNotes": [
         "Our tour notes describe it as SF's first segregated school; sources confirm it opened in 1859 as a segregated school but don't say \"first\". Ask CHSA.",
         "SFUSD's own page gives both 1859 and 1885 as starting dates; Wikipedia explains the 1859 school closed in 1871 and the 1885 school followed Tape v. Hurley."
@@ -1119,7 +1113,7 @@
       "name": "Gordon J. Lau Elementary School",
       "latitude": 37.79463,
       "verificationStatus": "verified-secondary",
-      "broaderConnection": "The Tape family challenged school segregation almost 70 years before Brown v. Board of Education. Even after Mamie’s parents won their case, San Francisco found a way to keep Chinese children in separate classrooms. Their experience shows how hard it was for families to turn a court victory into a change in their children’s daily lives.",
+      "broaderConnection": "The Tape family challenged school segregation almost 70 years before Brown v. Board of Education. What stands out about their case is how little changed for families immediately after they won. The city could still send Chinese children to separate classrooms, even after the court ruled in Mamie’s favor.",
       "longitude": -122.40884,
       "gallery": [],
       "address": "950 Clay Street",
@@ -1151,7 +1145,7 @@
           "note": ""
         }
       ],
-      "preservationConnection": "Today, students attend a school named after someone who represented Chinatown in city government. The school’s multilingual staff also help immigrant families talk with teachers in a language they’re comfortable using and take part in their children’s education.",
+      "preservationConnection": "Today, the school’s multilingual staff help immigrant families talk with teachers in a language they’re comfortable using and take part in their children’s education.",
       "id": "gordon-j-lau-elementary",
       "image": {
         "src": "/images/gordon-j-lau-elementary.jpg",
@@ -1159,7 +1153,7 @@
         "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
         "license": "© 2026 EDUC 155AC project team"
       },
-      "description": "Gordon J. Lau Elementary traces its history to 1859, when San Francisco opened a separate public school for Chinese children and kept them out of the city’s other public schools. In 1884, the Tape family challenged that system after their daughter Mamie was turned away from a school near her home. Her family won in court the following year, but California soon allowed districts to keep sending Chinese children to separate schools.",
+      "description": "Gordon J. Lau Elementary grew out of a public school San Francisco opened for Chinese children in 1859. At the time, a Chinese child could live near another public school and still be turned away because of their race.",
       "category": "School"
     },
     {
