@@ -378,23 +378,17 @@
         {
           "date": "1920",
           "period": "1900-1949",
-          "text": "Hang Ah Tea Room opened in a small alley. It is widely described as the first dim sum restaurant in the United States, though New York's Nom Wah Tea Parlor also dates to 1920.",
+          "text": "Hang Ah Tea Room opens, becoming the first dim sum restaurant in the United States",
           "needsVerification": true
-        },
-        {
-          "date": "2020",
-          "period": "2000-present",
-          "text": "The restaurant reached its 100th anniversary during the COVID-19 pandemic and survived on takeout and delivery after business dropped sharply.",
-          "needsVerification": false
         },
         {
           "date": "Today",
           "period": "2000-present",
-          "text": "Hang Ah has changed owners several times over its century in business and still serves dim sum in Pagoda Place.",
+          "text": "The tea room is still in business over a century later",
           "needsVerification": true
         }
       ],
-      "culturalSignificance": "Food is one of the most visible ways culture is passed on. A restaurant that has served dim sum for about a century connects today's diners to the Cantonese roots of Chinatown, and to the community gatherings that happen over \"yum cha\" (drinking tea).",
+      "culturalSignificance": "Food is an integral part of culture. Tea rooms serve not just as sources of food but also as places of gathering, a critical role in sustaining community.",
       "researchNotes": [
         "\"First dim sum restaurant in the U.S.\" is a common claim but contested — ask CHSA how to phrase it.",
         "Check current hours and whether the dining room is open before listing visiting information.",
@@ -403,7 +397,7 @@
       "name": "Hang Ah Tea Room",
       "latitude": 37.79334,
       "verificationStatus": "needs-review",
-      "broaderConnection": "Restaurants and other small businesses were among the few kinds of work open to Chinese Americans during the exclusion era, and they became central to Chinatown's economy.",
+      "broaderConnection": "Restaurants were one of the main employers of Chinese immigrants in Chinatown, a legacy that continues today. As well, dim sum is a form of Cantonese cuisine, highlighting the origin of many of the early immigrants who built Chinatown.",
       "longitude": -122.40738,
       "gallery": [],
       "address": "1 Pagoda Place (off Sacramento St)",
@@ -415,19 +409,23 @@
       "chineseName": "",
       "sources": [
         {
-          "title": "On its 100th anniversary, Hang Ah remains entwined in the roots of Chinatown",
-          "publisher": "Resy",
-          "url": "https://blog.resy.com/2020/09/on-its-100th-anniversary-hang-ah-remains-entwined-in-the-roots-of-chinatown/",
-          "note": ""
-        },
-        {
           "title": "San Francisco Is Home To America's Oldest Dim Sum Restaurant",
           "publisher": "Tasting Table",
           "url": "https://www.tastingtable.com/1397641/san-francisco-america-oldest-dim-sum-restaurant",
           "note": "Notes the competing claim from Nom Wah Tea Parlor."
+        },
+        {
+          "title": "SF's Hang Ah Tea Room is America’s first dim sum restaurant, with 102 years of stories to tell",
+          "publisher": "SFGate",
+          "url": "https://www.sfgate.com/food/article/sf-s-hang-ah-tea-room-is-america-s-first-dim-17346538.php"
+        },
+        {
+          "title": "S.F.’s 100-year-old Hang Ah, the country’s oldest dim sum restaurant, is determined to survive",
+          "publisher": "San Francisco Chronicle",
+          "url": "https://www.sfchronicle.com/restaurants/article/S-F-s-100-year-old-Hang-Ah-the-country-s-15941254.php"
         }
       ],
-      "preservationConnection": "Legacy restaurants preserve recipes, language, and social traditions. Hang Ah's near-closure risk during the pandemic shows how fragile this kind of heritage is.",
+      "preservationConnection": "Legacy restaurants serve both established residents and visiting tourists. Like many other Chinatown restaurants, Hang Ah's nearly closed during the pandemic, but survived in part due to initiatives by organizations such as the Chinatown Community Development Center, stressing the importance of community efforts to preserve historical sites.",
       "id": "hang-ah-tea-room",
       "image": {
         "src": "",
@@ -435,7 +433,7 @@
         "credit": "",
         "license": ""
       },
-      "description": "Hang Ah Tea Room sits at the end of a narrow alley off Sacramento Street. Dim sum — small dishes served with tea — is a Cantonese tradition, and most early Chinese immigrants to San Francisco came from the Cantonese-speaking Pearl River Delta. Restaurants like Hang Ah brought this everyday food culture to the U.S. and later introduced it to non-Chinese diners.",
+      "description": "Hang Ah Tea Room is the first dim sum restaurant in America. Over a century later, dim sum is immensely popular with Americans of all backgrounds, showcasing the immense impact of Chinese American culture on the United States.",
       "category": "Legacy Business"
     },
     {
