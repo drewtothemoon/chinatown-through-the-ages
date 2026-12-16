@@ -1083,47 +1083,41 @@
         {
           "date": "September 1859",
           "period": "1850-1899",
-          "text": "San Francisco opened \"the Chinese School,\" a segregated public school for Chinese children. They were not allowed to attend any other public school in the city.",
+          "text": "San Francisco opened a segregated public school known as the “Chinese School.”",
           "needsVerification": false
         },
         {
           "date": "1884–1885",
           "period": "1850-1899",
-          "text": "Mamie Tape, a Chinese American girl born in San Francisco, was refused entry to the all-white Spring Valley School. Her parents sued in Tape v. Hurley and won in March 1885, but the state quickly passed a law allowing separate schools for Chinese children, and the Chinese Primary School was created.",
+          "text": "Mamie Tape, who was born in San Francisco, was denied admission to Spring Valley School. Her parents sued and won in Tape v. Hurley. Soon after, the state allowed separate schools for Chinese children, and San Francisco established the Chinese Primary School.",
           "needsVerification": false
         },
         {
           "date": "1906",
           "period": "1900-1949",
-          "text": "After the earthquake, the school was renamed the Oriental School, and the city tried to send Japanese and Korean children there as well.",
+          "text": "After the earthquake, the school became known as the Oriental School. The city also tried to require Japanese and Korean children to attend.",
           "needsVerification": false
         },
         {
           "date": "1924",
           "period": "1900-1949",
-          "text": "After the Chinese community objected to the name \"Oriental,\" the school was renamed Commodore Stockton School.",
+          "text": "After community members objected to the name, the school was renamed Commodore Stockton School.",
           "needsVerification": false
         },
         {
           "date": "1998",
           "period": "1950-1999",
-          "text": "The school was renamed for Gordon J. Lau, a community activist and the first Chinese American elected to San Francisco's Board of Supervisors.",
+          "text": "The school was renamed after Gordon J. Lau, a Chinatown community activist and the first Chinese American elected to San Francisco’s Board of Supervisors.",
           "needsVerification": false
         },
         {
           "date": "2017",
           "period": "2000-present",
-          "text": "The San Francisco Unified School District formally repealed its old segregation regulation, a largely symbolic step.",
-          "needsVerification": false
-        },
-        {
-          "date": "Today",
-          "period": "2000-present",
-          "text": "The school is known for its multilingual staff, who support students from Chinatown's immigrant families.",
+          "text": "The San Francisco Unified School District formally repealed its old segregation rule, long after it had stopped enforcing it.",
           "needsVerification": false
         }
       ],
-      "culturalSignificance": "The school's history shows how racism shaped Chinese American children's education, and how the community turned a school created for segregation into an institution of its own. Today its multilingual staff support students from Chinatown's immigrant families.",
+      "culturalSignificance": "For Chinatown families, getting a public education once depended on which school would let their children through the door. Residents also helped shape how the school changed over time. In 1924, their objections to the name “Oriental” led the city to change the name children saw on their school building.",
       "researchNotes": [
         "Our tour notes describe it as SF's first segregated school; sources confirm it opened in 1859 as a segregated school but don't say \"first\". Ask CHSA.",
         "SFUSD's own page gives both 1859 and 1885 as starting dates; Wikipedia explains the 1859 school closed in 1871 and the 1885 school followed Tape v. Hurley."
@@ -1131,17 +1125,17 @@
       "name": "Gordon J. Lau Elementary School",
       "latitude": 37.79463,
       "verificationStatus": "verified-secondary",
-      "broaderConnection": "The Tape v. Hurley case is an important part of U.S. civil rights history, decades before Brown v. Board of Education (1954). It connects Chinatown to the national struggle over who has the right to a public education.",
+      "broaderConnection": "The Tape family challenged school segregation almost 70 years before Brown v. Board of Education. Even after Mamie’s parents won their case, San Francisco found a way to keep Chinese children in separate classrooms. Their experience shows how hard it was for families to turn a court victory into a change in their children’s daily lives.",
       "longitude": -122.40884,
       "gallery": [],
-      "address": "950 Clay St",
+      "address": "950 Clay Street",
       "relevantPeriods": [
         "1850-1899",
         "1900-1949",
         "1950-1999",
         "2000-present"
       ],
-      "dateSummary": "Opened 1859 as a segregated school for Chinese children · Renamed 1998",
+      "dateSummary": "Roots in a segregated school opened in 1859 · Renamed in 1998",
       "chineseName": "劉貴明小學",
       "sources": [
         {
@@ -1163,7 +1157,7 @@
           "note": ""
         }
       ],
-      "preservationConnection": "Renaming the school for Gordon J. Lau honored a Chinatown leader and reclaimed its history. Keeping a neighborhood school that serves immigrant families, in their languages, helps Chinatown remain a place where families can live and children can learn.",
+      "preservationConnection": "Today, students attend a school named after someone who represented Chinatown in city government. The school’s multilingual staff also help immigrant families talk with teachers in a language they’re comfortable using and take part in their children’s education.",
       "id": "gordon-j-lau-elementary",
       "image": {
         "src": "/images/gordon-j-lau-elementary.jpg",
@@ -1171,7 +1165,7 @@
         "credit": "Photo: EDUC 155AC project team, on a tour with David Lei",
         "license": "© 2026 EDUC 155AC project team"
       },
-      "description": "This public elementary school began in 1859 as a segregated school: Chinese children were assigned to it and kept out of San Francisco's other public schools. When the Tape family won the right for their daughter to attend a regular public school in 1885, the state responded by allowing separate \"Chinese\" schools. Over the next century the school was renamed several times, and today it carries the name of a Chinatown community leader.",
+      "description": "Gordon J. Lau Elementary traces its history to 1859, when San Francisco opened a separate public school for Chinese children and kept them out of the city’s other public schools. In 1884, the Tape family challenged that system after their daughter Mamie was turned away from a school near her home. Her family won in court the following year, but California soon allowed districts to keep sending Chinese children to separate schools.",
       "category": "School"
     },
     {
